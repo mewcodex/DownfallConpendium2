@@ -161,6 +161,14 @@ function renderVersionInfo() {
     return;
   }
   const modVersion = state.data.modVersion || "unknown";
+  const slimeBossSource = state.data.slimeBossSource;
+  if (slimeBossSource) {
+    const revision = slimeBossSource.revision.slice(0, 7);
+    elements.versionInfo.textContent = state.lang === "zh"
+      ? `崩坠 ${modVersion} | 史莱姆老大 ${slimeBossSource.branch} @ ${revision}${slimeBossSource.translationOverrides ? "（图鉴简中修订）" : ""}`
+      : `Downfall ${modVersion} | Slime Boss ${slimeBossSource.branch} @ ${revision}${slimeBossSource.translationOverrides ? " (compendium Chinese edits)" : ""}`;
+    return;
+  }
   if (state.data.translationSource === "bundled") {
     elements.versionInfo.textContent = state.lang === "zh"
       ? `Mod 版本：${modVersion} | 中文译文：Mod 内置`
@@ -2316,7 +2324,9 @@ function renderCards() {
     .filter((card) => matchesSearch(card))
     .filter((card) => matchesFilter(card.type, state.filters.type))
     .filter((card) => matchesFilter(card.rarity, state.filters.rarity))
-    .filter((card) => matchesFilter(card.color, state.filters.color))
+    .filter((card) => matchesFilter(card.color, state.filters.color)
+      || (!state.catfall && state.data.slimeBossSource && state.filters.color === "SLIMEBOUND"
+        && card.id.startsWith("SLIMEBOSS-")))
     .filter((card) => matchesCost(card.cost))
     .filter((card) => matchesDeprecated(card))
     .sort(compareCardsBySort);
@@ -2529,7 +2539,7 @@ async function init() {
     initialParams.set("lang", "zh");
     initialParams.delete("translator_mode");
   }
-  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=20261127-2" : "data/cards.json?v=20261124-2");
+  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=20261127-2" : "data/cards.json?v=20261128-slimeboss");
   if (!response.ok) {
     elements.summary.textContent = "Missing data/cards.json. Run the pipeline first.";
     return;

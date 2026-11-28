@@ -133,6 +133,14 @@ function renderVersionInfo() {
     return;
   }
   const modVersion = state.relicData.modVersion || "unknown";
+  const slimeBossSource = state.relicData.slimeBossSource;
+  if (slimeBossSource) {
+    const revision = slimeBossSource.revision.slice(0, 7);
+    elements.versionInfo.textContent = state.lang === "zh"
+      ? `崩坠 ${modVersion} | 史莱姆老大 ${slimeBossSource.branch} @ ${revision}${slimeBossSource.translationOverrides ? "（图鉴简中修订）" : ""}`
+      : `Downfall ${modVersion} | Slime Boss ${slimeBossSource.branch} @ ${revision}${slimeBossSource.translationOverrides ? " (compendium Chinese edits)" : ""}`;
+    return;
+  }
   if (state.relicData.translationSource === "bundled") {
     elements.versionInfo.textContent = state.lang === "zh"
       ? `Mod 版本：${modVersion} | 中文译文：Mod 内置`
@@ -960,7 +968,7 @@ function showRelicAttachmentTooltip(relic, anchorRect, language) {
   textTips.forEach((entry) => {
     const sourceValue = entry.sourceValueKey && relic.dynamicValues ? relic.dynamicValues[entry.sourceValueKey] : null;
     const tipRelic = Object.assign({}, relic, {
-      dynamicValues: Object.assign({}, relic.dynamicValues || {}, typeof sourceValue === "number" ? { Amount: sourceValue } : {}),
+      dynamicValues: Object.assign({}, relic.dynamicValues || {}, entry.dynamicValues || {}, typeof sourceValue === "number" ? { Amount: sourceValue } : {}),
     });
     const panel = document.createElement("section");
     panel.className = "card-attached-tip";
@@ -1440,8 +1448,8 @@ async function init() {
   applyI18nText();
 
   const [relicRes, cardRes] = await Promise.all([
-    fetch(state.catfall ? "data/catfall-relics.json?v=20261127" : "data/relics.json?v=20261124-2"),
-    fetch(state.catfall ? "data/catfall-cards.json?v=20261127-2" : "data/cards.json?v=20261124-2"),
+    fetch(state.catfall ? "data/catfall-relics.json?v=20261127" : "data/relics.json?v=20261128-slimeboss"),
+    fetch(state.catfall ? "data/catfall-cards.json?v=20261127-2" : "data/cards.json?v=20261128-slimeboss"),
   ]);
 
   if (!relicRes.ok) throw new Error(`Failed to load relic data: ${relicRes.status}`);

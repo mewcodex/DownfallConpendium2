@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T04:11:33.825341Z",
+  "generatedAt": "2026-11-28T13:32:21.252177Z",
   "modVersion": "0.1.26",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -822,7 +822,13 @@
       }
     ]
   },
-  "relicCount": 105,
+  "slimeBossSource": {
+    "branch": "Slimeboss",
+    "archive": "Downfall-1c73f97f67caf6d496696fc81020d8f0778bffd1.zip",
+    "revision": "1c73f97f67caf6d496696fc81020d8f0778bffd1",
+    "translationOverrides": "slimeboss/zhs.json"
+  },
+  "relicCount": 103,
   "relics": [
     {
       "id": "AUTOMATON-BOTTLED_CODE",
@@ -3914,17 +3920,17 @@
       "attachedCardTips": []
     },
     {
-      "id": "SLIMEBOSS-BLACK_HEART_OF_GOO",
-      "codeName": "BlackHeartOfGoo",
+      "id": "SLIMEBOSS-GELATINOUS_CUBE",
+      "codeName": "GelatinousCube",
       "name": {
-        "en": "Black Heart of Goo",
-        "zh": "黏液黑心"
+        "en": "Gelatinous Cube",
+        "zh": "胶质立方体"
       },
       "description": {
-        "en": "Whenever you [gold]Consume[/gold], heal [blue]{Heal}[/blue] HP, up to [blue]{MaxUses}[/blue] each combat.",
-        "zh": "每当你[gold]吞食[/gold]时，回复[green]{Heal}[/green]点生命，每场战斗最多回复[blue]{MaxUses}[/blue]点。"
+        "en": "[gold]Slimed[/gold] draws an additional card when played.",
+        "zh": "打出[gold]黏液[/gold]时，额外抽1张牌。"
       },
-      "rarity": "STARTER",
+      "rarity": "RARE",
       "color": "SLIMEBOUND",
       "colorName": {
         "en": "The Slime Boss",
@@ -3933,156 +3939,165 @@
       "colorPillBg": null,
       "colorPillFg": null,
       "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/blackheartofgoo.png",
-      "imageResource": "",
-      "deprecated": false,
-      "dynamicValues": {
-        "Heal": 3,
-        "UsesLeft": 15,
-        "MaxUses": 15,
-        "UsesLeftBase": 15,
-        "UsesLeftExtra": 1,
-        "MaxUsesBase": 15,
-        "MaxUsesExtra": 1
-      },
-      "upgradeDynamicValues": {
-        "Heal": 3,
-        "UsesLeft": 15,
-        "MaxUses": 15,
-        "UsesLeftBase": 15,
-        "UsesLeftExtra": 1,
-        "MaxUsesBase": 15,
-        "MaxUsesExtra": 1
-      },
-      "attachedTips": [],
-      "attachedCardTips": []
-    },
-    {
-      "id": "SLIMEBOSS-GOOP_DWELLER",
-      "codeName": "",
-      "name": {
-        "en": "Goop Dweller",
-        "zh": "黏液居者"
-      },
-      "description": {
-        "en": "At the start of each combat, [gold]Split[/gold] into a [gold]Bruiser Slime[/gold].",
-        "zh": "在每场战斗开始时，[gold]分裂[/gold]一个[gold]好斗史莱姆[/gold]。"
-      },
-      "rarity": "SPECIAL",
-      "color": "DOWNFALL",
-      "colorName": {
-        "en": "Downfall",
-        "zh": "崩坠"
-      },
-      "colorPillBg": null,
-      "colorPillFg": null,
-      "energyIcon": null,
-      "img": null,
+      "img": "assets/relics/slimeboss/gelatinouscube.png",
       "imageResource": "",
       "deprecated": false,
       "dynamicValues": {},
       "upgradeDynamicValues": {},
-      "attachedTips": [],
-      "attachedCardTips": []
-    },
-    {
-      "id": "SLIMEBOSS-GREED_OOZE",
-      "codeName": "",
-      "name": {
-        "en": "Greed Ooze",
-        "zh": "贪婪史莱姆"
-      },
-      "description": {
-        "en": "At the start of each combat, spawn Greed Ooze (can be revived if Absorbed. At Rest Sites, Greed Ooze will take 50 of your souls, increasing its damage by 1.",
-        "zh": "战斗开始时，生成贪婪史莱姆（若被吸收可复活。在休息处，贪婪软泥会吞噬你50个灵魂并提高1点伤害）。"
-      },
-      "rarity": "SPECIAL",
-      "color": "DOWNFALL",
-      "colorName": {
-        "en": "Downfall",
-        "zh": "崩坠"
-      },
-      "colorPillBg": null,
-      "colorPillFg": null,
-      "energyIcon": null,
-      "img": null,
-      "imageResource": "",
-      "deprecated": false,
-      "dynamicValues": {},
-      "upgradeDynamicValues": {},
-      "attachedTips": [],
-      "attachedCardTips": []
-    },
-    {
-      "id": "SLIMEBOSS-HEART_OF_GOO",
-      "codeName": "HeartOfGoo",
-      "name": {
-        "en": "Heart of Goo",
-        "zh": "黏液之心"
-      },
-      "description": {
-        "en": "Whenever you [gold]Consume[/gold], heal [blue]{Heal}[/blue] HP, up to [blue]{MaxUses}[/blue] each combat.",
-        "zh": "每当你[gold]吞食[/gold]时，回复[green]{Heal}[/green]点生命，每场战斗最多回复[blue]{MaxUses}[/blue]点。"
-      },
-      "rarity": "STARTER",
-      "color": "SLIMEBOUND",
-      "colorName": {
-        "en": "The Slime Boss",
-        "zh": "史莱姆老大"
-      },
-      "colorPillBg": null,
-      "colorPillFg": null,
-      "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/heartofgoo.png",
-      "imageResource": "",
-      "deprecated": false,
-      "dynamicValues": {
-        "Heal": 2,
-        "UsesLeft": 8,
-        "MaxUses": 8,
-        "UsesLeftBase": 8,
-        "UsesLeftExtra": 1,
-        "MaxUsesBase": 8,
-        "MaxUsesExtra": 1
-      },
-      "upgradeDynamicValues": {
-        "Heal": 2,
-        "UsesLeft": 8,
-        "MaxUses": 8,
-        "UsesLeftBase": 8,
-        "UsesLeftExtra": 1,
-        "MaxUsesBase": 8,
-        "MaxUsesExtra": 1
-      },
       "attachedTips": [],
       "attachedCardTips": []
     },
     {
       "id": "SLIMEBOSS-JEREMIAHS_BANNER",
-      "codeName": "",
+      "codeName": "JeremiahsBanner",
       "name": {
         "en": "Jeremiah's Banner",
         "zh": "陆军旗"
       },
       "description": {
-        "en": "At the start of each combat, gain 1 Slime slot and [gold]Split[/gold] into a random Slime.",
-        "zh": "在每场战斗开始时，获得[blue]1[/blue]个史莱姆槽位并[gold]分裂[/gold]一个随机史莱姆。"
+        "en": "Whenever you play a Status, [gold]Command[/gold] [gold]Bruiser Slime[/gold].",
+        "zh": "每当你打出一张状态牌，[gold]命令[/gold][gold]好斗史莱姆[/gold]。"
       },
-      "rarity": "SPECIAL",
-      "color": "DOWNFALL",
+      "rarity": "RARE",
+      "color": "SLIMEBOUND",
       "colorName": {
-        "en": "Downfall",
-        "zh": "崩坠"
+        "en": "The Slime Boss",
+        "zh": "史莱姆老大"
       },
       "colorPillBg": null,
       "colorPillFg": null,
-      "energyIcon": null,
-      "img": null,
+      "energyIcon": "assets/energy-icons/slimebound.png",
+      "img": "assets/relics/slimeboss/jeremiahsbanner.png",
       "imageResource": "",
       "deprecated": false,
       "dynamicValues": {},
       "upgradeDynamicValues": {},
-      "attachedTips": [],
+      "attachedTips": [
+        {
+          "id": "SLIMEBOSS-COMMAND",
+          "name": {
+            "en": "Command",
+            "zh": "命令"
+          },
+          "description": {
+            "en": "Trigger the effect of the specified Slimes.",
+            "zh": "触发指定史莱姆的效果。"
+          },
+          "sourceValueKey": null
+        },
+        {
+          "id": "SLIMEBOSS-BRUISER_SLIME",
+          "name": {
+            "en": "Bruiser Slime",
+            "zh": "好斗史莱姆"
+          },
+          "description": {
+            "en": "Deals [blue]{Damage:diff()}[/blue] damage to a random enemy.",
+            "zh": "对随机一名敌人造成[blue]{Damage:diff()}[/blue]点伤害。"
+          },
+          "dynamicValues": {
+            "Damage": 3
+          },
+          "icon": null
+        }
+      ],
+      "attachedCardTips": []
+    },
+    {
+      "id": "SLIMEBOSS-MAGNIFICENT_BOWLER_HAT",
+      "codeName": "MagnificentBowlerHat",
+      "name": {
+        "en": "Magnificent Bowler Hat",
+        "zh": "华丽圆顶礼帽"
+      },
+      "description": {
+        "en": "At the start of each combat, [gold]Split[/gold] into a [gold]Bruiser Slime[/gold].",
+        "zh": "在每场战斗开始时，[gold]分裂[/gold]出一个[gold]好斗史莱姆[/gold]。"
+      },
+      "rarity": "STARTER",
+      "color": "SLIMEBOUND",
+      "colorName": {
+        "en": "The Slime Boss",
+        "zh": "史莱姆老大"
+      },
+      "colorPillBg": null,
+      "colorPillFg": null,
+      "energyIcon": "assets/energy-icons/slimebound.png",
+      "img": "assets/relics/slimeboss/magnificentbowlerhat.png",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "upgradeDynamicValues": {},
+      "attachedTips": [
+        {
+          "id": "SLIMEBOSS-SPLIT",
+          "name": {
+            "en": "Split",
+            "zh": "分裂"
+          },
+          "description": {
+            "en": "Summon a Slime. If you already have it, it gains [gold]Potency[/gold] equal to its effect amount instead.",
+            "zh": "召唤一个史莱姆。如果你已有同种史莱姆，改为给予它等同于其效果数值的[gold]潜能[/gold]。"
+          },
+          "sourceValueKey": null
+        },
+        {
+          "id": "SLIMEBOSS-BRUISER_SLIME",
+          "name": {
+            "en": "Bruiser Slime",
+            "zh": "好斗史莱姆"
+          },
+          "description": {
+            "en": "Deals [blue]{Damage:diff()}[/blue] damage to a random enemy.",
+            "zh": "对随机一名敌人造成[blue]{Damage:diff()}[/blue]点伤害。"
+          },
+          "dynamicValues": {
+            "Damage": 3
+          },
+          "icon": null
+        }
+      ],
+      "attachedCardTips": []
+    },
+    {
+      "id": "SLIMEBOSS-PAPER_HAT",
+      "codeName": "PaperHat",
+      "name": {
+        "en": "Paper Hat",
+        "zh": "纸帽"
+      },
+      "description": {
+        "en": "[gold]Weakened[/gold] enemies take [blue]25%[/blue] more damage from Attacks and Slimes.",
+        "zh": "有[gold]虚弱[/gold]的敌人受到的攻击牌和史莱姆伤害提高[blue]25%[/blue]。"
+      },
+      "rarity": "RARE",
+      "color": "SLIMEBOUND",
+      "colorName": {
+        "en": "The Slime Boss",
+        "zh": "史莱姆老大"
+      },
+      "colorPillBg": null,
+      "colorPillFg": null,
+      "energyIcon": "assets/energy-icons/slimebound.png",
+      "img": "assets/relics/slimeboss/paperhat.png",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "upgradeDynamicValues": {},
+      "attachedTips": [
+        {
+          "id": "WEAK_POWER",
+          "name": {
+            "en": "Weak",
+            "zh": "虚弱"
+          },
+          "description": {
+            "en": "Weakened creatures deal [blue]25%[/blue] less damage with Attacks.",
+            "zh": "虚弱的生物造成的攻击伤害减少[blue]25%[/blue]。"
+          },
+          "sourceValueKey": "WeakPower"
+        }
+      ],
       "attachedCardTips": []
     },
     {
@@ -4093,8 +4108,8 @@
         "zh": "碰撞护具"
       },
       "description": {
-        "en": "Reduce the damage you take from Tackles by [blue]{TackleReduce}[/blue].",
-        "zh": "降低你从“冲撞”牌中受到的伤害[blue]{TackleReduce}[/blue]点。"
+        "en": "Whenever you play a {Energy:energyIcons()} Attack, gain [blue]{Block}[/blue] [gold]Block[/gold].",
+        "zh": "每当你打出一张耗能为{Energy:energyIcons()}的攻击牌，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。"
       },
       "rarity": "SHOP",
       "color": "SLIMEBOUND",
@@ -4105,47 +4120,17 @@
       "colorPillBg": null,
       "colorPillFg": null,
       "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/protectivegear.png",
+      "img": "assets/relics/slimeboss/protectivegear.png",
       "imageResource": "",
       "deprecated": false,
       "dynamicValues": {
-        "TackleReduce": 3,
-        "TackleReduceBase": 3,
-        "TackleReduceExtra": 1
+        "Energy": 2,
+        "Block": 4
       },
       "upgradeDynamicValues": {
-        "TackleReduce": 3,
-        "TackleReduceBase": 3,
-        "TackleReduceExtra": 1
+        "Energy": 2,
+        "Block": 4
       },
-      "attachedTips": [],
-      "attachedCardTips": []
-    },
-    {
-      "id": "SLIMEBOSS-SCRAP_OOZE",
-      "codeName": "",
-      "name": {
-        "en": "Scrap Ooze",
-        "zh": "破烂史莱姆"
-      },
-      "description": {
-        "en": "At the start of each combat, spawn Scrap Ooze (can be revived if Absorbed. At Rest Sites, you can donate a card to the Scrap Ooze, modifying its +1 damage for Uncommons +2 damage for Rares -1 damage for Commons -2 damage for {{QueryLink|Cards|type:Curse|Curses}}",
-        "zh": "战斗开始时，生成废料软泥（若被吸收可复活。在休息处，你可以将一张牌交给废料软泥并修改其伤害：普通牌+1，稀有牌+2，基础牌-1，{{QueryLink|Cards|type:Curse|诅咒牌}}-2）。"
-      },
-      "rarity": "SPECIAL",
-      "color": "DOWNFALL",
-      "colorName": {
-        "en": "Downfall",
-        "zh": "崩坠"
-      },
-      "colorPillBg": null,
-      "colorPillFg": null,
-      "energyIcon": null,
-      "img": null,
-      "imageResource": "",
-      "deprecated": false,
-      "dynamicValues": {},
-      "upgradeDynamicValues": {},
       "attachedTips": [],
       "attachedCardTips": []
     },
@@ -4157,10 +4142,10 @@
         "zh": "黏质断尾"
       },
       "description": {
-        "en": "Whenever you [gold]Split[/gold], gain [blue]{Block}[/blue] [gold]Block[/gold].",
-        "zh": "每当你[gold]分裂[/gold]时，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。"
+        "en": "Whenever you [gold]Command[/gold] [gold]Bruiser Slime[/gold], gain [blue]{Block}[/blue] [gold]Block[/gold].",
+        "zh": "每当你[gold]命令[/gold][gold]好斗史莱姆[/gold]，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。"
       },
-      "rarity": "RARE",
+      "rarity": "UNCOMMON",
       "color": "SLIMEBOUND",
       "colorName": {
         "en": "The Slime Boss",
@@ -4169,63 +4154,91 @@
       "colorPillBg": null,
       "colorPillFg": null,
       "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/slimedtail.png",
+      "img": "assets/relics/slimeboss/slimedtail.png",
       "imageResource": "",
       "deprecated": false,
       "dynamicValues": {
-        "Block": 3
+        "Block": 2
       },
       "upgradeDynamicValues": {
-        "Block": 3
-      },
-      "attachedTips": [],
-      "attachedCardTips": []
-    },
-    {
-      "id": "SLIMEBOSS-SLIMY_SKULL",
-      "codeName": "SlimySkull",
-      "name": {
-        "en": "Slimy Skull",
-        "zh": "黏糊头骨"
-      },
-      "description": {
-        "en": "Whenever you apply [gold]Goop[/gold], apply an additional [blue]{GoopIncrease}[/blue] [gold]Goop[/gold].",
-        "zh": "每当你给予[gold]黏液[/gold]时，额外给予[blue]{GoopIncrease}[/blue]层[gold]黏液[/gold]。"
-      },
-      "rarity": "COMMON",
-      "color": "SLIMEBOUND",
-      "colorName": {
-        "en": "The Slime Boss",
-        "zh": "史莱姆老大"
-      },
-      "colorPillBg": null,
-      "colorPillFg": null,
-      "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/slimyskull.png",
-      "imageResource": "",
-      "deprecated": false,
-      "dynamicValues": {
-        "GoopIncrease": 1,
-        "GoopIncreaseBase": 1,
-        "GoopIncreaseExtra": 1
-      },
-      "upgradeDynamicValues": {
-        "GoopIncrease": 1,
-        "GoopIncreaseBase": 1,
-        "GoopIncreaseExtra": 1
+        "Block": 2
       },
       "attachedTips": [
         {
-          "id": "SLIMEBOSS-GOOP_POWER",
+          "id": "SLIMEBOSS-COMMAND",
           "name": {
-            "en": "Goop",
-            "zh": "黏液"
+            "en": "Command",
+            "zh": "命令"
           },
           "description": {
-            "en": "Your next attack deals additional damage and triggers [gold]Consume[/gold] effects.",
-            "zh": "你的下一次攻击造成额外伤害，并触发[gold]吞食[/gold]效果。"
+            "en": "Trigger the effect of the specified Slimes.",
+            "zh": "触发指定史莱姆的效果。"
           },
-          "sourceValueKey": "GoopPower"
+          "sourceValueKey": null
+        },
+        {
+          "id": "SLIMEBOSS-BRUISER_SLIME",
+          "name": {
+            "en": "Bruiser Slime",
+            "zh": "好斗史莱姆"
+          },
+          "description": {
+            "en": "Deals [blue]{Damage:diff()}[/blue] damage to a random enemy.",
+            "zh": "对随机一名敌人造成[blue]{Damage:diff()}[/blue]点伤害。"
+          },
+          "dynamicValues": {
+            "Damage": 3
+          },
+          "icon": null
+        }
+      ],
+      "attachedCardTips": []
+    },
+    {
+      "id": "SLIMEBOSS-SLIMY_CLEAVER",
+      "codeName": "SlimyCleaver",
+      "name": {
+        "en": "Slimy Cleaver",
+        "zh": "黏糊剁肉刀"
+      },
+      "description": {
+        "en": "Whenever you apply [gold]Weak[/gold] to an enemy, they lose [blue]{HpLoss}[/blue] HP.",
+        "zh": "每当你或你的史莱姆给予敌人[gold]虚弱[/gold]，使其失去[blue]{HpLoss}[/blue]点生命。"
+      },
+      "rarity": "UNCOMMON",
+      "color": "SLIMEBOUND",
+      "colorName": {
+        "en": "The Slime Boss",
+        "zh": "史莱姆老大"
+      },
+      "colorPillBg": null,
+      "colorPillFg": null,
+      "energyIcon": "assets/energy-icons/slimebound.png",
+      "img": "assets/relics/slimeboss/slimycleaver.png",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "HpLoss": 4,
+        "HpLossBase": 4,
+        "HpLossExtra": 1
+      },
+      "upgradeDynamicValues": {
+        "HpLoss": 4,
+        "HpLossBase": 4,
+        "HpLossExtra": 1
+      },
+      "attachedTips": [
+        {
+          "id": "WEAK_POWER",
+          "name": {
+            "en": "Weak",
+            "zh": "虚弱"
+          },
+          "description": {
+            "en": "Weakened creatures deal [blue]25%[/blue] less damage with Attacks.",
+            "zh": "虚弱的生物造成的攻击伤害减少[blue]25%[/blue]。"
+          },
+          "sourceValueKey": "WeakPower"
         }
       ],
       "attachedCardTips": []
@@ -4250,7 +4263,7 @@
       "colorPillBg": null,
       "colorPillFg": null,
       "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/stoneofnomakk.png",
+      "img": "assets/relics/slimeboss/stoneofnomakk.png",
       "imageResource": "",
       "deprecated": false,
       "dynamicValues": {
@@ -4267,8 +4280,8 @@
             "zh": "潜能"
           },
           "description": {
-            "en": "Increases the damage of ALL your Spawned Slimes.\nSecondary effects increase by [blue]1[/blue] for every [blue]2[/blue] Potency (rounding up).",
-            "zh": "提升你所有史莱姆的伤害。\n每[blue]2[/blue]点潜能可使次要效果提升[blue]1[/blue]点（向上取整）。"
+            "en": "Increases the primary effect of your Slimes.\nIf applied directly to a Slime, only that Slime benefits.",
+            "zh": "Increases the primary effect of your Slimes.\nIf applied directly to a Slime, only that Slime benefits."
           },
           "sourceValueKey": "PotencyPower"
         }
@@ -4276,17 +4289,17 @@
       "attachedCardTips": []
     },
     {
-      "id": "SLIMEBOSS-TARR_BLOB",
-      "codeName": "TarrBlob",
+      "id": "SLIMEBOSS-VERY_MAGNIFICENT_BOWLER_HAT",
+      "codeName": "VeryMagnificentBowlerHat",
       "name": {
-        "en": "Tarr Blob",
-        "zh": "焦油团"
+        "en": "VERY Magnificent Bowler Hat",
+        "zh": "超华丽圆顶礼帽"
       },
       "description": {
-        "en": "At the start of each combat, lose [blue]{Decrease}[/blue] Slime {Decrease:plural:slot|slots}.\nAt the start of your turn, gain {Energy:energyIcons()}.",
-        "zh": "在每场战斗开始时，失去[blue]{Decrease}[/blue]个史莱姆槽位。\n在你的回合开始时，获得{Energy:energyIcons()}。"
+        "en": "At the start of each combat, [gold]Split[/gold] into a [gold]Bruiser Slime[/gold].\n[gold]Bruiser Slime[/gold] deals double damage.",
+        "zh": "在每场战斗开始时，[gold]分裂[/gold]出一个[gold]好斗史莱姆[/gold]。\n[gold]好斗史莱姆[/gold]造成双倍伤害。"
       },
-      "rarity": "ANCIENT",
+      "rarity": "STARTER",
       "color": "SLIMEBOUND",
       "colorName": {
         "en": "The Slime Boss",
@@ -4295,22 +4308,52 @@
       "colorPillBg": null,
       "colorPillFg": null,
       "energyIcon": "assets/energy-icons/slimebound.png",
-      "img": "assets/relics/tarrblob.png",
+      "img": "assets/relics/slimeboss/verymagnificentbowlerhat.png",
       "imageResource": "",
       "deprecated": false,
-      "dynamicValues": {
-        "Energy": 1,
-        "Decrease": 1,
-        "DecreaseBase": 1,
-        "DecreaseExtra": 1
-      },
-      "upgradeDynamicValues": {
-        "Energy": 1,
-        "Decrease": 1,
-        "DecreaseBase": 1,
-        "DecreaseExtra": 1
-      },
-      "attachedTips": [],
+      "dynamicValues": {},
+      "upgradeDynamicValues": {},
+      "attachedTips": [
+        {
+          "id": "SLIMEBOSS-SPLIT",
+          "name": {
+            "en": "Split",
+            "zh": "分裂"
+          },
+          "description": {
+            "en": "Summon a Slime. If you already have it, it gains [gold]Potency[/gold] equal to its effect amount instead.",
+            "zh": "召唤一个史莱姆。如果你已有同种史莱姆，改为给予它等同于其效果数值的[gold]潜能[/gold]。"
+          },
+          "sourceValueKey": null
+        },
+        {
+          "id": "SLIMEBOSS-COMMAND",
+          "name": {
+            "en": "Command",
+            "zh": "命令"
+          },
+          "description": {
+            "en": "Trigger the effect of the specified Slimes.",
+            "zh": "触发指定史莱姆的效果。"
+          },
+          "sourceValueKey": null
+        },
+        {
+          "id": "SLIMEBOSS-BRUISER_SLIME",
+          "name": {
+            "en": "Bruiser Slime",
+            "zh": "好斗史莱姆"
+          },
+          "description": {
+            "en": "Deals [blue]{Damage:diff()}[/blue] damage to a random enemy.",
+            "zh": "对随机一名敌人造成[blue]{Damage:diff()}[/blue]点伤害。"
+          },
+          "dynamicValues": {
+            "Damage": 3
+          },
+          "icon": null
+        }
+      ],
       "attachedCardTips": []
     },
     {

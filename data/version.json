@@ -4,5 +4,11 @@
   "translationSource": "bundled",
   "sourceArchive": "Downfall-0.1.26.zip",
   "translationArchive": "Downfall-0.1.26.zip",
-  "generatedAt": "2026-11-24T04:11:33.825341Z"
+  "generatedAt": "2026-11-28T13:32:21.252177Z",
+  "slimeBossSource": {
+    "branch": "Slimeboss",
+    "archive": "Downfall-1c73f97f67caf6d496696fc81020d8f0778bffd1.zip",
+    "revision": "1c73f97f67caf6d496696fc81020d8f0778bffd1",
+    "translationOverrides": "slimeboss/zhs.json"
+  }
 }
