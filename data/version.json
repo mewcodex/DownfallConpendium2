@@ -1,10 +1,10 @@
 {
-  "modVersion": "0.1.26",
+  "modVersion": "0.1.28",
   "translationVersion": "bundled",
   "translationSource": "bundled",
-  "sourceArchive": "Downfall-0.1.26.zip",
-  "translationArchive": "Downfall-0.1.26.zip",
-  "generatedAt": "2026-11-28T13:32:21.252177Z",
+  "sourceArchive": "Downfall-0.1.28.zip",
+  "translationArchive": "Downfall-0.1.28.zip",
+  "generatedAt": "2026-11-29T05:52:46.959723Z",
   "slimeBossSource": {
     "branch": "Slimeboss",
     "archive": "Downfall-1c73f97f67caf6d496696fc81020d8f0778bffd1.zip",

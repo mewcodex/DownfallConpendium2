@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T13:32:21.252177Z",
-  "modVersion": "0.1.26",
+  "generatedAt": "2026-11-29T05:52:46.959723Z",
+  "modVersion": "0.1.28",
   "translationVersion": "bundled",
   "translationSource": "bundled",
   "baseKeywords": [
@@ -2175,7 +2175,7 @@
       },
       "description": {
         "en": "Whenever you [gold]Stash[/gold] a Status or [gold]Curse[/gold], deal {BurnOutPower:diff()} damage to ALL enemies and [gold]Exhaust[/gold] it instead.",
-        "zh": "每当你[gold]暂存[/gold]状态或[red]诅咒[/red]牌时，将其[gold]消耗[/gold]并对所有敌人造成{BurnOutPower:diff()}点伤害。"
+        "zh": "Whenever you [gold]Stash[/gold] a Status or [gold]Curse[/gold], deal {BurnOutPower:diff()} damage to ALL enemies and [gold]Exhaust[/gold] it instead."
       },
       "upgradeDescription": {
         "en": "",
@@ -2281,7 +2281,7 @@
       },
       "description": {
         "en": "Deal {Damage:diff()} damage.\nCan only be played if a Status or [gold]Curse[/gold] is in your [gold]Hand[/gold].",
-        "zh": "只有在[gold]手牌[/gold]中有状态或[red]诅咒[/red]牌时才能被打出。\n造成{Damage:diff()}点伤害。"
+        "zh": "Deal {Damage:diff()} damage.\nCan only be played if a Status or [gold]Curse[/gold] is in your [gold]Hand[/gold]."
       },
       "upgradeDescription": {
         "en": "",
@@ -2514,7 +2514,7 @@
       },
       "description": {
         "en": "[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.\nDeal {Damage:diff()} damage.\nIf a Status or [gold]Curse[/gold] was [gold]Exhausted[/gold], deal {Damage:diff()} damage again.",
-        "zh": "造成{Damage:diff()}点伤害。\n[gold]消耗[/gold]{Cards:diff()}张牌。\n如果[gold]消耗[/gold]的是状态或[red]诅咒[/red]牌，再造成{Damage:diff()}点。"
+        "zh": "[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.\nDeal {Damage:diff()} damage.\nIf a Status or [gold]Curse[/gold] was [gold]Exhausted[/gold], deal {Damage:diff()} damage again."
       },
       "upgradeDescription": {
         "en": "",
@@ -5877,8 +5877,8 @@
         "zh": "迭代"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nAt the end of your turn, play this if it is in your [gold]Stash Pile[/gold].",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n在你的回合结束时，如果这张牌在你的[gold]暂存区[/gold]中，则将其打出。"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nAt the end of your turn, play this if it is in your [gold]Stash Pile[/gold].",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。\n在你的回合结束时，如果这张牌在你的[gold]暂存区[/gold]中，则将其打出。"
       },
       "upgradeDescription": {
         "en": "",
@@ -5960,7 +5960,7 @@
       },
       "description": {
         "en": "Whenever you draw a Status or [gold]Curse[/gold], gain {ItsAFeaturePower:diff()} [gold]Strength[/gold] and [gold]Dexterity[/gold] this turn",
-        "zh": "每当你抽到一张状态或[red]诅咒[/red]牌时，获得{ItsAFeaturePower:diff()}点临时[gold]力量[/gold]和[gold]敏捷[/gold]。"
+        "zh": "Whenever you draw a Status or [gold]Curse[/gold], gain {ItsAFeaturePower:diff()} [gold]Strength[/gold] and [gold]Dexterity[/gold] this turn"
       },
       "upgradeDescription": {
         "en": "",
@@ -6487,26 +6487,12 @@
         "StrengthPower": 2
       },
       "upgradeDynamicValues": {
-        "StrengthPower": 2
+        "StrengthPower": 3
       },
       "energyIcon": "assets/energy-icons/automaton.png",
       "deprecated": false,
       "notInPool": false,
       "attachedTips": [
-        {
-          "id": "Retain",
-          "name": {
-            "en": "Retain",
-            "zh": "保留"
-          },
-          "description": {
-            "en": "Retained cards are not discarded at the end of turn.",
-            "zh": "保留的牌不会在回合结束时被弃掉。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": null,
-          "icon": null
-        },
         {
           "id": "POSSESS_STRENGTH_POWER",
           "name": {
@@ -6526,16 +6512,7 @@
       "hasConjure": false,
       "isSpell": false,
       "attachedCardTips": [],
-      "descriptionKeywordPrefix": [
-        {
-          "mode": "add",
-          "style": null,
-          "label": {
-            "en": "Retain.",
-            "zh": "保留。"
-          }
-        }
-      ],
+      "descriptionKeywordPrefix": [],
       "descriptionKeywordSuffix": [],
       "dynamicDescriptionLines": []
     },
@@ -7573,8 +7550,8 @@
         "zh": "递归打击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\n[gold]Encode[/gold] {Cards:plural:a [gold]Core Strike[/gold]|{:diff()} [gold]Core Strikes[/gold]}{IfUpgraded:plus()}.",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]编码[/gold]{Cards:diff()}张[gold]{IfUpgraded:show:打击+|打击}[/gold]。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\n[gold]Encode[/gold] {Cards:plural:a [gold]Core Strike[/gold]|{:diff()} [gold]Core Strikes[/gold]}{IfUpgraded:plus()}.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。\n[gold]编码[/gold]{Cards:diff()}张[gold]{IfUpgraded:show:打击+|打击}[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -7612,11 +7589,15 @@
       },
       "dynamicValues": {
         "Damage": 6,
-        "Cards": 2
+        "HitCount": 2,
+        "Cards": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
         "Damage": 9,
-        "Cards": 2
+        "HitCount": 2,
+        "Cards": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/automaton.png",
       "deprecated": false,
@@ -7660,7 +7641,7 @@
       },
       "description": {
         "en": "At the end of your turn, gain {RecycleBinPower:diff()} [gold]Block[/gold] for each Status or [gold]Curse[/gold] in your [gold]Hand[/gold].",
-        "zh": "在你的回合结束时，[gold]手牌[/gold]中每有一张状态或[red]诅咒[/red]牌，获得{RecycleBinPower:diff()}点[gold]格挡[/gold]。"
+        "zh": "At the end of your turn, gain {RecycleBinPower:diff()} [gold]Block[/gold] for each Status or [gold]Curse[/gold] in your [gold]Hand[/gold]."
       },
       "upgradeDescription": {
         "en": "",
@@ -13351,8 +13332,8 @@
         "zh": "薄暮"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to a random enemy twice.\nAdd a [gold]Void[/gold] to the top of your [gold]Draw Pile[/gold].",
-        "zh": "随机造成{Damage:diff()}点伤害两次。\n将一张[gold]虚空[/gold]放到你的[gold]抽牌堆[/gold]顶部。"
+        "en": "Deal {Damage:diff()} damage to a random enemy {HitCount:choose(2):twice|{HitCount:diff()} times}.\nAdd a [gold]Void[/gold] to the top of your [gold]Draw Pile[/gold].",
+        "zh": "随机造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。\n将一张[gold]虚空[/gold]放到你的[gold]抽牌堆[/gold]顶部。"
       },
       "upgradeDescription": {
         "en": "",
@@ -13389,10 +13370,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 8
+        "Damage": 8,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 10
+        "Damage": 10,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/awakened.png",
       "deprecated": false,
@@ -13583,7 +13568,7 @@
       "codeName": "FeatherDance",
       "name": {
         "en": "Feather Dance",
-        "zh": "落羽之舞"
+        "zh": "落羽纷纷"
       },
       "description": {
         "en": "Add {Cards:diff()} [gold]Plume Jabs[/gold] to ALL players' [gold]Hands[/gold].",
@@ -15294,7 +15279,7 @@
       },
       "description": {
         "en": "Gain {Block:diff()} [gold]Block[/gold].\nPut {Cards:diff()} Status or [gold]Curse[/gold] {Cards:plural:card|cards} from your [gold]Draw Pile[/gold] or [gold]Discard Pile[/gold] into your [gold]Hand[/gold].",
-        "zh": "获得{Block:diff()}点[gold]格挡[/gold]。\n从[gold]抽牌堆[/gold]或[gold]弃牌堆[/gold]中将{Cards:diff()}张状态或[red]诅咒[/red]牌加入[gold]手牌[/gold]。"
+        "zh": "Gain {Block:diff()} [gold]Block[/gold].\nPut {Cards:diff()} Status or [gold]Curse[/gold] {Cards:plural:card|cards} from your [gold]Draw Pile[/gold] or [gold]Discard Pile[/gold] into your [gold]Hand[/gold]."
       },
       "upgradeDescription": {
         "en": "",
@@ -15358,8 +15343,8 @@
         "zh": "迷你枪"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nShuffle a [gold]Void[/gold] into your [gold]Draw Pile[/gold].",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n将一张[gold]虚空[/gold]加入你的[gold]抽牌堆[/gold]。"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nShuffle a [gold]Void[/gold] into your [gold]Draw Pile[/gold].",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。\n将一张[gold]虚空[/gold]加入你的[gold]抽牌堆[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -15607,8 +15592,8 @@
         "zh": "谋杀"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times.",
-        "zh": "对随机敌人造成{Damage:diff()}点伤害{Repeat:diff()}次。"
+        "en": "Deal {Damage:diff()} damage to a random enemy {HitCount:diff()} times.",
+        "zh": "对随机敌人造成{Damage:diff()}点伤害{HitCount:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -16067,8 +16052,8 @@
         "zh": "羽刺"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times.",
-        "zh": "对随机敌人造成{Damage:diff()}点伤害{Repeat:diff()}次。"
+        "en": "Deal {Damage:diff()} damage to a random enemy {HitCount:diff()} times.",
+        "zh": "对随机敌人造成{Damage:diff()}点伤害{HitCount:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -17694,8 +17679,8 @@
         "zh": "灵魂打击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nCosts 1 less {energyPrefix:energyIcons(1)} for each Power played this turn.",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n本回合每打出过一张能力牌，耗能减少1{energyPrefix:energyIcons(1)}。"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nCosts 1 less {energyPrefix:energyIcons(1)} for each Power played this turn.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。\n本回合每打出过一张能力牌，耗能减少1{energyPrefix:energyIcons(1)}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -18520,8 +18505,8 @@
         "zh": "爪耙"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\n[gold]Conjure[/gold].",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]念咒[/gold]。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\n[gold]Conjure[/gold].",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。\n[gold]念咒[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -18558,10 +18543,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 5
+        "Damage": 5,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 8
+        "Damage": 8,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/awakened.png",
       "deprecated": false,
@@ -18598,8 +18587,8 @@
         "zh": "爪肆"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\n[gold]Conjure[/gold] twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]念咒[/gold]两次。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\n[gold]Conjure[/gold] twice.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。\n[gold]念咒[/gold]两次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -18862,7 +18851,7 @@
       "id": "AWAKENED-THE_TOWER",
       "codeName": "TheTower",
       "name": {
-        "en": "The Tower",
+        "en": "Tower",
         "zh": "高塔"
       },
       "description": {
@@ -19886,7 +19875,7 @@
         "VigorPower": 2
       },
       "upgradeDynamicValues": {
-        "VigorPower": 4
+        "VigorPower": 3
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -21276,8 +21265,8 @@
         "zh": "坏灭"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nCosts 1 less {energyPrefix:energyIcons(1)} for each [gold]Finisher[/gold] played this combat.",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n你每打出过一张[gold]终结技[/gold]，此牌耗能减少{energyPrefix:energyIcons(1)}。"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nCosts 1 less {energyPrefix:energyIcons(1)} for each [gold]Finisher[/gold] played this combat.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。\n你每打出过一张[gold]终结技[/gold]，此牌耗能减少{energyPrefix:energyIcons(1)}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -22039,8 +22028,8 @@
         "zh": "怒砸"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage{Repeat:plural:| {Repeat:diff()} times}.\n[gold]Berserker Combo[/gold]:\nThis card hits an additional time this combat.",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:plural:|{Repeat:diff()}次}。\n[gold]战狂连段[/gold]：\n本场战斗中，此牌额外攻击一次。"
+        "en": "Deal {Damage:diff()} damage{HitCount:plural:| {HitCount:diff()} times}.\n[gold]Berserker Combo[/gold]:\nThis card hits an additional time this combat.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:plural:|{HitCount:diff()}次}。\n[gold]战狂连段[/gold]：\n本场战斗中，此牌额外攻击一次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -22169,8 +22158,8 @@
         "zh": "处决"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -22207,10 +22196,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 9
+        "Damage": 9,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -22251,7 +22244,7 @@
         "zh": "处刑"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nPerform twice without exiting your [gold]Stance[/gold]: ",
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nPerform twice without exiting your [gold]Stance[/gold]: ",
         "zh": "造成{Damage:diff()}点伤害4次。\n重复两次且不退出[gold]姿态[/gold]："
       },
       "upgradeDescription": {
@@ -25127,8 +25120,8 @@
         "zh": "连续打击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\nA random \"Strike\" card in your [gold]Hand[/gold] costs 0{energyPrefix:energyIcons(1)} this turn.",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]手牌[/gold]中随机一张“打击”牌在本回合耗能变为0{energyPrefix:energyIcons(1)}。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\nA random \"Strike\" card in your [gold]Hand[/gold] costs 0{energyPrefix:energyIcons(1)} this turn.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。\n[gold]手牌[/gold]中随机一张“打击”牌在本回合耗能变为0{energyPrefix:energyIcons(1)}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -25165,10 +25158,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 4,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -25946,8 +25943,8 @@
         "zh": "护盾猛掷"
       },
       "description": {
-        "en": "Deal damage equal to your [gold]Block[/gold] twice.\nIf not in [gold]Defensive[/gold], don't gain [gold]Block[/gold] from cards next turn.{InCombat:cond:\n(Deal {CalculatedDamage:diff()} damage twice)|}",
-        "zh": "造成等同于你[gold]格挡[/gold]的伤害两次。\n如果不处于[gold]防守[/gold]，下个回合无法从卡牌中获得[gold]格挡[/gold]。{InCombat:\n（造成{CalculatedDamage:diff()}点伤害两次）|}"
+        "en": "Deal damage equal to your [gold]Block[/gold] {HitCount:choose(2):twice|{HitCount:diff()} times}.\nIf not in [gold]Defensive[/gold], don't gain [gold]Block[/gold] from cards next turn.{InCombat:cond:\n(Deal {CalculatedDamage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times})|}",
+        "zh": "造成等同于你[gold]格挡[/gold]的伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。\n如果不处于[gold]防守[/gold]，下个回合无法从卡牌中获得[gold]格挡[/gold]。{InCombat:cond:\n（造成{CalculatedDamage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}）|}"
       },
       "upgradeDescription": {
         "en": "",
@@ -26335,6 +26332,20 @@
       "notInPool": false,
       "attachedTips": [
         {
+          "id": "Exhaust",
+          "name": {
+            "en": "Exhaust",
+            "zh": "消耗"
+          },
+          "description": {
+            "en": "Removed until the end of combat.",
+            "zh": "在战斗结束前移除。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        },
+        {
           "id": "CHAMP-TRIGGER_SKILL_BONUS",
           "name": {
             "en": "Skill Bonus",
@@ -26354,7 +26365,15 @@
       "isSpell": false,
       "attachedCardTips": [],
       "descriptionKeywordPrefix": [],
-      "descriptionKeywordSuffix": [],
+      "descriptionKeywordSuffix": [
+        {
+          "mode": "always",
+          "label": {
+            "en": "Exhaust.",
+            "zh": "消耗。"
+          }
+        }
+      ],
       "dynamicDescriptionLines": []
     },
     {
@@ -26694,8 +26713,8 @@
         "zh": "剑刃猛掷"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nIf not in [gold]Berserker[/gold], you can't play Attacks next turn.",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n如果不处于[gold]战狂[/gold]，下个回合你不能打出攻击牌。"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nIf not in [gold]Berserker[/gold], you can't play Attacks next turn.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。\n如果不处于[gold]战狂[/gold]，下个回合你不能打出攻击牌。"
       },
       "upgradeDescription": {
         "en": "",
@@ -28323,8 +28342,8 @@
         "zh": "宝珠爆裂"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nPerform {GemReplay:diff()} times:",
-        "zh": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nPerform {GemReplay:diff()} times:"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nPerform {GemReplay:diff()} times:",
+        "zh": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nPerform {GemReplay:diff()} times:"
       },
       "upgradeDescription": {
         "en": "",
@@ -33108,8 +33127,8 @@
         "zh": "散射光束"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times.",
-        "zh": "对随机敌人造成{Damage:diff()}点伤害{Repeat:diff()}次。"
+        "en": "Deal {Damage:diff()} damage to a random enemy {HitCount:diff()} times.",
+        "zh": "对随机敌人造成{Damage:diff()}点伤害{HitCount:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -33649,8 +33668,8 @@
         "zh": "折射光束"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.{InCombat:cond:|\nCan be [gold]Upgraded[/gold] any number of times.\nGain +1 [gold]Socket[/gold] each time you [gold]Upgrade[/gold] this.}",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。{InCombat:cond:|\n可以被[gold]升级[/gold]任意次。\n每次[gold]升级[/gold]获得一个额外[gold]槽位[/gold]。}"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.{InCombat:cond:|\nCan be [gold]Upgraded[/gold] any number of times.\nGain +1 [gold]Socket[/gold] each time you [gold]Upgrade[/gold] this.}",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。{InCombat:cond:|\n可以被[gold]升级[/gold]任意次。\n每次[gold]升级[/gold]获得一个额外[gold]槽位[/gold]。}"
       },
       "upgradeDescription": {
         "en": "",
@@ -33822,7 +33841,7 @@
       },
       "description": {
         "en": "The first time you draw a Status or [gold]Curse[/gold] card each turn, [gold]Exhaust[/gold] it and draw a card.",
-        "zh": "每回合你第一次抽到状态或[red]诅咒[/red]牌时，将其[gold]消耗[/gold]并抽1张牌。"
+        "zh": "The first time you draw a Status or [gold]Curse[/gold] card each turn, [gold]Exhaust[/gold] it and draw a card."
       },
       "upgradeDescription": {
         "en": "",
@@ -36749,8 +36768,8 @@
         "zh": "双斩"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\nPerform {GemReplay:diff()} times:",
-        "zh": "Deal {Damage:diff()} damage twice.\nPerform {GemReplay:diff()} times:"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\nPerform {GemReplay:diff()} times:",
+        "zh": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\nPerform {GemReplay:diff()} times:"
       },
       "upgradeDescription": {
         "en": "",
@@ -36788,6 +36807,8 @@
       },
       "dynamicValues": {
         "Damage": 7,
+        "HitCount": 2,
+        "Repeat": 2,
         "GemReplay": 2,
         "GemReplayBase": 2,
         "GemReplayExtra": 1,
@@ -36795,6 +36816,8 @@
       },
       "upgradeDynamicValues": {
         "Damage": 7,
+        "HitCount": 2,
+        "Repeat": 2,
         "GemReplay": 2,
         "GemReplayBase": 2,
         "GemReplayExtra": 1,
@@ -37858,7 +37881,7 @@
       },
       "description": {
         "en": "Discard {Discard:diff()} {Discard:plural:card|cards}.\nDraw {Cards:diff()} {Cards:plural:card|cards}.\nDiscarded [gold]Curses[/gold] are [gold]Exhausted[/gold].",
-        "zh": "丢弃{Discard:diff()}张牌。\n若丢弃的是[red]诅咒[/red]牌，将其[gold]消耗[/gold]。\n抽{Cards:diff()}张牌。"
+        "zh": "Discard {Discard:diff()} {Discard:plural:card|cards}.\nDraw {Cards:diff()} {Cards:plural:card|cards}.\nDiscarded [gold]Curses[/gold] are [gold]Exhausted[/gold]."
       },
       "upgradeDescription": {
         "en": "",
@@ -38434,7 +38457,7 @@
       },
       "description": {
         "en": "Cards adjacent to [gold]Curses[/gold] are considered [gold]Dead On[/gold] and deal {DeathwishPower:diff()} additional damage.",
-        "zh": "[red]诅咒[/red]牌相邻的牌视为[gold]精准[/gold]并额外造成{DeathwishPower:diff()}点伤害。"
+        "zh": "Cards adjacent to [gold]Curses[/gold] are considered [gold]Dead On[/gold] and deal {DeathwishPower:diff()} additional damage."
       },
       "upgradeDescription": {
         "en": "",
@@ -38622,7 +38645,7 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 12,
+        "damage": 13,
         "block": null
       },
       "dynamicValues": {
@@ -38635,7 +38658,7 @@
         "CostIncreaseExtra": 1
       },
       "upgradeDynamicValues": {
-        "Damage": 12,
+        "Damage": 13,
         "PlayCountMultiplier": 1,
         "CostIncrease": 1,
         "PlayCountMultiplierBase": 1,
@@ -39295,8 +39318,8 @@
         "zh": "自弑之欲"
       },
       "description": {
-        "en": "At the start of your turn, draw {MachineLearningPower:diff()} cards and add an [red]Injury[/red] into your [gold]Hand[/gold].",
-        "zh": "回合开始时，抽{MachineLearningPower:diff()}张牌并将一张[red]受伤[/red]加入你的[gold]手牌[/gold]。"
+        "en": "At the start of your turn, add {Cards:diff()} [red]{Cards:plural:Injury|Injuries}[/red] into your [gold]Hand[/gold] and draw {FatalDesirePower:diff()} additional {FatalDesirePower:plural:card|cards}.",
+        "zh": "回合开始时，将{Cards:diff()}张[red]受伤[/red]加入你的[gold]手牌[/gold]，并额外抽{FatalDesirePower:diff()}张牌。"
       },
       "upgradeDescription": {
         "en": "",
@@ -39333,12 +39356,12 @@
         "block": null
       },
       "dynamicValues": {
-        "FatalDesirePower": 1,
-        "MachineLearningPower": 2
+        "Cards": 1,
+        "FatalDesirePower": 2
       },
       "upgradeDynamicValues": {
-        "FatalDesirePower": 1,
-        "MachineLearningPower": 2
+        "Cards": 1,
+        "FatalDesirePower": 2
       },
       "energyIcon": "assets/energy-icons/hermit.png",
       "deprecated": false,
@@ -39365,25 +39388,11 @@
             "zh": "自弑之欲"
           },
           "description": {
-            "en": "At the start of your turn, add an [red]Injury[/red] to your [gold]Hand[/gold].",
-            "zh": "在你的回合开始时，将一张[red]受伤[/red]加入你的[gold]手牌[/gold]。"
+            "en": "At the start of your turn, add [blue]1[/blue] [red]Injury[/red] to your [gold]Hand[/gold] and draw [blue]2[/blue] additional cards.",
+            "zh": "在你的回合开始时，将[blue]1[/blue]张[red]受伤[/red]加入你的[gold]手牌[/gold]，并额外抽[blue]2[/blue]张牌。"
           },
           "dynamicValues": {},
           "sourceValueKey": "FatalDesirePower",
-          "icon": null
-        },
-        {
-          "id": "MACHINE_LEARNING_POWER",
-          "name": {
-            "en": "Machine Learning",
-            "zh": "机器学习"
-          },
-          "description": {
-            "en": "At the start of your turn, draw [blue]1[/blue] additional card.",
-            "zh": "在你的回合开始时，额外抽[blue]1[/blue]张牌。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": "MachineLearningPower",
           "icon": null
         }
       ],
@@ -39493,7 +39502,7 @@
       },
       "description": {
         "en": "Deal {Damage:diff()} damage for each [gold]Curse[/gold] in your [gold]Hand[/gold]. {InCombat:cond:\n(Hits {CalculatedHits:diff()} {CalculatedHits:plural:time|times})|}",
-        "zh": "[gold]手牌[/gold]中每有一张[red]诅咒[/red]牌，就造成{Damage:diff()}点伤害一次。{InCombat:cond:\n（命中{CalculatedHits:diff()}次）|}"
+        "zh": "Deal {Damage:diff()} damage for each [gold]Curse[/gold] in your [gold]Hand[/gold]. {InCombat:cond:\n(Hits {CalculatedHits:diff()} {CalculatedHits:plural:time|times})|}"
       },
       "upgradeDescription": {
         "en": "",
@@ -40362,7 +40371,7 @@
       },
       "description": {
         "en": "Deal {CalculatedDamage:diff()} damage to ALL enemies.\nDeals {ExtraDamage:diff()} additional damage for ALL your [gold]Curse[/gold] cards.",
-        "zh": "对所有敌人造成{CalculatedDamage:diff()}点伤害。\n你每有一张[red]诅咒[/red]牌，伤害增加{ExtraDamage:diff()}。"
+        "zh": "Deal {CalculatedDamage:diff()} damage to ALL enemies.\nDeals {ExtraDamage:diff()} additional damage for ALL your [gold]Curse[/gold] cards."
       },
       "upgradeDescription": {
         "en": "",
@@ -41344,7 +41353,7 @@
       },
       "description": {
         "en": "Whenever you draw a [gold]Curse[/gold], draw {LongShadowsPower:plural:a card|{LongShadowsPower:diff()} cards}.",
-        "zh": "每当你抽到一张[red]诅咒[/red]牌时，抽{LongShadowsPower:diff()}张牌。"
+        "zh": "Whenever you draw a [gold]Curse[/gold], draw {LongShadowsPower:plural:a card|{LongShadowsPower:diff()} cards}."
       },
       "upgradeDescription": {
         "en": "",
@@ -41777,7 +41786,7 @@
       },
       "description": {
         "en": "[gold]Exhaust[/gold] a card.\nDeal {Damage:diff()} damage.\nIf the [gold]Exhausted[/gold] card is a [gold]Curse[/gold], deal damage to ALL enemies instead.",
-        "zh": "[gold]消耗[/gold]一张牌。\n造成{Damage:diff()}点伤害。\n如果[gold]消耗[/gold]的是[red]诅咒[/red]，改为攻击所有敌人。"
+        "zh": "[gold]Exhaust[/gold] a card.\nDeal {Damage:diff()} damage.\nIf the [gold]Exhausted[/gold] card is a [gold]Curse[/gold], deal damage to ALL enemies instead."
       },
       "upgradeDescription": {
         "en": "",
@@ -42435,7 +42444,7 @@
       "isFinisher": false,
       "img": "assets/cards/purgatory.png",
       "stats": {
-        "damage": 28,
+        "damage": 30,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -42444,14 +42453,14 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 34,
+        "damage": 40,
         "block": null
       },
       "dynamicValues": {
-        "Damage": 28
+        "Damage": 30
       },
       "upgradeDynamicValues": {
-        "Damage": 34
+        "Damage": 40
       },
       "energyIcon": "assets/energy-icons/hermit.png",
       "deprecated": false,
@@ -42684,7 +42693,7 @@
       "id": "HERMIT-RICOCHET",
       "codeName": "Ricochet",
       "name": {
-        "en": "Trickshot",
+        "en": "Rico-shot",
         "zh": "跳弹"
       },
       "description": {
@@ -43065,7 +43074,7 @@
       "id": "HERMIT-SCAVENGE",
       "codeName": "Scavenge",
       "name": {
-        "en": "Rummage",
+        "en": "Reorganize",
         "zh": "寻宝"
       },
       "description": {
@@ -43256,7 +43265,7 @@
       },
       "description": {
         "en": "Whenever you draw or [gold]Exhaust[/gold] a [gold]Curse[/gold], gain {ShadowCloakPower:diff()} [gold]Block[/gold].",
-        "zh": "每当你抽到或[gold]消耗[/gold][red]诅咒[/red]时，获得{ShadowCloakPower:diff()}点[gold]格挡[/gold]。"
+        "zh": "Whenever you draw or [gold]Exhaust[/gold] a [gold]Curse[/gold], gain {ShadowCloakPower:diff()} [gold]Block[/gold]."
       },
       "upgradeDescription": {
         "en": "",
@@ -43462,7 +43471,7 @@
       "isFinisher": false,
       "img": "assets/cards/shortfuse.png",
       "stats": {
-        "damage": 14,
+        "damage": 16,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -43471,14 +43480,14 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 18,
+        "damage": 20,
         "block": null
       },
       "dynamicValues": {
-        "Damage": 14
+        "Damage": 16
       },
       "upgradeDynamicValues": {
-        "Damage": 18
+        "Damage": 20
       },
       "energyIcon": "assets/energy-icons/hermit.png",
       "deprecated": false,
@@ -44062,8 +44071,8 @@
         "zh": "倾泻火力"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times.\nAdd a [red]Doubt[/red] into your [gold]Draw Pile[/gold].",
-        "zh": "随机造成{Damage:diff()}点伤害{Repeat:diff()}次。\n将一张[red]疑虑[/red]加入你的[gold]抽牌堆[/gold]。"
+        "en": "Deal {Damage:diff()} damage to a random enemy {HitCount:diff()} times.\nAdd a [red]Doubt[/red] into your [gold]Draw Pile[/gold].",
+        "zh": "随机造成{Damage:diff()}点伤害{HitCount:diff()}次。\n将一张[red]疑虑[/red]加入你的[gold]抽牌堆[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -44466,7 +44475,7 @@
       },
       "description": {
         "en": "Gain {Block:diff()} [gold]Block[/gold].\n[purple]Afflict[/purple] ALL [gold]Curses[/gold] in your [gold]Hand[/gold] with [purple]Necromantic[/purple].",
-        "zh": "获得{Block:diff()}点[gold]格挡[/gold]。\n给[gold]手牌[/gold]中的所有[red]诅咒[/red]牌[gold]附魔[/gold][purple]死灵[/purple]。"
+        "zh": "Gain {Block:diff()} [gold]Block[/gold].\n[purple]Afflict[/purple] ALL [gold]Curses[/gold] in your [gold]Hand[/gold] with [purple]Necromantic[/purple]."
       },
       "upgradeDescription": {
         "en": "",
@@ -44528,8 +44537,8 @@
         "zh": "追踪射击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -44567,10 +44576,12 @@
       },
       "dynamicValues": {
         "Damage": 4,
+        "HitCount": 2,
         "Repeat": 2
       },
       "upgradeDynamicValues": {
         "Damage": 6,
+        "HitCount": 2,
         "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/hermit.png",
@@ -44891,7 +44902,7 @@
       "isFinisher": false,
       "img": "assets/cards/wideopen.png",
       "stats": {
-        "damage": 6,
+        "damage": 7,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -44900,15 +44911,15 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 8,
+        "damage": 9,
         "block": null
       },
       "dynamicValues": {
-        "Damage": 6,
+        "Damage": 7,
         "VulnerablePower": 1
       },
       "upgradeDynamicValues": {
-        "Damage": 8,
+        "Damage": 9,
         "VulnerablePower": 2
       },
       "energyIcon": "assets/energy-icons/hermit.png",
@@ -45130,8 +45141,8 @@
         "zh": "回身击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。"
+        "en": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -45168,10 +45179,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 8
+        "Damage": 8,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
       "deprecated": false,
@@ -46164,8 +46179,8 @@
         "zh": "蓄能焰幕"
       },
       "description": {
-        "en": "Apply {SoulBurnPower:diff()} [gold]Soulburn [/gold]for each [gold]Ignited[/gold] Ghostflame.{InCombat:cond:\n(Applies {Ignited:diff()} {Ignited:pplural:time|times})|}",
-        "zh": "Apply {SoulBurnPower:diff()} [gold]Soulburn [/gold]for each [gold]Ignited[/gold] Ghostflame.{InCombat:cond:\n(Applies {Ignited:diff()} {Ignited:pplural:time|times})|}"
+        "en": "Apply {SoulBurnPower:diff()} [gold]Soulburn[/gold].\nRepeat for each [gold]Ignited[/gold] Ghostflame.{InCombat:cond:\n(Applies {Ignited:diff()} {Ignited:pplural:time|times})|}",
+        "zh": "Apply {SoulBurnPower:diff()} [gold]Soulburn[/gold].\nRepeat for each [gold]Ignited[/gold] Ghostflame.{InCombat:cond:\n(Applies {Ignited:diff()} {Ignited:pplural:time|times})|}"
       },
       "upgradeDescription": {
         "en": "",
@@ -46182,7 +46197,7 @@
         "en": "The Hexaghost",
         "zh": "六火亡魂"
       },
-      "cost": 2,
+      "cost": 1,
       "upgradeCost": null,
       "canUpgrade": true,
       "target": "AnyEnemy",
@@ -46202,15 +46217,15 @@
         "block": null
       },
       "dynamicValues": {
-        "Ignited": 0,
-        "SoulBurnPower": 12,
-        "IgnitedBase": 0,
+        "Ignited": 1,
+        "SoulBurnPower": 6,
+        "IgnitedBase": 1,
         "IgnitedExtra": 1
       },
       "upgradeDynamicValues": {
-        "Ignited": 0,
-        "SoulBurnPower": 16,
-        "IgnitedBase": 0,
+        "Ignited": 1,
+        "SoulBurnPower": 8,
+        "IgnitedBase": 1,
         "IgnitedExtra": 1
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
@@ -49517,8 +49532,8 @@
         "zh": "焚化"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nApply {SoulBurnPower:diff()} [gold]Soulburn[/gold] {Repeat:diff()} times.",
-        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n给予{SoulBurnPower:diff()}层[gold]灼魂[/gold]{Repeat:diff()}次。"
+        "en": "Deal {Damage:diff()} damage {HitCount:diff()} times.\nApply {SoulBurnPower:diff()} [gold]Soulburn[/gold] {HitCount:diff()} times.",
+        "zh": "造成{Damage:diff()}点伤害{HitCount:diff()}次。\n给予{SoulBurnPower:diff()}层[gold]灼魂[/gold]{HitCount:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -50541,7 +50556,7 @@
         "zh": []
       },
       "type": "ATTACK",
-      "rarity": "COMMON",
+      "rarity": "UNCOMMON",
       "color": "HEXAGHOST",
       "colorName": {
         "en": "The Hexaghost",
@@ -50554,7 +50569,7 @@
       "isFinisher": false,
       "img": "assets/cards/nightmarestrike.png",
       "stats": {
-        "damage": 4,
+        "damage": 5,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -50563,14 +50578,14 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 6,
+        "damage": 7,
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 5
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 7
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
       "deprecated": false,
@@ -51202,8 +51217,8 @@
         "zh": "彼岸之力"
       },
       "description": {
-        "en": "[afterlife]Gain[/afterlife] {Block:diff()} [afterlife]Block.[/afterlife]\nNext turn, gain {Energy:energyIcons()}.",
-        "zh": "[afterlife]获得[/afterlife]{Block:diff()}[afterlife]点格挡。[/afterlife]\n下个回合，获得{Energy:energyIcons()}。"
+        "en": "Gain {Block:diff()} [gold]Block[/gold].\n[afterlife]Next turn, gain[/afterlife] {Energy:energyIcons()}[afterlife].[/afterlife]",
+        "zh": "获得{Block:diff()}点[gold]格挡[/gold]。\n[afterlife]下个回合，获得[/afterlife]{Energy:energyIcons()}[afterlife]。[/afterlife]"
       },
       "upgradeDescription": {
         "en": "",
@@ -51540,14 +51555,14 @@
         "en": "The Hexaghost",
         "zh": "六火亡魂"
       },
-      "cost": 2,
+      "cost": 1,
       "upgradeCost": null,
       "canUpgrade": true,
       "target": "AnyEnemy",
       "isFinisher": false,
       "img": "assets/cards/radiantreverb.png",
       "stats": {
-        "damage": 14,
+        "damage": 7,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -51556,16 +51571,16 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 18,
+        "damage": 9,
         "block": null
       },
       "dynamicValues": {
-        "Damage": 14,
-        "RadiantReverbPower": 4
+        "Damage": 7,
+        "RadiantReverbPower": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 18,
-        "RadiantReverbPower": 6
+        "Damage": 9,
+        "RadiantReverbPower": 3
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
       "deprecated": false,
@@ -52305,7 +52320,7 @@
       "isFinisher": false,
       "img": "assets/cards/shadowstrike.png",
       "stats": {
-        "damage": 4,
+        "damage": 5,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -52314,14 +52329,14 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 6,
+        "damage": 7,
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 5
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 7
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
       "deprecated": false,
@@ -52415,7 +52430,7 @@
       "img": "assets/cards/shieldofnight.png",
       "stats": {
         "damage": null,
-        "block": 14,
+        "block": 12,
         "magic": null,
         "secondMagic": null,
         "thirdMagic": null,
@@ -52424,14 +52439,14 @@
       },
       "upgradeStats": {
         "damage": null,
-        "block": 14
+        "block": 12
       },
       "dynamicValues": {
-        "Block": 14,
+        "Block": 12,
         "Scry": 3
       },
       "upgradeDynamicValues": {
-        "Block": 18,
+        "Block": 16,
         "Scry": 5
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
@@ -52577,8 +52592,8 @@
         "zh": "亡灵哀号"
       },
       "description": {
-        "en": "[afterlife]Deal[/afterlife] {Damage:diff()} [afterlife]damage to ALL enemies[/afterlife] twice.",
-        "zh": "[afterlife]对所有敌人造成[/afterlife]{Damage:diff()}[afterlife]点伤害[/afterlife]2次。"
+        "en": "[afterlife]Deal[/afterlife] {Damage:diff()} [afterlife]damage to ALL enemies[/afterlife] {HitCount:choose(2):twice|{HitCount:diff()} times}.",
+        "zh": "[afterlife]对所有敌人造成[/afterlife]{Damage:diff()}[afterlife]点伤害[/afterlife]{HitCount:choose(2):两次|{HitCount:diff()}次}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -52615,10 +52630,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 4,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
       "deprecated": false,
@@ -52669,7 +52688,7 @@
         "zh": []
       },
       "type": "ATTACK",
-      "rarity": "UNCOMMON",
+      "rarity": "COMMON",
       "color": "HEXAGHOST",
       "colorName": {
         "en": "The Hexaghost",
@@ -70965,8 +70984,8 @@
       "id": "SNECKO-TRASH_TO_TREASURE",
       "codeName": "TrashToTreasure",
       "name": {
-        "en": "Trash to Treasure",
-        "zh": "变废为宝"
+        "en": "Upcycling",
+        "zh": "Upcycling"
       },
       "description": {
         "en": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Exhaust[/gold] a card.\nGain {energyPrefix:energyIcons(1)} equal to its cost.",
