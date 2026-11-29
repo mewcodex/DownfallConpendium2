@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T04:37:46.424795Z",
+  "generatedAt": "2026-11-29T06:01:27.955312Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -11915,8 +11915,8 @@
         "zh": "薄暮"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to a random enemy twice.\nAdd a [gold]Void[/gold] to the top of your [gold]Draw Pile[/gold].",
-        "zh": "对随机敌人造成{Damage:diff()}点伤害两次。\n将一张[gold]虚空[/gold]放到你的[gold]抽牌堆[/gold]顶部。"
+        "en": "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times.\nAdd a [gold]Void[/gold] to the top of your [gold]Draw Pile[/gold].",
+        "zh": "对随机敌人造成{Damage:diff()}点伤害{Repeat:diff()}次。\n将一张[gold]虚空[/gold]放到你的[gold]抽牌堆[/gold]顶部。"
       },
       "upgradeDescription": {
         "en": "",
@@ -11953,10 +11953,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 10
+        "Damage": 10,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 13
+        "Damage": 13,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/awakened-text.webp",
       "deprecated": false,
@@ -15137,7 +15139,7 @@
         "zh": "污泥弹"
       },
       "description": {
-        "en": "Requires an [gold]Exhausted Void[/gold].\nDeal {Damage:diff()} damage twice.",
+        "en": "Requires an [gold]Exhausted Void[/gold].\nDeal {Damage:diff()} damage {Repeat:diff()} times.",
         "zh": "只有当[gold]消耗堆[/gold]中有[gold]虚空[/gold]时才能打出。\n造成{Damage:diff()}点伤害{Repeat:diff()}次。"
       },
       "upgradeDescription": {
@@ -16032,8 +16034,8 @@
         "zh": "爪耙"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\n[gold]Conjure[/gold].",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]念咒[/gold]。"
+        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\n[gold]Conjure[/gold].",
+        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n[gold]念咒[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -16070,10 +16072,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 8
+        "Damage": 8,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/awakened-text.webp",
       "deprecated": false,
@@ -16111,8 +16115,8 @@
         "zh": "爪肆"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\n[gold]Conjure[/gold] twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]念咒[/gold]两次。"
+        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\n[gold]Conjure[/gold] twice.",
+        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n[gold]念咒[/gold]两次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -24926,7 +24930,7 @@
       },
       "description": {
         "en": "Add [gold]Retain[/gold] to {Cards:plural:a card|{Cards:diff()} cards} in your [gold]Hand[/gold].",
-        "zh": "给[gold]手牌[/gold]中的{Cards:diff()}张牌添加[gold]保留[/gold]。"
+        "zh": "抽{Cards:diff()}张牌。给[gold]手牌[/gold]中的{Cards:diff()}张随机技能牌添加[gold]保留[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -24944,7 +24948,7 @@
         "zh": "第一勇士"
       },
       "cost": 1,
-      "upgradeCost": null,
+      "upgradeCost": 0,
       "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
@@ -24963,10 +24967,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Cards": 2
+        "Cards": 2,
+        "CostUpgradeBy": -1
       },
       "upgradeDynamicValues": {
-        "Cards": 2
+        "Cards": 2,
+        "CostUpgradeBy": -1
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -24976,16 +24982,7 @@
       "hasConjure": false,
       "isSpell": false,
       "attachedCardTips": [],
-      "descriptionKeywordPrefix": [
-        {
-          "mode": "add",
-          "style": null,
-          "label": {
-            "en": "Retain.",
-            "zh": "保留。"
-          }
-        }
-      ],
+      "descriptionKeywordPrefix": [],
       "descriptionKeywordSuffix": [
         {
           "mode": "always",
@@ -25574,8 +25571,8 @@
         "zh": "偷袭"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\nIf the enemy is a Boss, deal damage two more times. If not, [gold]Stun[/gold] it.",
-        "zh": "造成{Damage:diff()}点伤害。\n如果目标是Boss，额外攻击两次。否则，将其[gold]击晕[/gold]。"
+        "en": "Deal {Damage:diff()} damage.\nIf the enemy is a Boss, deal damage {Repeat:diff()} more times. If not, [gold]Stun[/gold] it.",
+        "zh": "造成{Damage:diff()}点伤害。\n如果目标是Boss，额外攻击{Repeat:diff()}次。否则，将其[gold]击晕[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -25613,10 +25610,12 @@
       },
       "dynamicValues": {
         "Damage": 5,
+        "Repeat": 2,
         "CostUpgradeBy": -1
       },
       "upgradeDynamicValues": {
         "Damage": 5,
+        "Repeat": 2,
         "CostUpgradeBy": -1
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
@@ -27177,7 +27176,7 @@
         "zh": "处决"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.",
+        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.",
         "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。"
       },
       "upgradeDescription": {
@@ -27263,7 +27262,7 @@
       },
       "description": {
         "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nPerform twice without exiting your [gold]Stance[/gold]: ",
-        "zh": "造成{Damage:diff()}点伤害4次。\n重复两次且不退出[gold]姿态[/gold]："
+        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n重复两次且不退出[gold]姿态[/gold]："
       },
       "upgradeDescription": {
         "en": "",
@@ -27549,8 +27548,8 @@
         "zh": "刃扇"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Berserker Combo[/gold]:\nDeals damage twice.",
-        "zh": "对所有敌人造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n造成两次伤害。"
+        "en": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Berserker Combo[/gold]:\nDeals damage {Repeat:diff()} times.",
+        "zh": "对所有敌人造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n改为造成{Repeat:diff()}次伤害。"
       },
       "upgradeDescription": {
         "en": "",
@@ -27587,10 +27586,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 5
+        "Damage": 5,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 7
+        "Damage": 7,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -27657,7 +27658,7 @@
       },
       "description": {
         "en": "Deal {Damage:diff()} damage.\n[gold]Defensive Combo[/gold]:\nGain {CounterPower:diff()} [gold]Counter[/gold].",
-        "zh": "造成{Damage:diff()}点伤害。\n[gold]防守连段[/gold]：\n获得{CounterPower:diff()}点[gold]反击[/gold]。"
+        "zh": "造成{Damage:diff()}点伤害。\n[gold]防守连段[/gold]：\n获得{CounterPower:diff()}点[gold]反击[/gold]。\n获得{Block:diff()}点[gold]格挡[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -27682,7 +27683,7 @@
       "img": "assets/catfall/cards/champ-flash_strike.webp",
       "stats": {
         "damage": 6,
-        "block": null,
+        "block": 5,
         "magic": null,
         "secondMagic": null,
         "thirdMagic": null,
@@ -27691,15 +27692,17 @@
       },
       "upgradeStats": {
         "damage": 9,
-        "block": null
+        "block": 7
       },
       "dynamicValues": {
         "Damage": 6,
-        "CounterPower": 6
+        "CounterPower": 5,
+        "Block": 5
       },
       "upgradeDynamicValues": {
         "Damage": 9,
-        "CounterPower": 9
+        "CounterPower": 7,
+        "Block": 7
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -29443,8 +29446,8 @@
         "zh": "精准戳刺"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\n[gold]Berserker Combo[/gold]: \nDeal {Damage:diff()} damage.\n[gold]Defensive Combo[/gold]: \nGain {Block:diff()} [gold]Block[/gold].",
-        "zh": "造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n造成{Damage:diff()}点伤害。\n[gold]防守连段[/gold]：\n获得{Block:diff()}点[gold]格挡[/gold]。"
+        "en": "Deal {Damage:diff()} damage.\n[gold]Berserker Combo[/gold]: \nDeals damage {Repeat:diff()} times.\n[gold]Defensive Combo[/gold]: \nGain {Block:diff()} [gold]Block[/gold].",
+        "zh": "造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n改为造成{Repeat:diff()}次伤害。\n[gold]防守连段[/gold]：\n获得{Block:diff()}点[gold]格挡[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -29482,11 +29485,13 @@
       },
       "dynamicValues": {
         "Damage": 6,
-        "Block": 6
+        "Block": 6,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
         "Damage": 8,
-        "Block": 8
+        "Block": 8,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -29663,8 +29668,8 @@
         "zh": "连续打击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.\nA random \"Strike\" card in your [gold]Hand[/gold] costs 0{energyPrefix:energyIcons(1)} this turn.",
-        "zh": "造成{Damage:diff()}点伤害两次。\n[gold]手牌[/gold]中随机一张“打击”牌在本回合耗能变为0{energyPrefix:energyIcons(1)}。"
+        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nA random \"Strike\" card in your [gold]Hand[/gold] costs 0{energyPrefix:energyIcons(1)} this turn.",
+        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。\n[gold]手牌[/gold]中随机一张“打击”牌在本回合耗能变为0{energyPrefix:energyIcons(1)}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -29701,10 +29706,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 4,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -30409,8 +30416,8 @@
         "zh": "护盾猛掷"
       },
       "description": {
-        "en": "Deal damage equal to your [gold]Block[/gold] twice.\nIf not in [gold]Defensive[/gold], don't gain [gold]Block[/gold] from cards next turn.{InCombat:cond:\n(Deal {CalculatedDamage:diff()} damage twice)|}",
-        "zh": "造成等同于你[gold]格挡[/gold]的伤害两次。{InCombat:\n（造成{CalculatedDamage:diff()}点伤害两次）|}"
+        "en": "Deal damage equal to your [gold]Block[/gold] {Repeat:diff()} times.\nIf not in [gold]Defensive[/gold], don't gain [gold]Block[/gold] from cards next turn.{InCombat:cond:\n(Deal {CalculatedDamage:diff()} damage {Repeat:diff()} times)|}",
+        "zh": "造成等同于你[gold]格挡[/gold]的伤害{Repeat:diff()}次。{InCombat:\n（造成{CalculatedDamage:diff()}点伤害{Repeat:diff()}次）|}"
       },
       "upgradeDescription": {
         "en": "",
@@ -45741,8 +45748,8 @@
         "zh": "追踪射击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。"
+        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.",
+        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -46268,8 +46275,8 @@
         "zh": "回身击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage twice.",
-        "zh": "造成{Damage:diff()}点伤害两次。"
+        "en": "Deal {Damage:diff()} damage {Repeat:diff()} times.",
+        "zh": "造成{Damage:diff()}点伤害{Repeat:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -46306,10 +46313,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 7
+        "Damage": 7,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 9
+        "Damage": 9,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/hexaghost-text.webp",
       "deprecated": false,
@@ -52913,8 +52922,8 @@
         "zh": "亡灵哀号"
       },
       "description": {
-        "en": "[afterlife]Deal[/afterlife] {Damage:diff()} [afterlife]damage to ALL enemies[/afterlife] twice.",
-        "zh": "[afterlife]对所有敌人造成[/afterlife]{Damage:diff()}[afterlife]点伤害[/afterlife]2次。"
+        "en": "[afterlife]Deal[/afterlife] {Damage:diff()} [afterlife]damage to ALL enemies[/afterlife] {Repeat:diff()} times.",
+        "zh": "[afterlife]对所有敌人造成[/afterlife]{Damage:diff()}[afterlife]点伤害[/afterlife]{Repeat:diff()}次。"
       },
       "upgradeDescription": {
         "en": "",
@@ -52951,10 +52960,12 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 4,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "Repeat": 2
       },
       "energyIcon": "assets/catfall/energy-icons/hexaghost-text.webp",
       "deprecated": false,
