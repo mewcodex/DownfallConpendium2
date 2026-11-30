@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:01:27.955312Z",
+  "generatedAt": "2026-11-30T07:16:52.870469Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -784,7 +784,7 @@
     "SLIMEBOUND": "assets/catfall/energy-icons/slimebound.webp",
     "SNECKO": "assets/catfall/energy-icons/snecko.webp"
   },
-  "cardCount": 784,
+  "cardCount": 785,
   "cards": [
     {
       "id": "AUTOMATON-ALLOCATE",
@@ -24811,7 +24811,7 @@
         "zh": "第一勇士"
       },
       "cost": 1,
-      "upgradeCost": null,
+      "upgradeCost": 0,
       "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
@@ -24831,11 +24831,13 @@
       },
       "dynamicValues": {
         "ArenaMasteryBerserkerPower": 1,
-        "ArenaMasteryDefensivePower": 3
+        "ArenaMasteryDefensivePower": 5,
+        "CostUpgradeBy": -1
       },
       "upgradeDynamicValues": {
         "ArenaMasteryBerserkerPower": 1,
-        "ArenaMasteryDefensivePower": 4
+        "ArenaMasteryDefensivePower": 5,
+        "CostUpgradeBy": -1
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -24904,7 +24906,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -25126,7 +25128,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -25704,7 +25706,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -26307,7 +26309,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -26866,8 +26868,8 @@
             "zh": "终极姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
-            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机消耗[blue]{Cards}[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
+            "en": "At the end of your turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -26961,7 +26963,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -27743,7 +27745,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -28038,7 +28040,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -28133,8 +28135,8 @@
             "zh": "终极姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
-            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机消耗[blue]{Cards}[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
+            "en": "At the end of your turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -29532,7 +29534,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -29643,7 +29645,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -29923,7 +29925,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -30280,7 +30282,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -30494,7 +30496,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -30767,7 +30769,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -30930,6 +30932,84 @@
       "attachedCardTips": [],
       "descriptionKeywordPrefix": [],
       "descriptionKeywordSuffix": [],
+      "dynamicDescriptionLines": [],
+      "catfall": true
+    },
+    {
+      "id": "CHAMP-STANCE_DANCE_CROWN",
+      "codeName": "StanceDanceCrown",
+      "name": {
+        "en": "Champion's Crown",
+        "zh": "冠军王冠"
+      },
+      "description": {
+        "en": "Choose a [gold]Stance[/gold] to Enter.",
+        "zh": "选择一个[gold]姿态[/gold]进入。"
+      },
+      "upgradeDescription": {
+        "en": "",
+        "zh": ""
+      },
+      "extendedDescription": {
+        "en": [],
+        "zh": []
+      },
+      "type": "SKILL",
+      "rarity": "TOKEN",
+      "color": "COLORLESS",
+      "colorName": {
+        "en": "Colorless",
+        "zh": "无色"
+      },
+      "cost": 0,
+      "upgradeCost": null,
+      "canUpgrade": false,
+      "target": "Self",
+      "isFinisher": false,
+      "img": "assets/catfall/cards/champ-stance_dance_crown.webp",
+      "stats": {
+        "damage": null,
+        "block": null,
+        "magic": null,
+        "secondMagic": null,
+        "thirdMagic": null,
+        "secondDamage": null,
+        "selfDamage": null
+      },
+      "upgradeStats": {
+        "damage": null,
+        "block": null
+      },
+      "dynamicValues": {},
+      "upgradeDynamicValues": {},
+      "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
+      "deprecated": false,
+      "notInPool": false,
+      "attachedTips": [],
+      "visualColor": "CHAMP",
+      "hasConjure": false,
+      "isSpell": false,
+      "attachedCardTips": [],
+      "descriptionKeywordPrefix": [
+        {
+          "mode": "always",
+          "style": null,
+          "label": {
+            "en": "Retain.",
+            "zh": "保留。"
+          }
+        }
+      ],
+      "descriptionKeywordSuffix": [
+        {
+          "mode": "always",
+          "style": null,
+          "label": {
+            "en": "Exhaust.",
+            "zh": "消耗。"
+          }
+        }
+      ],
       "dynamicDescriptionLines": [],
       "catfall": true
     },
@@ -31583,7 +31663,7 @@
             "zh": "防守姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
             "zh": "[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
@@ -31787,8 +31867,8 @@
             "zh": "终极姿态"
           },
           "description": {
-            "en": "{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Counter[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
-            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机消耗[blue]{Cards}[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
+            "en": "At the end of your turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
