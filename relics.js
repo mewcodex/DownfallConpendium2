@@ -1448,8 +1448,8 @@ async function init() {
   applyI18nText();
 
   const [relicRes, cardRes] = await Promise.all([
-    fetch(state.catfall ? "data/catfall-relics.json?v=20261127" : "data/relics.json?v=20261128-slimeboss"),
-    fetch(state.catfall ? "data/catfall-cards.json?v=20261127-2" : "data/cards.json?v=20261128-slimeboss"),
+    fetch(state.catfall ? "data/catfall-relics.json?v=20261130-gremlins" : "data/relics.json?v=20261128-slimeboss"),
+    fetch(state.catfall ? "data/catfall-cards.json?v=20261130-gremlins" : "data/cards.json?v=20261128-slimeboss"),
   ]);
 
   if (!relicRes.ok) throw new Error(`Failed to load relic data: ${relicRes.status}`);

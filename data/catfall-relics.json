@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:16:52.870469Z",
+  "generatedAt": "2026-11-30T10:48:57.328021Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -773,7 +773,7 @@
     "en": [],
     "zh": []
   },
-  "relicCount": 110,
+  "relicCount": 124,
   "relics": [
     {
       "id": "AUTOMATON-BOTTLED_CODE",
@@ -3166,6 +3166,553 @@
           "icon": null
         }
       ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-FRAGMENTATION_GRENADE",
+      "codeName": "FragmentationGrenade",
+      "name": {
+        "en": "Fragmentation Grenade",
+        "zh": "破片手雷"
+      },
+      "description": {
+        "en": "Damage dealt to random enemies is increased by 3.",
+        "zh": "随机对敌人造成的伤害增加3点。"
+      },
+      "rarity": "UNCOMMON",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-fragmentation_grenade.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "attachedTips": [],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-GREMLIN_BOMB",
+      "codeName": "GremlinBomb",
+      "name": {
+        "en": "Gremlin Bomb",
+        "zh": "地精炸弹"
+      },
+      "description": {
+        "en": "Whenever a Gremlin dies, deal [blue]{Damage}[/blue] damage to ALL enemies.",
+        "zh": "当地精死亡时，对所有敌人造成[blue]{Damage}[/blue]点伤害。"
+      },
+      "rarity": "RARE",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-gremlin_bomb.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "Damage": 30
+      },
+      "attachedTips": [
+        {
+          "id": "GREMLINS-GREMLIN_POWER",
+          "name": {
+            "en": "Gremlins",
+            "zh": "地精"
+          },
+          "description": {
+            "en": "[gold]Mad Gremlin[/gold]:\nWhenever you are attacked, gain [blue]2[/blue] [gold]Strength[/gold] this turn.\n[gold]Sneak Gremlin[/gold]: \nWhenever you play an Attack, deal [blue]2[/blue] damage to a random enemy.\nAttacks that cost [blue]0[/blue] cost deal [blue]2[/blue] additional damage.\n[gold]Shield Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]2[/blue] [gold]Block[/gold].\n[gold]Fat Gremlin[/gold]:\nWhenever you play an Attack, apply [blue]1[/blue] [gold]Weak[/gold] to target enemy.\n[gold]Wizard Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]1[/blue] [gold]Wiz[/gold].\n[gold]Gremlin Nob[/gold]:\nAt the start of your turn, add [blue]1[/blue] [gold]Bellow[/gold], [gold]Skull Bash[/gold] and [gold]Rush[/gold] to your [gold]Hand[/gold].",
+            "zh": "[gold]火大地精[/gold]：\n每当你受到攻击时，本回合获得[blue]2[/blue]点[gold]力量[/gold]。\n[gold]卑鄙地精[/gold]：\n每当你打出攻击牌时，对随机敌人造成[blue]2[/blue]点伤害。\n费用为[blue]0[/blue]的攻击牌造成[blue]2[/blue]点额外伤害。\n[gold]持盾地精[/gold]：\n每当你打出技能牌时，获得[blue]2[/blue]点[gold]格挡[/gold]。\n[gold]胖地精[/gold]：\n每当你打出攻击牌时，给予目标敌人[blue]1[/blue]层[gold]虚弱[/gold]。\n[gold]地精法师[/gold]：\n每当你打出技能牌时，获得[blue]1[/blue]点[gold]法力[/gold]。\n[gold]地精大块头[/gold]：\n在你的回合开始时，将[blue]1[/blue]张[gold]怒吼[/gold]、[gold]颅骨重击[/gold]和[gold]冲锋[/gold]加入你的[gold]手牌[/gold]。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-GREMLIN_GRAVESTONE",
+      "codeName": "GremlinGravestone",
+      "name": {
+        "en": "Gremlin Gravestone",
+        "zh": "地精墓碑"
+      },
+      "description": {
+        "en": "Dead Gremlins can be Resurrected at Rest Sites as a Free Action.",
+        "zh": "可在休息处随机复活（自由行动）一名死亡的地精。"
+      },
+      "rarity": "RARE",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-gremlin_gravestone.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "attachedTips": [
+        {
+          "id": "GREMLINS-GREMLIN_POWER",
+          "name": {
+            "en": "Gremlins",
+            "zh": "地精"
+          },
+          "description": {
+            "en": "[gold]Mad Gremlin[/gold]:\nWhenever you are attacked, gain [blue]2[/blue] [gold]Strength[/gold] this turn.\n[gold]Sneak Gremlin[/gold]: \nWhenever you play an Attack, deal [blue]2[/blue] damage to a random enemy.\nAttacks that cost [blue]0[/blue] cost deal [blue]2[/blue] additional damage.\n[gold]Shield Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]2[/blue] [gold]Block[/gold].\n[gold]Fat Gremlin[/gold]:\nWhenever you play an Attack, apply [blue]1[/blue] [gold]Weak[/gold] to target enemy.\n[gold]Wizard Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]1[/blue] [gold]Wiz[/gold].\n[gold]Gremlin Nob[/gold]:\nAt the start of your turn, add [blue]1[/blue] [gold]Bellow[/gold], [gold]Skull Bash[/gold] and [gold]Rush[/gold] to your [gold]Hand[/gold].",
+            "zh": "[gold]火大地精[/gold]：\n每当你受到攻击时，本回合获得[blue]2[/blue]点[gold]力量[/gold]。\n[gold]卑鄙地精[/gold]：\n每当你打出攻击牌时，对随机敌人造成[blue]2[/blue]点伤害。\n费用为[blue]0[/blue]的攻击牌造成[blue]2[/blue]点额外伤害。\n[gold]持盾地精[/gold]：\n每当你打出技能牌时，获得[blue]2[/blue]点[gold]格挡[/gold]。\n[gold]胖地精[/gold]：\n每当你打出攻击牌时，给予目标敌人[blue]1[/blue]层[gold]虚弱[/gold]。\n[gold]地精法师[/gold]：\n每当你打出技能牌时，获得[blue]1[/blue]点[gold]法力[/gold]。\n[gold]地精大块头[/gold]：\n在你的回合开始时，将[blue]1[/blue]张[gold]怒吼[/gold]、[gold]颅骨重击[/gold]和[gold]冲锋[/gold]加入你的[gold]手牌[/gold]。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-GREMLIN_LEADERS_VOUCHER",
+      "codeName": "GremlinLeadersVoucher",
+      "name": {
+        "en": "Gremlin Leader's Voucher",
+        "zh": "领头代付"
+      },
+      "description": {
+        "en": "Gain {Energy:energyIcons()} at the start of your turn.\nUpon pickup, permanently lose a Gremlin.",
+        "zh": "在你的回合开始时，获得{Energy:energyIcons()}。\n拾起时，本局游戏永久失去一名地精。"
+      },
+      "rarity": "SPECIAL",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-gremlin_leaders_voucher.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "Energy": 1
+      },
+      "attachedTips": [
+        {
+          "id": "GREMLINS-GREMLIN_POWER",
+          "name": {
+            "en": "Gremlins",
+            "zh": "地精"
+          },
+          "description": {
+            "en": "[gold]Mad Gremlin[/gold]:\nWhenever you are attacked, gain [blue]2[/blue] [gold]Strength[/gold] this turn.\n[gold]Sneak Gremlin[/gold]: \nWhenever you play an Attack, deal [blue]2[/blue] damage to a random enemy.\nAttacks that cost [blue]0[/blue] cost deal [blue]2[/blue] additional damage.\n[gold]Shield Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]2[/blue] [gold]Block[/gold].\n[gold]Fat Gremlin[/gold]:\nWhenever you play an Attack, apply [blue]1[/blue] [gold]Weak[/gold] to target enemy.\n[gold]Wizard Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]1[/blue] [gold]Wiz[/gold].\n[gold]Gremlin Nob[/gold]:\nAt the start of your turn, add [blue]1[/blue] [gold]Bellow[/gold], [gold]Skull Bash[/gold] and [gold]Rush[/gold] to your [gold]Hand[/gold].",
+            "zh": "[gold]火大地精[/gold]：\n每当你受到攻击时，本回合获得[blue]2[/blue]点[gold]力量[/gold]。\n[gold]卑鄙地精[/gold]：\n每当你打出攻击牌时，对随机敌人造成[blue]2[/blue]点伤害。\n费用为[blue]0[/blue]的攻击牌造成[blue]2[/blue]点额外伤害。\n[gold]持盾地精[/gold]：\n每当你打出技能牌时，获得[blue]2[/blue]点[gold]格挡[/gold]。\n[gold]胖地精[/gold]：\n每当你打出攻击牌时，给予目标敌人[blue]1[/blue]层[gold]虚弱[/gold]。\n[gold]地精法师[/gold]：\n每当你打出技能牌时，获得[blue]1[/blue]点[gold]法力[/gold]。\n[gold]地精大块头[/gold]：\n在你的回合开始时，将[blue]1[/blue]张[gold]怒吼[/gold]、[gold]颅骨重击[/gold]和[gold]冲锋[/gold]加入你的[gold]手牌[/gold]。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-IMPECCABLE_PECS",
+      "codeName": "ImpeccablePecs",
+      "name": {
+        "en": "Impeccable Pecs",
+        "zh": "完美胸肌"
+      },
+      "description": {
+        "en": "Whenever you gain [gold]Strength[/gold], gain an equal amount of [gold]Temporary HP[/gold].\nStart each combat with 1 [gold]Strength[/gold].",
+        "zh": "每当你获得[gold]力量[/gold]时，获得等量[gold]临时生命[/gold]。\n每场战斗开始时，获得1点[gold]力量[/gold]。"
+      },
+      "rarity": "UNCOMMON",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-impeccable_pecs.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "StrengthPower": 1
+      },
+      "attachedTips": [
+        {
+          "id": "GREMLINS-TEMP_HP_POWER",
+          "name": {
+            "en": "Temp HP",
+            "zh": "临时生命"
+          },
+          "description": {
+            "en": "Until end of combat, prevents damage to HP.",
+            "zh": "持续至战斗结束，防止生命值受到伤害。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        },
+        {
+          "id": "DOWNFALL-TEMP_HP_POWER",
+          "name": {
+            "en": "Temp HP",
+            "zh": "临时生命"
+          },
+          "description": {
+            "en": "Until end of combat, prevents damage to HP.",
+            "zh": "直到战斗结束，阻止你受到的生命值损失。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-MAGIC_MALLET",
+      "codeName": "MagicMallet",
+      "name": {
+        "en": "Magic Mallet",
+        "zh": "魔槌"
+      },
+      "description": {
+        "en": "Whenever you apply [gold]Weak[/gold], gain [blue]{WizPower}[/blue] [gold]Wiz[/gold], up to 3 times per turn.",
+        "zh": "每回合，你前[blue]3[/blue]次给予[gold]虚弱[/gold]时，获得[blue]{WizPower}[/blue]点[gold]法力[/gold]。"
+      },
+      "rarity": "UNCOMMON",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-magic_mallet.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "MaxUses": 3,
+        "WizPower": 1,
+        "MaxUsesBase": 3,
+        "MaxUsesExtra": 1
+      },
+      "attachedTips": [
+        {
+          "id": "GREMLINS-WIZ_POWER",
+          "name": {
+            "en": "Wiz",
+            "zh": "法力"
+          },
+          "description": {
+            "en": "When you have at least [blue]3[/blue] [gold]Wiz[/gold], your next Attack deals [blue]7[/blue] additional damage. ",
+            "zh": "当你拥有至少[blue]3[/blue]点[gold]法力[/gold]时，你的下一次攻击造成[blue]7[/blue]点额外伤害。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": "WizPower",
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-MOB_LEADERS_CROWN",
+      "codeName": "MobLeadersCrown",
+      "name": {
+        "en": "Mob Leader's Crown",
+        "zh": "首领之冠"
+      },
+      "description": {
+        "en": "The first time you shuffle your [gold]Draw Pile[/gold] each turn, gain {Energy:energyIcons()}, draw [blue]{Cards}[/blue] card, and [gold]Swap[/gold] to the next Gremlin.",
+        "zh": "The first time you shuffle your [gold]Draw Pile[/gold] each turn, gain {Energy:energyIcons()}, draw [blue]{Cards}[/blue] card, and [gold]Swap[/gold] to the next Gremlin."
+      },
+      "rarity": "STARTER",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-mob_leaders_crown.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "Energy": 1,
+        "Cards": 1
+      },
+      "attachedTips": [],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-MOB_LEADERS_STAFF",
+      "codeName": "MobLeadersStaff",
+      "name": {
+        "en": "Mob Leader's Staff",
+        "zh": "首领之角"
+      },
+      "description": {
+        "en": "At the start of each combat, gain {Energy:energyIcons()}, draw [blue]{Cards}[/blue] {Cards:plural:card|cards}, and [gold]Swap[/gold] to the next Gremlin.",
+        "zh": "At the start of each combat, gain {Energy:energyIcons()}, draw [blue]{Cards}[/blue] {Cards:plural:card|cards}, and [gold]Swap[/gold] to the next Gremlin."
+      },
+      "rarity": "STARTER",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-mob_leaders_staff.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "Energy": 1,
+        "Cards": 1
+      },
+      "attachedTips": [],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-SHORT_STATUE",
+      "codeName": "ShortStatue",
+      "name": {
+        "en": "Short Statue",
+        "zh": "小个子雕像"
+      },
+      "description": {
+        "en": "The first time a Gremlin would die each combat, heal it to 75% of your Max HP instead.",
+        "zh": "The first time a Gremlin would die each combat, heal it to 75% of your Max HP instead."
+      },
+      "rarity": "SPECIAL",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-short_statue.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "attachedTips": [],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-STOLEN_MERCHANDISE",
+      "codeName": "StolenMerchandise",
+      "name": {
+        "en": "Stolen MercHandise",
+        "zh": "被盗商品"
+      },
+      "description": {
+        "en": "Whenever you Swap, gain an Echo of a random Colorless card. At the start of combat, the Merchant gains 2 Strength.",
+        "zh": "Whenever you Swap, gain an Echo of a random Colorless card. At the start of combat, the Merchant gains 2 Strength."
+      },
+      "rarity": "BOSS",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-stolen_merchandise.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "attachedTips": [
+        {
+          "id": "DOWNFALL-ECHO",
+          "name": {
+            "en": "Echo",
+            "zh": "回响"
+          },
+          "description": {
+            "en": "Echoes are copies of cards with [gold]Ethereal[/gold] and [gold]Exhaust[/gold].\nEchoes cannot be Echoed.",
+            "zh": "回响是具有[gold]虚无[/gold]和[gold]消耗[/gold]的卡牌复制品。\n回响无法被再次回响。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        },
+        {
+          "id": "AWAKENED-CHANT",
+          "name": {
+            "en": "Chant",
+            "zh": "吟唱"
+          },
+          "description": {
+            "en": "Cards with Chant effects become more powerful for the rest of combat if the last played card in combat was a Power card.",
+            "zh": "带有该关键词的牌被打出时，如果打出的上一张牌是能力牌，则会在本场战斗中激活吟唱效果。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-TAG_TEAMWORK",
+      "codeName": "TagTeamwork",
+      "name": {
+        "en": "Tag Teamwork",
+        "zh": "并肩作战"
+      },
+      "description": {
+        "en": "Whenever you draw [gold]Tag Team[/gold], draw another card.\nUpon pickup, add two copies of [gold]Tag Team[/gold] to your [gold]Deck[/gold]. ",
+        "zh": "Whenever you draw [gold]Tag Team[/gold], draw another card.\nUpon pickup, add two copies of [gold]Tag Team[/gold] to your [gold]Deck[/gold]. "
+      },
+      "rarity": "BOSS",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-tag_teamwork.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "attachedTips": [],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-WIZARD_HAT",
+      "codeName": "WizardHat",
+      "name": {
+        "en": "Wizard Hat",
+        "zh": "巫师帽"
+      },
+      "description": {
+        "en": "Whenever you consume [gold]Wiz[/gold], remove a debuff at random.",
+        "zh": "Whenever you consume [gold]Wiz[/gold], remove a debuff at random."
+      },
+      "rarity": "UNCOMMON",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-wizard_hat.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {},
+      "attachedTips": [
+        {
+          "id": "GREMLINS-WIZ_POWER",
+          "name": {
+            "en": "Wiz",
+            "zh": "法力"
+          },
+          "description": {
+            "en": "When you have at least [blue]3[/blue] [gold]Wiz[/gold], your next Attack deals [blue]7[/blue] additional damage. ",
+            "zh": "当你拥有至少[blue]3[/blue]点[gold]法力[/gold]时，你的下一次攻击造成[blue]7[/blue]点额外伤害。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        },
+        {
+          "id": "SLIMEBOSS-CONSUME",
+          "name": {
+            "en": "Consume",
+            "zh": "吞食"
+          },
+          "description": {
+            "en": "Bonus effect which activates when an Attack is used on an enemy who has [gold]Goop[/gold].",
+            "zh": "当攻击拥有[gold]黏液[/gold]的敌人时，触发额外效果。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-WIZARD_STAFF",
+      "codeName": "WizardStaff",
+      "name": {
+        "en": "Wizard Staff",
+        "zh": "法师杖"
+      },
+      "description": {
+        "en": "[gold]Wiz[/gold] deals [blue]{Damage}[/blue] additional damage.",
+        "zh": "[gold]Wiz[/gold] deals [blue]{Damage}[/blue] additional damage."
+      },
+      "rarity": "RARE",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-wizard_staff.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "Damage": 7
+      },
+      "attachedTips": [
+        {
+          "id": "GREMLINS-WIZ_POWER",
+          "name": {
+            "en": "Wiz",
+            "zh": "法力"
+          },
+          "description": {
+            "en": "When you have at least [blue]3[/blue] [gold]Wiz[/gold], your next Attack deals [blue]7[/blue] additional damage. ",
+            "zh": "当你拥有至少[blue]3[/blue]点[gold]法力[/gold]时，你的下一次攻击造成[blue]7[/blue]点额外伤害。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "attachedCardTips": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-WOUND_POKER",
+      "codeName": "WoundPoker",
+      "name": {
+        "en": "Wound Poker",
+        "zh": "烧火棍"
+      },
+      "description": {
+        "en": "At the end of each turn, deal [blue]{Damage}[/blue] damage to each [gold]Weakened[/gold] enemy.",
+        "zh": "At the end of each turn, deal [blue]{Damage}[/blue] damage to each [gold]Weakened[/gold] enemy."
+      },
+      "rarity": "COMMON",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "img": "assets/catfall/relics/gremlins-wound_poker.webp",
+      "imageResource": "",
+      "deprecated": false,
+      "dynamicValues": {
+        "Damage": 4
+      },
+      "attachedTips": [],
       "attachedCardTips": [],
       "catfall": true
     },
