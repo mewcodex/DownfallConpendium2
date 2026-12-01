@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:48:57.328021Z",
+  "generatedAt": "2026-12-01T09:32:59.326251Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -785,7 +785,7 @@
     "SLIMEBOUND": "assets/catfall/energy-icons/slimebound.webp",
     "SNECKO": "assets/catfall/energy-icons/snecko.webp"
   },
-  "cardCount": 866,
+  "cardCount": 868,
   "cards": [
     {
       "id": "AUTOMATON-ALLOCATE",
@@ -26854,8 +26854,8 @@
             "zh": "终极姿态"
           },
           "description": {
-            "en": "At the end of your turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
-            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
+            "en": "At the start of your next turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "zh": "在你的下回合开始时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -27804,14 +27804,14 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": 15,
+        "damage": 9,
         "block": null
       },
       "dynamicValues": {
         "Damage": 6
       },
       "upgradeDynamicValues": {
-        "Damage": 15
+        "Damage": 9
       },
       "energyIcon": "assets/catfall/energy-icons/champ-text.webp",
       "deprecated": false,
@@ -28121,8 +28121,8 @@
             "zh": "终极姿态"
           },
           "description": {
-            "en": "At the end of your turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
-            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
+            "en": "At the start of your next turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "zh": "在你的下回合开始时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -31881,8 +31881,8 @@
             "zh": "终极姿态"
           },
           "description": {
-            "en": "At the end of your turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
-            "zh": "[gold]技术奖励[/gold]：\n在你的回合结束时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
+            "en": "At the start of your next turn, randomly [gold]Exhaust[/gold] [blue]1[/blue] Status or Curse card.\n{Infinite:cond:Whenever|The next {Charges:plural:time|[blue]{}[/blue] times}} you play a Skill, gain [blue]{BerserkerSkill}[/blue] [gold]Vigor[/gold] and [blue]{DefensiveSkill}[/blue] [gold]Stretch[/gold].\nWhenever a [gold]Finisher[/gold] is triggered, gain [blue]{BerserkerFinisher}[/blue] [gold]Strength[/gold] and [blue]{DefensiveFinisher}[/blue] [gold]Block[/gold].",
+            "zh": "在你的下回合开始时，随机[gold]消耗[/gold][blue]1[/blue]张状态或诅咒牌。\n[gold]技术奖励[/gold]：\n{Infinite:cond:每当你打出一张技能牌时|你下[blue]{Charges}[/blue]次打出一张技能牌时}，获得[blue]{BerserkerSkill}[/blue]点[gold]活力[/gold]和[blue]{DefensiveSkill}[/blue]层[gold]拉伸[/gold]。\n[gold]终结技[/gold]：\n每当你触发[gold]终结技[/gold]时，获得[blue]{BerserkerFinisher}[/blue]点[gold]力量[/gold]和[blue]{DefensiveFinisher}[/blue]点[gold]格挡[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -39554,8 +39554,8 @@
         "zh": "力量窃取"
       },
       "description": {
-        "en": "Apply {WeakPower:diff()} [gold]Weak[/gold].\n[gold]Steal[/gold] {StrengthPower:diff()} [gold]Strength[/gold].",
-        "zh": "给予{WeakPower:diff()}层[gold]虚弱[/gold]。\n[gold]偷取[/gold]层{StrengthPower:diff()}[gold]力量[/gold]。"
+        "en": "[gold]Steal[/gold] {StrengthPower:diff()} [gold]Strength[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold].",
+        "zh": "[gold]偷取[/gold]{StrengthPower:diff()}点[gold]力量[/gold]。\n给予{WeakPower:diff()}层[gold]虚弱[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -39835,13 +39835,13 @@
         "block": null
       },
       "dynamicValues": {
-        "Strength": 2,
-        "StrengthBase": 2,
+        "Strength": 0,
+        "StrengthBase": 0,
         "StrengthExtra": 1
       },
       "upgradeDynamicValues": {
         "Strength": 2,
-        "StrengthBase": 2,
+        "StrengthBase": 0,
         "StrengthExtra": 1
       },
       "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
@@ -42451,8 +42451,8 @@
         "zh": "无限护甲"
       },
       "description": {
-        "en": "At the start of your turn, draw a card and add a [gold]Ward[/gold] into your [gold]Discard Pile[/gold].",
-        "zh": "在你的回合开始时抽一张牌，将一张[gold]守卫[/gold]加入你的[gold]弃牌堆[/gold]。"
+        "en": "At the start of your turn, draw a card and add a [gold]Ward+[/gold] into your [gold]Discard Pile[/gold].",
+        "zh": "在你的回合开始时抽一张牌，将一张[gold]守卫+[/gold]加入你的[gold]弃牌堆[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -42507,8 +42507,8 @@
             "zh": "无限护甲"
           },
           "description": {
-            "en": "At the start of your turn, add a [gold]Ward[/gold] into your [gold]Discard Pile[/gold].",
-            "zh": "在你的回合开始时，将一张[gold]守卫[/gold]加入你的[gold]弃牌堆[/gold]。"
+            "en": "At the start of your turn, add a [gold]Ward+[/gold] into your [gold]Discard Pile[/gold].",
+            "zh": "在你的回合开始时，将一张[gold]守卫+[/gold]加入你的[gold]弃牌堆[/gold]。"
           },
           "dynamicValues": {},
           "sourceValueKey": "InfiniteBlocksPower",
@@ -42518,7 +42518,13 @@
       "visualColor": "GREMLIN",
       "hasConjure": false,
       "isSpell": false,
-      "attachedCardTips": [],
+      "attachedCardTips": [
+        {
+          "id": "GREMLINS-WARD",
+          "upgraded": false,
+          "upgradeWithParent": false
+        }
+      ],
       "descriptionKeywordPrefix": [
         {
           "mode": "add",
@@ -44828,6 +44834,117 @@
       "catfall": true
     },
     {
+      "id": "GREMLINS-SHORT_STATUE",
+      "codeName": "ShortStatue",
+      "name": {
+        "en": "Short Statue",
+        "zh": "小个子雕像"
+      },
+      "description": {
+        "en": "The next time a Gremlin would die, heal it to 75% of your Max HP instead.",
+        "zh": "你下一次有地精将死亡时，改为将其治疗至你最大生命值的75%。"
+      },
+      "upgradeDescription": {
+        "en": "",
+        "zh": ""
+      },
+      "extendedDescription": {
+        "en": [],
+        "zh": []
+      },
+      "type": "SKILL",
+      "rarity": "ANCIENT",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "cost": 0,
+      "upgradeCost": null,
+      "canUpgrade": true,
+      "target": "Self",
+      "isFinisher": false,
+      "img": "assets/catfall/cards/gremlins-short_statue.webp",
+      "stats": {
+        "damage": null,
+        "block": null,
+        "magic": null,
+        "secondMagic": null,
+        "thirdMagic": null,
+        "secondDamage": null,
+        "selfDamage": null
+      },
+      "upgradeStats": {
+        "damage": null,
+        "block": null
+      },
+      "dynamicValues": {
+        "ShortStatuePower": 1
+      },
+      "upgradeDynamicValues": {
+        "ShortStatuePower": 1
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "deprecated": false,
+      "notInPool": false,
+      "attachedTips": [
+        {
+          "id": "GREMLINS-SHORT_STATUE_POWER",
+          "name": {
+            "en": "Short Statue",
+            "zh": "小个子雕像"
+          },
+          "description": {
+            "en": "The next time a Gremlin would die, heal it to [blue]75%[/blue] of your Max HP instead.",
+            "zh": "你下一次有地精将死亡时，改为将其治疗至你最大生命值的[blue]75%[/blue]。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": "ShortStatuePower",
+          "icon": null
+        },
+        {
+          "id": "GREMLINS-GREMLIN_POWER",
+          "name": {
+            "en": "Gremlins",
+            "zh": "地精"
+          },
+          "description": {
+            "en": "[gold]Mad Gremlin[/gold]:\nWhenever you are attacked, gain [blue]2[/blue] [gold]Strength[/gold] this turn.\n[gold]Sneak Gremlin[/gold]: \nWhenever you play an Attack, deal [blue]2[/blue] damage to a random enemy.\nAttacks that cost [blue]0[/blue] cost deal [blue]2[/blue] additional damage.\n[gold]Shield Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]2[/blue] [gold]Block[/gold].\n[gold]Fat Gremlin[/gold]:\nWhenever you play an Attack, apply [blue]1[/blue] [gold]Weak[/gold] to target enemy.\n[gold]Wizard Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]1[/blue] [gold]Wiz[/gold].\n[gold]Gremlin Nob[/gold]:\nAt the start of your turn, add [blue]1[/blue] [gold]Bellow[/gold], [gold]Skull Bash[/gold] and [gold]Rush[/gold] to your [gold]Hand[/gold].",
+            "zh": "[gold]火大地精[/gold]：\n每当你受到攻击时，本回合获得[blue]2[/blue]点[gold]力量[/gold]。\n[gold]卑鄙地精[/gold]：\n每当你打出攻击牌时，对随机敌人造成[blue]2[/blue]点伤害。\n费用为[blue]0[/blue]的攻击牌造成[blue]2[/blue]点额外伤害。\n[gold]持盾地精[/gold]：\n每当你打出技能牌时，获得[blue]2[/blue]点[gold]格挡[/gold]。\n[gold]胖地精[/gold]：\n每当你打出攻击牌时，给予目标敌人[blue]1[/blue]层[gold]虚弱[/gold]。\n[gold]地精法师[/gold]：\n每当你打出技能牌时，获得[blue]1[/blue]点[gold]法力[/gold]。\n[gold]地精大块头[/gold]：\n在你的回合开始时，将[blue]1[/blue]张[gold]怒吼[/gold]、[gold]颅骨重击[/gold]和[gold]冲锋[/gold]加入你的[gold]手牌[/gold]。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "visualColor": "GREMLIN",
+      "hasConjure": false,
+      "isSpell": false,
+      "attachedCardTips": [],
+      "descriptionKeywordPrefix": [
+        {
+          "mode": "always",
+          "style": null,
+          "label": {
+            "en": "Innate.",
+            "zh": "固有。"
+          }
+        }
+      ],
+      "descriptionKeywordSuffix": [
+        {
+          "mode": "always",
+          "style": null,
+          "label": {
+            "en": "Exhaust.",
+            "zh": "消耗。"
+          }
+        }
+      ],
+      "dynamicDescriptionLines": [],
+      "catfall": true
+    },
+    {
       "id": "GREMLINS-SHOW_OF_HANDS",
       "codeName": "ShowOfHands",
       "name": {
@@ -45284,6 +45401,94 @@
       "isSpell": false,
       "attachedCardTips": [],
       "descriptionKeywordPrefix": [],
+      "descriptionKeywordSuffix": [],
+      "dynamicDescriptionLines": [],
+      "catfall": true
+    },
+    {
+      "id": "GREMLINS-SUPER_TAG_TEAM",
+      "codeName": "SuperTagTeam",
+      "name": {
+        "en": "Tag Team",
+        "zh": "配合"
+      },
+      "description": {
+        "en": "[gold]Swap[/gold] to a living Gremlin of your choice.\nDraw {Cards:diff()} cards.",
+        "zh": "[gold]切换[/gold]到一只你选择的存活地精。\n抽{Cards:diff()}张牌。"
+      },
+      "upgradeDescription": {
+        "en": "",
+        "zh": ""
+      },
+      "extendedDescription": {
+        "en": [],
+        "zh": []
+      },
+      "type": "SKILL",
+      "rarity": "ANCIENT",
+      "color": "GREMLIN",
+      "colorName": {
+        "en": "The Gremlins",
+        "zh": "地精小队"
+      },
+      "cost": 0,
+      "upgradeCost": null,
+      "canUpgrade": false,
+      "target": "Self",
+      "isFinisher": false,
+      "img": "assets/catfall/cards/gremlins-super_tag_team.webp",
+      "stats": {
+        "damage": null,
+        "block": null,
+        "magic": null,
+        "secondMagic": null,
+        "thirdMagic": null,
+        "secondDamage": null,
+        "selfDamage": null
+      },
+      "upgradeStats": {
+        "damage": null,
+        "block": null
+      },
+      "dynamicValues": {
+        "Cards": 3
+      },
+      "upgradeDynamicValues": {
+        "Cards": 3
+      },
+      "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
+      "deprecated": false,
+      "notInPool": false,
+      "attachedTips": [
+        {
+          "id": "GREMLINS-GREMLIN_POWER",
+          "name": {
+            "en": "Gremlins",
+            "zh": "地精"
+          },
+          "description": {
+            "en": "[gold]Mad Gremlin[/gold]:\nWhenever you are attacked, gain [blue]2[/blue] [gold]Strength[/gold] this turn.\n[gold]Sneak Gremlin[/gold]: \nWhenever you play an Attack, deal [blue]2[/blue] damage to a random enemy.\nAttacks that cost [blue]0[/blue] cost deal [blue]2[/blue] additional damage.\n[gold]Shield Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]2[/blue] [gold]Block[/gold].\n[gold]Fat Gremlin[/gold]:\nWhenever you play an Attack, apply [blue]1[/blue] [gold]Weak[/gold] to target enemy.\n[gold]Wizard Gremlin[/gold]:\nWhenever you play an Skill, gain [blue]1[/blue] [gold]Wiz[/gold].\n[gold]Gremlin Nob[/gold]:\nAt the start of your turn, add [blue]1[/blue] [gold]Bellow[/gold], [gold]Skull Bash[/gold] and [gold]Rush[/gold] to your [gold]Hand[/gold].",
+            "zh": "[gold]火大地精[/gold]：\n每当你受到攻击时，本回合获得[blue]2[/blue]点[gold]力量[/gold]。\n[gold]卑鄙地精[/gold]：\n每当你打出攻击牌时，对随机敌人造成[blue]2[/blue]点伤害。\n费用为[blue]0[/blue]的攻击牌造成[blue]2[/blue]点额外伤害。\n[gold]持盾地精[/gold]：\n每当你打出技能牌时，获得[blue]2[/blue]点[gold]格挡[/gold]。\n[gold]胖地精[/gold]：\n每当你打出攻击牌时，给予目标敌人[blue]1[/blue]层[gold]虚弱[/gold]。\n[gold]地精法师[/gold]：\n每当你打出技能牌时，获得[blue]1[/blue]点[gold]法力[/gold]。\n[gold]地精大块头[/gold]：\n在你的回合开始时，将[blue]1[/blue]张[gold]怒吼[/gold]、[gold]颅骨重击[/gold]和[gold]冲锋[/gold]加入你的[gold]手牌[/gold]。"
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
+      "visualColor": "GREMLIN",
+      "hasConjure": false,
+      "isSpell": false,
+      "attachedCardTips": [],
+      "descriptionKeywordPrefix": [
+        {
+          "mode": "add",
+          "style": null,
+          "label": {
+            "en": "Retain.",
+            "zh": "保留。"
+          }
+        }
+      ],
       "descriptionKeywordSuffix": [],
       "dynamicDescriptionLines": [],
       "catfall": true
@@ -46072,7 +46277,7 @@
         "zh": "地精小队"
       },
       "cost": 1,
-      "upgradeCost": null,
+      "upgradeCost": 0,
       "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
@@ -46091,10 +46296,12 @@
         "block": null
       },
       "dynamicValues": {
-        "WizardryPower": 2
+        "WizardryPower": 2,
+        "CostUpgradeBy": -1
       },
       "upgradeDynamicValues": {
-        "WizardryPower": 2
+        "WizardryPower": 2,
+        "CostUpgradeBy": -1
       },
       "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
       "deprecated": false,
@@ -46133,16 +46340,7 @@
       "hasConjure": false,
       "isSpell": false,
       "attachedCardTips": [],
-      "descriptionKeywordPrefix": [
-        {
-          "mode": "add",
-          "style": null,
-          "label": {
-            "en": "Innate.",
-            "zh": "固有。"
-          }
-        }
-      ],
+      "descriptionKeywordPrefix": [],
       "descriptionKeywordSuffix": [],
       "dynamicDescriptionLines": [],
       "catfall": true
@@ -52966,7 +53164,7 @@
       "img": "assets/catfall/cards/hexaghost-apocryphra.webp",
       "stats": {
         "damage": 5,
-        "block": 2,
+        "block": 6,
         "magic": null,
         "secondMagic": null,
         "thirdMagic": null,
@@ -52975,17 +53173,17 @@
       },
       "upgradeStats": {
         "damage": 7,
-        "block": 5
+        "block": 10
       },
       "dynamicValues": {
         "Damage": 5,
         "SoulBurnPower": 5,
-        "Block": 2
+        "Block": 6
       },
       "upgradeDynamicValues": {
         "Damage": 7,
         "SoulBurnPower": 7,
-        "Block": 5
+        "Block": 10
       },
       "energyIcon": "assets/catfall/energy-icons/hexaghost-text.webp",
       "deprecated": false,
