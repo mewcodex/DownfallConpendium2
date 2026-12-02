@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:32:59.326251Z",
+  "generatedAt": "2026-12-02T04:04:33.238068Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -39797,8 +39797,8 @@
         "zh": "怒吼"
       },
       "description": {
-        "en": "Gain {StrengthBase:diff()} [gold]Strength[/gold] for each enemy that does not intend to Attack.{InCombat:cond:\n(Gain {Strength} [gold]Strength[/gold])|}",
-        "zh": "每个不打算攻击的敌人使你获得{StrengthBase:diff()}点[gold]力量[/gold]。{InCombat:cond:\n（获得{Strength}点[gold]力量[/gold]）|}"
+        "en": "Gain {StrengthExtra:diff()} [gold]Strength[/gold] for each enemy that does not intend to Attack.{InCombat:cond:\n(Gain {Strength} [gold]Strength[/gold])|}",
+        "zh": "每个不打算攻击的敌人使你获得{StrengthExtra:diff()}点[gold]力量[/gold]。{InCombat:cond:\n（获得{Strength}点[gold]力量[/gold]）|}"
       },
       "upgradeDescription": {
         "en": "",
@@ -39837,12 +39837,12 @@
       "dynamicValues": {
         "Strength": 0,
         "StrengthBase": 0,
-        "StrengthExtra": 1
+        "StrengthExtra": 2
       },
       "upgradeDynamicValues": {
-        "Strength": 2,
+        "Strength": 0,
         "StrengthBase": 0,
-        "StrengthExtra": 1
+        "StrengthExtra": 3
       },
       "energyIcon": "assets/catfall/energy-icons/gremlin-text.webp",
       "deprecated": false,
@@ -39929,7 +39929,7 @@
         "WeakDivExtra": 1
       },
       "upgradeDynamicValues": {
-        "Agony": 1,
+        "Agony": 0,
         "WeakDiv": 3,
         "AgonyBase": 0,
         "AgonyExtra": 1,
@@ -51374,7 +51374,7 @@
       },
       "upgradeDynamicValues": {
         "Damage": 10,
-        "CalculatedHits": 1,
+        "CalculatedHits": 0,
         "CalculatedHitsBase": 0,
         "CalculatedHitsExtra": 1
       },
