@@ -732,7 +732,8 @@ function fillCardTokens(text, card) {
 }
 
 function renderCardPreviewDescription(card, lang) {
-  const base = (((card || {}).description || {})[lang] || "").trim();
+  const base = (card?.description?.[lang] || "").trim()
+    .replace(/\{IfUpgraded:(?:show:)?[^{}|]*\|([^{}]*)\}/gi, "$1");
   const prevLang = state.lang;
   state.lang = lang;
   const raw = normalizeDescText(fillCardTokens(base, card));
@@ -1449,7 +1450,7 @@ async function init() {
 
   const [relicRes, cardRes] = await Promise.all([
     fetch(state.catfall ? "data/catfall-relics.json?v=20261201-0d9f2aa8" : "data/relics.json?v=20261128-slimeboss"),
-    fetch(state.catfall ? "data/catfall-cards.json?v=20261201-0d9f2aa8" : "data/cards.json?v=20261128-slimeboss"),
+    fetch(state.catfall ? "data/catfall-cards.json?v=20261201-card-display" : "data/cards.json?v=20261128-slimeboss"),
   ]);
 
   if (!relicRes.ok) throw new Error(`Failed to load relic data: ${relicRes.status}`);

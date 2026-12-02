@@ -540,6 +540,8 @@ function renderSts2Markup(text, useUpgrade = state.showUpgrade, card = null) {
     afterlife: "kw-mark-afterlife",
   };
   let rendered = renderSts2ConditionalBlocks(text, "{IfUpgraded:show:", useUpgrade, useUpgrade);
+  rendered = rendered.replace(/\{IfUpgraded:plus\(\)\}/g, useUpgrade ? "+" : "");
+  rendered = renderSts2ConditionalBlocks(rendered, "{IfUpgraded:", useUpgrade, useUpgrade);
   rendered = renderSts2ConditionalBlocks(rendered, "{InCombat:", false);
   rendered = renderSts2ConditionalBlocks(rendered, "{IsTargeting:", false);
   rendered = renderSts2ConditionalBlocks(rendered, "{IsOnCard:", Boolean(card));
@@ -563,7 +565,6 @@ function renderSts2Markup(text, useUpgrade = state.showUpgrade, card = null) {
       }[operator];
       return matches ? whenTrue : whenFalse;
     });
-  rendered = rendered.replace(/\{IfUpgraded:plus\(\)\}/g, useUpgrade ? "+" : "");
   const colorPattern = /\[(gold|blue|red|purple|green|aqua|afterlife)\]((?:(?!\[(?:gold|blue|red|purple|green|aqua|afterlife)\])[\s\S])*?)\[\/\1\]/gi;
   let previousColorMarkup;
   do {
@@ -1789,6 +1790,7 @@ function colorizeAfterlifeExtended(text) {
 
 function resolveCardBaseDescription(card, useUpgrade = state.showUpgrade) {
   const base = getDisplayDescriptionByMode(card, useUpgrade);
+  const upgradeIntro = useUpgrade && card.upgradeDescriptionIntro?.[state.lang];
   const finisherSuffix = card && card.isFinisher && card.finisherLabel && card.finisherLabel[state.lang]
     ? `\n[gold]${card.finisherLabel[state.lang]}[/gold]`
     : "";
@@ -1813,7 +1815,10 @@ function resolveCardBaseDescription(card, useUpgrade = state.showUpgrade) {
   const gemLines = typeof gemSlots === "number" && gemSlots > 0
     ? Array.from({ length: gemSlots }, () => `[gold]<${state.lang === "zh" ? "槽位" : "Socket"}>[/gold]`)
     : [];
-  const decorate = (description) => [prefix, ...dynamicLines, description, ...gemLines, suffix, finisherSuffix.trim()]
+  const decorate = (description) => [
+    upgradeIntro && `[purple]${upgradeIntro}[/purple]`,
+    prefix, ...dynamicLines, description, ...gemLines, suffix, finisherSuffix.trim(),
+  ]
     .filter(Boolean)
     .join("\n");
 
@@ -2539,7 +2544,7 @@ async function init() {
     initialParams.set("lang", "zh");
     initialParams.delete("translator_mode");
   }
-  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=20261201-0d9f2aa8" : "data/cards.json?v=20261128-slimeboss");
+  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=20261201-card-display" : "data/cards.json?v=20261128-slimeboss");
   if (!response.ok) {
     elements.summary.textContent = "Missing data/cards.json. Run the pipeline first.";
     return;

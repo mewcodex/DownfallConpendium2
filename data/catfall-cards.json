@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:04:33.238068Z",
+  "generatedAt": "2026-12-02T04:49:35.452385Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -24625,7 +24625,11 @@
         }
       ],
       "dynamicDescriptionLines": [],
-      "catfall": true
+      "catfall": true,
+      "upgradeDescriptionIntro": {
+        "en": "This card is played automatically at the start of each combat.",
+        "zh": "这张牌在每场战斗开始时自动打出。"
+      }
     },
     {
       "id": "CHAMP-ADRENAL_ARMOR",
@@ -39144,7 +39148,11 @@
         }
       ],
       "dynamicDescriptionLines": [],
-      "catfall": true
+      "catfall": true,
+      "upgradeDescriptionIntro": {
+        "en": "This card is played automatically at the start of each combat.",
+        "zh": "这张牌在每场战斗开始时自动打出。"
+      }
     },
     {
       "id": "COLLECTOR-WHIRLING_FLAME",
@@ -44942,7 +44950,11 @@
         }
       ],
       "dynamicDescriptionLines": [],
-      "catfall": true
+      "catfall": true,
+      "upgradeDescriptionIntro": {
+        "en": "This card is played automatically at the start of each combat.",
+        "zh": "这张牌在每场战斗开始时自动打出。"
+      }
     },
     {
       "id": "GREMLINS-SHOW_OF_HANDS",
@@ -45433,7 +45445,7 @@
       },
       "cost": 0,
       "upgradeCost": null,
-      "canUpgrade": false,
+      "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
       "img": "assets/catfall/cards/gremlins-super_tag_team.webp",
@@ -48619,7 +48631,7 @@
       },
       "cost": 1,
       "upgradeCost": null,
-      "canUpgrade": false,
+      "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
       "img": "assets/catfall/cards/hermit-fleeting_time.webp",
@@ -51764,7 +51776,7 @@
       },
       "cost": 1,
       "upgradeCost": null,
-      "canUpgrade": false,
+      "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
       "img": "assets/catfall/cards/hermit-shadowmend.webp",
@@ -67913,7 +67925,11 @@
         }
       ],
       "dynamicDescriptionLines": [],
-      "catfall": true
+      "catfall": true,
+      "upgradeDescriptionIntro": {
+        "en": "This card is played automatically at the start of each combat.",
+        "zh": "这张牌在每场战斗开始时自动打出。"
+      }
     },
     {
       "id": "SLIMEBOSS-TEAMWORK",
