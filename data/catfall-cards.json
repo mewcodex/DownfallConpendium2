@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:49:35.452385Z",
+  "generatedAt": "2026-12-02T04:59:35.642200Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -44872,7 +44872,7 @@
       "canUpgrade": true,
       "target": "Self",
       "isFinisher": false,
-      "img": "assets/catfall/cards/gremlins-short_statue.webp",
+      "img": "",
       "stats": {
         "damage": null,
         "block": null,
