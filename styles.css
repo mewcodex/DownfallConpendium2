@@ -20,6 +20,13 @@
 }
 
 @font-face {
+  font-family: "Compendium Card Mono";
+  src: url("assets/fonts/compendium-card-mono.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Source Han Game";
   src: url("assets/fonts/source-han-serif-sc-medium.otf") format("opentype");
   font-weight: 400;
@@ -997,8 +1004,7 @@ html[lang^="zh"] .card-desc {
 }
 
 .card-mini-preview {
-  --preview-base-width: 240px;
-  --preview-base-height: 320px;
+  --preview-base-width: min(240px, 64vw);
   --preview-seq-scale: 0.8;
   --preview-gap: 6px;
   position: absolute;
@@ -1016,6 +1022,7 @@ html[lang^="zh"] .card-desc {
 
 .card-mini-preview.refs-panel {
   max-width: min(78vw, 760px);
+  width: max-content;
   display: grid;
   grid-template-columns: repeat(3, var(--preview-base-width));
   grid-auto-flow: row;
@@ -1035,7 +1042,7 @@ html[lang^="zh"] .card-desc {
 
 .card-mini-preview .card.mini-cloned-card {
   width: var(--preview-base-width);
-  min-height: var(--preview-base-height);
+  min-height: 0;
   transform: none;
   flex: 0 0 var(--preview-base-width);
   margin: 0;
@@ -1221,6 +1228,7 @@ article.card[data-card-id] {
   box-shadow: none;
   --banner-filter: grayscale(1) brightness(0.85);
   --title-outline: #4d4b40;
+  --card-mono: "Compendium Card Mono", "Noto Sans Mono CJK SC UI", "PingFang SC", "Microsoft YaHei", monospace;
 }
 
 article.card[data-card-id].card-rarity-uncommon { --title-outline: #005c75; }
@@ -1228,8 +1236,7 @@ article.card[data-card-id].card-rarity-rare { --title-outline: #6b4b00; }
 article.card[data-card-id].card-rarity-curse { --title-outline: #550b9e; }
 article.card[data-card-id].card-rarity-quest { --title-outline: #7e3e15; }
 article.card[data-card-id].card-rarity-status { --title-outline: #4f522f; }
-article.card[data-card-id].card-rarity-event,
-article.card[data-card-id].card-rarity-ancient { --title-outline: #1b6131; }
+article.card[data-card-id].card-rarity-event { --title-outline: #1b6131; }
 
 article.card[data-card-id] .card-visual {
   position: absolute;
@@ -1270,41 +1277,41 @@ article.card[data-card-id] .card-frame {
   width: 100%;
   height: 100%;
   background-image: var(--frame-image);
-  filter: none;
+  filter: drop-shadow(0 1.2cqw 2.2cqw #0a0606a6);
 }
 
 article.card[data-card-id] .card-banner {
-  inset: 2.2% auto auto -4.33%;
+  inset: 3.1% auto auto -4.33%;
   width: 109%;
-  height: 19.67%;
+  height: 17.2%;
   background-image: var(--rarity-banner-image);
   filter: none;
   opacity: 1;
 }
 
 article.card[data-card-id] .card-face-title {
-  inset: 2.2% 15% auto;
+  inset: 3.47% 15% auto;
   height: 9.48%;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0;
   bottom: auto;
-  line-height: 1.54;
+  line-height: 1;
 }
 
 article.card[data-card-id] .card-face-title h3 {
   font-size: 8.67cqw;
   font-family: "Kreon Game", serif;
-  font-weight: 700;
-  letter-spacing: 1px;
-  line-height: 1.54;
+  font-weight: 400;
+  letter-spacing: 0.333cqw;
+  line-height: 1.18;
   width: 100%;
   min-width: 0;
   max-width: 100%;
   white-space: nowrap;
   color: #fff6e2;
-  -webkit-text-stroke: 2px var(--title-outline);
+  -webkit-text-stroke: 1.27cqw var(--title-outline);
   paint-order: stroke fill;
   text-shadow:
     0 0 2px rgba(0, 0, 0, 0.34),
@@ -1316,9 +1323,14 @@ article.card[data-card-id] .card-face-title h3.upgraded {
   -webkit-text-stroke-color: #1b6131;
 }
 
+article.card[data-card-id][data-render-lang="zh"] .card-face-title {
+  top: 2.94%;
+}
+
 article.card[data-card-id][data-render-lang="zh"] .card-face-title h3 {
-  font-family: "Noto Sans Mono CJK SC UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--card-mono);
   font-weight: 400;
+  letter-spacing: normal;
 }
 
 article.card[data-card-id] .card-face-cost {
@@ -1326,6 +1338,7 @@ article.card[data-card-id] .card-face-cost {
   width: 21.33%;
   height: 15.17%;
   aspect-ratio: auto;
+  line-height: 1;
 }
 
 article.card[data-card-id] .card-face-cost-hidden {
@@ -1334,9 +1347,12 @@ article.card[data-card-id] .card-face-cost-hidden {
 
 article.card[data-card-id] .card-face-cost .card-cost-value {
   font-size: 10.67cqw;
-  font-family: "Noto Sans Mono CJK SC UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "Kreon Game", serif;
   font-weight: 700;
-  -webkit-text-stroke: 1px #810000;
+  color: #fff6e2;
+  -webkit-text-stroke: 1.67cqw var(--cost-outline);
+  paint-order: stroke fill;
+  max-width: 72%;
   text-shadow:
     -0.45cqw -0.45cqw 0 rgba(0, 0, 0, 0.82),
     0.45cqw -0.45cqw 0 rgba(0, 0, 0, 0.82),
@@ -1344,11 +1360,21 @@ article.card[data-card-id] .card-face-cost .card-cost-value {
     0.45cqw 0.45cqw 0 rgba(0, 0, 0, 0.82);
 }
 
+article.card[data-card-id][data-render-lang="zh"] .card-cost-value {
+  font-family: var(--card-mono);
+  font-weight: 400;
+}
+
+article.card[data-card-id] .card-face-cost .card-cost-value.upgraded {
+  color: #7fff00;
+  -webkit-text-stroke-color: #1f5923;
+}
+
 article.card[data-card-id] .card-face-type {
   inset: 50.24% auto auto 50%;
-  box-sizing: content-box;
+  box-sizing: border-box;
   width: max-content;
-  min-width: 14.67%;
+  min-width: 20.33%;
   height: 8.77%;
   min-height: 0;
   padding: 0 2.83%;
@@ -1372,12 +1398,13 @@ article.card[data-card-id] .card-face-type::before {
   position: absolute;
   z-index: -1;
   inset: 0;
-  background: var(--rarity-plaque-image) center / 100% 100% no-repeat;
+  border: solid transparent;
+  border-width: 0 4cqw 0 4.333cqw;
+  border-image: var(--rarity-plaque-image) 0 12 0 13 fill stretch;
 }
 
 article.card[data-card-id][data-render-lang="zh"] .card-face-type {
-  font-family: "Noto Sans Mono CJK SC UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-  font-size: 5.067cqw;
+  font-family: var(--card-mono);
   font-weight: 400;
 }
 
@@ -1394,30 +1421,37 @@ article.card[data-card-id] .card-body {
 
 article.card[data-card-id] .card-body .card-desc {
   position: absolute;
-  inset: 58.77% auto auto 7.5%;
-  width: 85%;
+  inset: 58.77% auto auto 9.333%;
+  width: 81%;
   height: 32.23%;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
   overflow: hidden;
-  color: #fdf4e0;
+  color: #fff6e2;
   font-family: "Kreon Game", serif;
   font-size: 7cqw;
-  line-height: 1.3;
+  line-height: 1.27;
   font-weight: 400;
-  letter-spacing: 0.02em;
+  letter-spacing: normal;
   text-align: center;
   white-space: normal;
   overflow-wrap: anywhere;
-  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.35), 2px 2px 0 rgba(0, 0, 0, 0.35);
+  text-shadow: 0.6cqw 0.6cqw rgb(0 0 0 / 25%);
   pointer-events: auto;
   user-select: text;
   -webkit-user-select: text;
 }
 
 article.card[data-card-id][data-render-lang="zh"] .card-body .card-desc {
-  font-family: "Noto Sans Mono CJK SC UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--card-mono);
+  line-height: 1.5;
+  line-break: strict;
+}
+
+article.card[data-card-id] .card-body .card-desc-overflow {
+  overflow: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
 }
 
 article.card[data-card-id][data-render-lang="zh"] .card-body .card-desc strong,
@@ -1427,6 +1461,8 @@ article.card[data-card-id][data-render-lang="zh"] .card-body .card-desc b {
 }
 
 article.card[data-card-id] .card-desc-content {
+  flex: none;
+  margin-block: auto;
   width: 100%;
   max-width: 100%;
   text-align: center;
@@ -1437,11 +1473,17 @@ article.card[data-card-id] .card-desc-content {
   -webkit-user-select: text;
 }
 
+article.card[data-card-id] .card-desc .kw-mark-blue { color: #87ceeb; }
+article.card[data-card-id] .card-desc .kw-mark-yellow { color: #efc851; }
+article.card[data-card-id] .card-desc .kw-mark-purple { color: #ee82ee; }
+article.card[data-card-id] .card-desc .kw-mark-green,
+article.card[data-card-id] .card-desc .kw-mark-upgrade { color: #7fff00; }
+
 article.card[data-card-id] .card-visual-ancient .card-portrait {
   inset: -0.948% auto auto -1%;
   width: 99.667%;
   height: 99.763%;
-  object-fit: fill;
+  object-fit: cover;
   object-position: center;
   -webkit-mask-image: url("assets/card-ui/ancient/portrait-mask-positioned.png");
   mask-image: url("assets/card-ui/ancient/portrait-mask-positioned.png");
@@ -1484,9 +1526,9 @@ article.card[data-card-id] .card-ancient-border-glass {
   inset: 0.069% auto auto 0.512%;
   width: 98.424%;
   height: 98.58%;
-  background: rgba(255, 255, 255, 0.15);
-  -webkit-backdrop-filter: brightness(1.15);
-  backdrop-filter: brightness(1.15);
+  background: transparent;
+  -webkit-backdrop-filter: blur(0.65cqw) brightness(1.15);
+  backdrop-filter: blur(0.65cqw) brightness(1.15);
   -webkit-mask-image:
     url("assets/card-ui/ancient/glass-shape.png"),
     url("assets/card-ui/ancient/border-glass-overlay.png");
@@ -1514,34 +1556,26 @@ article.card[data-card-id] .card-ancient-border-glass::after {
 
 article.card[data-card-id] .card-ancient-text-bg {
   z-index: 4;
-  inset: 45.69% auto auto 6.936%;
-  width: 85.84%;
-  height: 45.036%;
+  inset: 44.79% auto auto 5.667%;
+  width: 88%;
+  height: 48.10%;
   background-position: center;
   background-size: 100% 100%;
   background-repeat: no-repeat;
-  opacity: 0.85;
+  opacity: 0.66;
+  filter: brightness(0);
 }
 
 article.card[data-card-id] .card-visual-ancient .card-ancient-text-bg {
-  background-image: url("assets/card-ui/ancient/text-skill.png");
+  background-image: url("assets/card-ui/ancient/text-skill.webp");
 }
 
 article.card[data-card-id] .card-visual-ancient.card-visual-attack .card-ancient-text-bg {
-  background-image: url("assets/card-ui/ancient/text-attack.png");
-}
-
-article.card[data-card-id] .card-visual-ancient.card-visual-skill .card-ancient-text-bg {
-  inset: 54.356% auto auto 6.683%;
-  width: 85.588%;
-  height: 38.548%;
+  background-image: url("assets/card-ui/ancient/text-attack.webp");
 }
 
 article.card[data-card-id] .card-visual-ancient.card-visual-power .card-ancient-text-bg {
-  inset: 44.787% auto auto 6.683%;
-  width: 86%;
-  height: 45.758%;
-  background-image: url("assets/card-ui/ancient/text-power.png");
+  background-image: url("assets/card-ui/ancient/text-power.webp");
 }
 
 article.card[data-card-id] .card-visual-ancient .card-banner {
@@ -1553,11 +1587,21 @@ article.card[data-card-id] .card-visual-ancient .card-banner {
 }
 
 article.card[data-card-id] .card-visual-ancient .card-face-title {
-  z-index: 9;
+  z-index: 10;
 }
 
 article.card[data-card-id] .card-visual-ancient .card-face-cost {
-  z-index: 10;
+  z-index: 11;
+}
+
+article.card[data-card-id] .card-ancient-flame {
+  position: absolute;
+  inset: -5.0% auto auto 45.87%;
+  width: 9.6%;
+  height: 9.53%;
+  background: url("assets/card-ui/ancient/flame.webp") center / contain no-repeat;
+  z-index: 9;
+  pointer-events: none;
 }
 
 .pager {
@@ -1678,6 +1722,13 @@ html.font-english-style .card-hover-attachments[data-render-lang="zh"] .card-att
 
   .card > img {
     height: 160px;
+  }
+
+  .card-mini-preview.refs-panel {
+    --preview-base-width: min(240px, 41vw);
+    max-width: calc(100vw - 24px);
+    grid-template-columns: repeat(2, var(--preview-base-width));
+    transform: none;
   }
 
   .floating-toggle {

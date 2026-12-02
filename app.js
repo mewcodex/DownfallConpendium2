@@ -280,21 +280,6 @@ function localizeType(type) {
   return mapped[state.lang] || type;
 }
 
-function localizeCardTypeLabel(card) {
-  const type = localizeType(card.type);
-  if (card.isGem) return `${type} | ${state.lang === "zh" ? "宝石" : "Gem"}`;
-  if (!card.isSpell) return type;
-  return `${type} | ${state.lang === "zh" ? "法术" : "Spell"}`;
-}
-
-function getTypeTagClass(type) {
-  if (!type) return "tag";
-  if (type === "ATTACK") return "tag tag-type tag-type-attack";
-  if (type === "SKILL") return "tag tag-type tag-type-skill";
-  if (type === "POWER") return "tag tag-type tag-type-power";
-  return "tag";
-}
-
 function localizeRarity(rarity) {
   if (!rarity) return "";
   const rarityMap = {
@@ -311,13 +296,6 @@ function localizeRarity(rarity) {
   const mapped = rarityMap[rarity];
   if (!mapped) return rarity.split(/[_-]+/).map((part) => part.charAt(0) + part.slice(1).toLowerCase()).join(" ");
   return mapped[state.lang] || rarity;
-}
-
-function getRarityTagClass(rarity) {
-  if (!rarity) return "tag";
-  if (rarity === "UNCOMMON") return "tag tag-rarity-uncommon";
-  if (rarity === "RARE") return "tag tag-rarity-rare";
-  return "tag";
 }
 
 function escapeHtml(text) {
@@ -486,48 +464,6 @@ function renderBracketColorSyntax(text) {
   return out;
 }
 
-function renderSts2ConditionalBlocks(text, marker, selectTrue, highlight = false) {
-  const lowerText = text.toLowerCase();
-  const lowerMarker = marker.toLowerCase();
-  let rendered = "";
-  let cursor = 0;
-
-  while (cursor < text.length) {
-    const start = lowerText.indexOf(lowerMarker, cursor);
-    if (start < 0) {
-      rendered += text.slice(cursor);
-      break;
-    }
-
-    rendered += text.slice(cursor, start);
-    let depth = 1;
-    let separator = -1;
-    let end = start + marker.length;
-    for (; end < text.length; end += 1) {
-      const char = text[end];
-      if (char === "{") depth += 1;
-      if (char === "}") {
-        depth -= 1;
-        if (depth === 0) break;
-      }
-      if (char === "|" && depth === 1 && separator < 0) separator = end;
-    }
-
-    if (depth !== 0) {
-      rendered += text.slice(start);
-      break;
-    }
-
-    const whenTrue = text.slice(start + marker.length, separator < 0 ? end : separator).replace(/^cond:/i, "");
-    const whenFalse = separator < 0 ? "" : text.slice(separator + 1, end);
-    const selected = selectTrue ? whenTrue : whenFalse;
-    rendered += highlight && selected ? `__UPGRADE_START__${selected}__UPGRADE_END__` : selected;
-    cursor = end + 1;
-  }
-
-  return rendered;
-}
-
 function renderSts2Markup(text, useUpgrade = state.showUpgrade, card = null) {
   if (!text) return "";
   const colorClasses = {
@@ -539,12 +475,12 @@ function renderSts2Markup(text, useUpgrade = state.showUpgrade, card = null) {
     aqua: "kw-mark-aqua",
     afterlife: "kw-mark-afterlife",
   };
-  let rendered = renderSts2ConditionalBlocks(text, "{IfUpgraded:show:", useUpgrade, useUpgrade);
+  let rendered = gameCardFace.renderSts2ConditionalBlocks(text, "{IfUpgraded:show:", useUpgrade, useUpgrade);
   rendered = rendered.replace(/\{IfUpgraded:plus\(\)\}/g, useUpgrade ? "+" : "");
-  rendered = renderSts2ConditionalBlocks(rendered, "{IfUpgraded:", useUpgrade, useUpgrade);
-  rendered = renderSts2ConditionalBlocks(rendered, "{InCombat:", false);
-  rendered = renderSts2ConditionalBlocks(rendered, "{IsTargeting:", false);
-  rendered = renderSts2ConditionalBlocks(rendered, "{IsOnCard:", Boolean(card));
+  rendered = gameCardFace.renderSts2ConditionalBlocks(rendered, "{IfUpgraded:", useUpgrade, useUpgrade);
+  rendered = gameCardFace.renderSts2ConditionalBlocks(rendered, "{InCombat:", false);
+  rendered = gameCardFace.renderSts2ConditionalBlocks(rendered, "{IsTargeting:", false);
+  rendered = gameCardFace.renderSts2ConditionalBlocks(rendered, "{IsOnCard:", Boolean(card));
   rendered = rendered.replace(/\{Multiplayer:([^{}|]*)\|([^{}]*)\}/gi, (_full, singlePlayer) => singlePlayer);
   rendered = rendered.replace(/\{\{QueryLink\|[^{}|]*\|[^{}|]*\|([^{}|]*)\}\}/gi, (_full, label) => label);
   rendered = rendered.replace(/\{([A-Za-z_]\w*):cond:\s*(>=|<=|>|<|&gt;=?|&lt;=?|==|!=)\s*(-?\d+(?:\.\d+)?)\?([^{}|]*)\|([^{}]*)\}/g,
@@ -1060,6 +996,7 @@ function showCardPreviewTooltip(card, anchorRect, langOverride = null) {
   const previewCardEl = langOverride ? buildCardElementInLang(card, langOverride, true, true) : buildCardElement(card, true, true);
   tip.innerHTML = "";
   tip.appendChild(previewCardEl);
+  gameCardFace.fit(previewCardEl);
 
   tip.classList.add("show");
 
@@ -1096,11 +1033,12 @@ function showCardReferencePreview(refEntries, anchorRect, langOverride = null) {
       ? (entry.descriptionSuffix[langOverride || state.lang] || null)
       : null;
     if (!card) return;
-    if (langOverride) {
-      tip.appendChild(buildCardElementInLang(card, langOverride, true, true, { forceUpgrade: upgraded, descriptionSuffix: descSuffix }));
-    } else {
-      tip.appendChild(buildCardElement(card, true, true, { forceUpgrade: upgraded, descriptionSuffix: descSuffix }));
-    }
+    const options = { forceUpgrade: upgraded, descriptionSuffix: descSuffix };
+    const preview = langOverride
+      ? buildCardElementInLang(card, langOverride, true, true, options)
+      : buildCardElement(card, true, true, options);
+    tip.appendChild(preview);
+    gameCardFace.fit(preview);
   });
 
   tip.classList.add("show");
@@ -1205,7 +1143,7 @@ function showCardAttachmentTooltip(card, anchorRect, langOverride = null) {
         ? buildCardElementInLang(entry.card, language, true, true, { forceUpgrade: entry.upgraded })
         : buildCardElement(entry.card, true, true, { forceUpgrade: entry.upgraded });
       previews.appendChild(preview);
-      fitGameCardText(preview);
+      gameCardFace.fit(preview);
     });
     tip.appendChild(previews);
   }
@@ -1576,18 +1514,6 @@ function buildSelect(select, options) {
   });
 }
 
-function isUnplayableCard(card) {
-  return Boolean(card && (card.attachedTips || []).some((tip) => tip && tip.id === "Unplayable"));
-}
-
-function formatCost(cost, card = null) {
-  if (isUnplayableCard(card)) return "-";
-  if (cost === -1) return "X";
-  if (cost === -2) return "-";
-  if (cost === null || cost === undefined) return "?";
-  return String(cost);
-}
-
 function normalizeSearchText(text) {
   let normalized = (text || "").toLowerCase();
   normalized = normalized.replace(/\[#(?:[0-9a-f]{3}|[0-9a-f]{6})\]/gi, "");
@@ -1696,7 +1622,7 @@ function matchesFilter(value, filterValue) {
 function matchesCost(cardCost) {
   if (!state.filters.cost) return true;
   if (state.filters.cost === "X") return cardCost === -1;
-  if (state.filters.cost === "UNPLAYABLE") return isUnplayableCard(card);
+  if (state.filters.cost === "UNPLAYABLE") return gameCardFace.isUnplayable(card);
   if (state.filters.cost === "6+") return typeof cardCost === "number" && cardCost >= 6;
   return cardCost === Number(state.filters.cost);
 }
@@ -1791,36 +1717,7 @@ function colorizeAfterlifeExtended(text) {
 function resolveCardBaseDescription(card, useUpgrade = state.showUpgrade) {
   const base = getDisplayDescriptionByMode(card, useUpgrade);
   const upgradeIntro = useUpgrade && card.upgradeDescriptionIntro?.[state.lang];
-  const finisherSuffix = card && card.isFinisher && card.finisherLabel && card.finisherLabel[state.lang]
-    ? `\n[gold]${card.finisherLabel[state.lang]}[/gold]`
-    : "";
-  const keywordIsActive = (entry) => entry && (
-    entry.mode === "always"
-    || (entry.mode === "add" && useUpgrade)
-    || (entry.mode === "remove" && !useUpgrade)
-  );
-  const formatKeywords = (entries) => (entries || [])
-    .filter(keywordIsActive)
-    .map((entry) => entry.style === "afterlife"
-      ? `[afterlife]${(entry.label || {})[state.lang] || ""}[/afterlife]`
-      : `[gold]${(entry.label || {})[state.lang] || ""}[/gold]`)
-    .filter(Boolean);
-  const keywordSeparator = state.lang === "zh" ? "" : " ";
-  const prefix = formatKeywords(card.descriptionKeywordPrefix).join(keywordSeparator);
-  const suffix = formatKeywords(card.descriptionKeywordSuffix).join(keywordSeparator);
-  const dynamicLines = (card.dynamicDescriptionLines || [])
-    .map((entry) => entry && entry[state.lang])
-    .filter(Boolean);
-  const gemSlots = (useUpgrade ? card.upgradeDynamicValues : card.dynamicValues)?.GemSlots;
-  const gemLines = typeof gemSlots === "number" && gemSlots > 0
-    ? Array.from({ length: gemSlots }, () => `[gold]<${state.lang === "zh" ? "槽位" : "Socket"}>[/gold]`)
-    : [];
-  const decorate = (description) => [
-    upgradeIntro && `[purple]${upgradeIntro}[/purple]`,
-    prefix, ...dynamicLines, description, ...gemLines, suffix, finisherSuffix.trim(),
-  ]
-    .filter(Boolean)
-    .join("\n");
+  const decorate = (description) => gameCardFace.composeDescription(card, description, state.lang, useUpgrade);
 
   if (!shouldRenderAfterlifeExtended(card, base)) {
     return decorate(base);
@@ -1890,157 +1787,23 @@ function renderDescriptionForPreview(card, options = {}) {
   return text;
 }
 
-function resolveCardCostIcon(card) {
-  if (card.type === "CURSE" || card.color === "DOWNFALL" || card.color === "COLORLESS") {
-    return NEUTRAL_ENERGY_ICON;
-  }
-  const costIcons = state.data?.costIcons;
-  return costIcons?.[card.visualColor] || costIcons?.[card.color] || card.energyIcon || NEUTRAL_ENERGY_ICON;
-}
-
-function buildCardInnerHtml(card, descriptionHtml, options = {}) {
-  const useUpgrade = options.forceUpgrade ?? state.showUpgrade;
-  const baseName = card.name[state.lang] || card.id;
-  const shouldShowPlus = useUpgrade && hasCardUpgradeableVariant(card);
-  const name = shouldShowPlus ? `${baseName}+` : baseName;
-  const cardId = escapeHtml(card.id || "");
-  const cost = formatCost(getDisplayCost(card, useUpgrade), card);
-  const costClass = isCostUpgraded(card, useUpgrade) ? "card-cost-value upgraded" : "card-cost-value";
-  const costIcon = escapeHtml(resolveCardCostIcon(card));
-  const cardHeadingHtml = `
-    <div class="card-face-title">
-      <h3${shouldShowPlus ? ' class="upgraded"' : ""}>${name}</h3>
-      <div class="card-id">${cardId}</div>
-    </div>
-    <div class="card-face-cost${isUnplayableCard(card) || getDisplayCost(card, useUpgrade) === -2 ? " card-face-cost-hidden" : ""}" title="${i18n("costLabel")}">
-      <img class="card-cost-icon" src="${costIcon}" alt="" loading="lazy">
-      <span class="${costClass}">${cost}</span>
-    </div>`;
-  const portraitSource = card.img || "assets/card-ui/todo.png";
-    const ancient = card.rarity === "ANCIENT";
-    const img = `<div class="card-visual card-visual-${String(card.type || "skill").toLowerCase()}${card.img ? "" : " card-visual-todo"}${ancient ? " card-visual-ancient" : ""}">
-      <img class="card-portrait" src="${portraitSource}" alt="${name}" loading="lazy">
-      <span class="card-portrait-border" aria-hidden="true"></span>
-      <span class="card-frame" aria-hidden="true"></span>
-      <span class="card-banner" aria-hidden="true"></span>
-      ${ancient ? `<span class="card-ancient-text-bg" aria-hidden="true"></span><span class="card-ancient-border" aria-hidden="true"></span><span class="card-ancient-border-glass" aria-hidden="true"></span>` : ""}
-      ${cardHeadingHtml}
-      <span class="card-face-type">${localizeCardTypeLabel(card)}</span>
-    </div>`;
-  const typeTagHtml = card.type
-    ? `<span class="${getTypeTagClass(card.type)}"><span class="tag-label">${localizeType(card.type)}</span></span>`
-    : "";
-  const colorTagStyleVars = [];
-  if (card.colorPillBg) colorTagStyleVars.push(`--pill-bg:${card.colorPillBg}`);
-  if (card.colorPillFg) colorTagStyleVars.push(`--pill-fg:${card.colorPillFg}`);
-  const colorTagStyle = colorTagStyleVars.length ? ` style="${colorTagStyleVars.join(";")}"` : "";
-  const dynamicValues = useUpgrade ? (card.upgradeDynamicValues || {}) : (card.dynamicValues || {});
-  const metaTagsHtml = card.type === "CURSE"
-    ? ""
-    : `${card.rarity ? `<span class="${getRarityTagClass(card.rarity)}">${localizeRarity(card.rarity)}</span>` : ""}
-        ${card.color ? `<span class="tag tag-color"${colorTagStyle}>${localizeColor(card)}</span>` : ""}
-        `;
-  const notInPoolBadge = isNotInPoolCard(card)
-    ? `<span class="card-flag-not-in-pool">${getNotInPoolBadgeText(card)}</span>`
-    : "";
-
-  return `
-    ${img}
-    <div class="card-body">
-      <div class="card-meta">
-        ${metaTagsHtml}
-      </div>
-      <div class="card-desc"><div class="card-desc-content">${descriptionHtml}</div></div>
-      ${notInPoolBadge}
-    </div>
-  `;
-}
-
 function buildCardElement(card, suppressAnimation = false, previewMode = false, options = {}) {
-  const cardEl = document.createElement("article");
-  const classes = ["card"];
-  if (suppressAnimation) classes.push("no-enter");
-  if (previewMode) classes.push("mini-cloned-card");
-  if (card.deprecated) classes.push("card-deprecated");
-  if (card.rarity === "ANCIENT" && card.img) classes.push("card-ancient");
-  if (card.color) classes.push(`card-color-${String(card.color).toLowerCase()}`);
-  if (card.rarity) classes.push(`card-rarity-${String(card.rarity).toLowerCase()}`);
-  cardEl.className = classes.join(" ");
-  const rarityKey = { BASIC: "common", COMMON: "common", TOKEN: "common", UNCOMMON: "uncommon", RARE: "rare", CURSE: "curse", STATUS: "status", QUEST: "quest", EVENT: "event", ANCIENT: "ancient" }[card.rarity] || "common";
-  const borderType = card.type === "ATTACK" ? "attack" : card.type === "POWER" ? "power" : "skill";
-  const frameColor = {
-    AUTOMATON: "automaton",
-    AWAKENED: "awakened",
-    CHAMP: "champ",
-    COLLECTOR: "collector",
-    GREMLIN: "gremlin",
-    GUARDIAN: "guardian",
-    HERMIT: "hermit",
-    HEXAGHOST: "hexaghost",
-    SLIMEBOUND: "slimebound",
-    SNECKO: "snecko",
-  }[card.visualColor || card.color];
-  const frameSource = card.type === "CURSE"
-    ? "curse"
-    : card.color === "COLORLESS" || card.color === "DOWNFALL" ? "colorless" : frameColor;
-  if (frameSource) {
-    cardEl.style.setProperty("--frame-image", `url("assets/card-ui/rarity/${frameSource}-frame-${borderType}.png")`);
-  }
-  cardEl.style.setProperty("--rarity-banner-image", `url("assets/card-ui/rarity/${rarityKey}-banner.png")`);
-  cardEl.style.setProperty("--rarity-plaque-image", `url("assets/card-ui/rarity/${rarityKey}-type-plaque.png")`);
-  cardEl.style.setProperty("--rarity-portrait-border-image", `url("assets/card-ui/rarity/${rarityKey}-portrait-border-${borderType}.png")`);
-  const frameByRarity = {
-    UNCOMMON: "rgba(108, 176, 232, 0.32)",
-    RARE: "rgba(220, 178, 67, 0.36)",
-  };
-  const glowByRarity = {
-    UNCOMMON: "rgba(108, 176, 232, 0.32)",
-    RARE: "rgba(220, 178, 67, 0.34)",
-  };
-  const rarityFrame = frameByRarity[card.rarity];
-  const rarityGlow = glowByRarity[card.rarity];
-  if (rarityFrame) {
-    cardEl.style.setProperty("--rarity-frame", rarityFrame);
-  }
-  if (rarityGlow) {
-    cardEl.style.setProperty("--rarity-glow", rarityGlow);
-  }
-  cardEl.dataset.cardId = card.id;
-  cardEl.dataset.renderLang = state.lang;
-  if (card.rarity === "ANCIENT" && card.img) {
-    cardEl.style.setProperty("--ancient-card-art", `url("${card.img}")`);
-  }
-  const desc = previewMode ? renderDescriptionForPreview(card, options) : renderDescription(card, options);
-  cardEl.innerHTML = buildCardInnerHtml(card, desc, options);
-  return cardEl;
-}
-
-function fitGameCardText(cardEl) {
-  if (!cardEl || !cardEl.matches("[data-card-id]")) return;
-  const fit = (selector, minimum, axis, step = 0.5) => {
-    const node = cardEl.querySelector(selector);
-    if (!node) return;
-    node.style.fontSize = "";
-    let size = parseFloat(getComputedStyle(node).fontSize);
-    if (!Number.isFinite(size)) return;
-    const overflows = () => axis === "width"
-      ? node.scrollWidth > node.clientWidth + 1
-      : node.scrollHeight > node.clientHeight + 3;
-    while (overflows() && size > minimum) {
-      size = Math.max(minimum, size - step);
-      node.style.fontSize = `${size}px`;
-    }
-  };
-  const run = () => {
-    fit(".card-face-title h3", 8, "width");
-    fit(".card-face-cost .card-cost-value", 22, "width");
-    fit(".card-desc", 12, "height");
-  };
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(run);
-  } else {
-    requestAnimationFrame(run);
-  }
+  const useUpgrade = options.forceUpgrade ?? state.showUpgrade;
+  const cost = getDisplayCost(card, useUpgrade);
+  const render = previewMode ? renderDescriptionForPreview : renderDescription;
+  return gameCardFace.create(card, {
+    lang: state.lang,
+    preview: previewMode,
+    suppressAnimation,
+    upgraded: useUpgrade && hasCardUpgradeableVariant(card),
+    cost: gameCardFace.formatCost(cost, card),
+    costChanged: isCostUpgraded(card, useUpgrade),
+    costLabel: i18n("costLabel"),
+    costIcons: state.data?.costIcons,
+    type: gameCardFace.typeLabel(card, localizeType(card.type), state.lang),
+    descriptionHtml: render(card, options),
+    badge: isNotInPoolCard(card) ? getNotInPoolBadgeText(card) : "",
+  });
 }
 
 function getDisplayCost(card, useUpgrade = state.showUpgrade) {
@@ -2265,7 +2028,7 @@ function appendCardElements(slice, suppressAnimation) {
     slice.forEach((card) => {
       const cardEl = buildCardElement(card, suppressAnimation, false);
       elements.grid.appendChild(cardEl);
-      fitGameCardText(cardEl);
+      gameCardFace.fit(cardEl);
     });
     syncTranslatorGridLayout();
     return;
@@ -2276,8 +2039,8 @@ function appendCardElements(slice, suppressAnimation) {
     const zhEl = buildCardElementInLang(card, "zh", suppressAnimation, false);
     elements.grid.appendChild(enEl);
     elements.grid.appendChild(zhEl);
-    fitGameCardText(enEl);
-    fitGameCardText(zhEl);
+    gameCardFace.fit(enEl);
+    gameCardFace.fit(zhEl);
   });
   syncTranslatorGridLayout();
 }

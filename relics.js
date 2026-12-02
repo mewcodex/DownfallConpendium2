@@ -731,19 +731,30 @@ function fillCardTokens(text, card) {
   });
 }
 
-function renderCardPreviewDescription(card, lang) {
-  const base = (card?.description?.[lang] || "").trim()
-    .replace(/\{IfUpgraded:(?:show:)?[^{}|]*\|([^{}]*)\}/gi, "$1");
+function renderCardPreviewDescription(card, lang, upgraded) {
   const prevLang = state.lang;
   state.lang = lang;
-  const raw = normalizeDescText(fillCardTokens(base, card));
-  let text = escapeHtml(raw).replace(/NL/g, "<br>");
-  text = renderSts2Markup(text, card);
+  const context = upgraded ? {
+    ...card,
+    dynamicValues: card.upgradeDynamicValues || card.dynamicValues,
+    dynamicTextValues: card.upgradeDynamicTextValues || card.dynamicTextValues,
+  } : card;
+  const base = (upgraded && card.usesUpgradeDescription !== false && card.upgradeDescription?.[lang])
+    || card.description?.[lang] || "";
+  let raw = gameCardFace.composeDescription(card, base, lang, upgraded);
+  raw = gameCardFace.renderSts2ConditionalBlocks(raw, "{IfUpgraded:show:", upgraded);
+  raw = raw.replace(/\{IfUpgraded:plus\(\)\}/gi, upgraded ? "+" : "");
+  raw = gameCardFace.renderSts2ConditionalBlocks(raw, "{IfUpgraded:", upgraded);
+  raw = gameCardFace.renderSts2ConditionalBlocks(raw, "{InCombat:", false);
+  raw = fillSts2DynamicTokens(fillCardTokens(raw, context), context);
+  let text = raw.split(/\\n|\r?\n|NL/g).map((line) => escapeHtml(normalizeDescText(line))).join("<br>");
+  text = renderSts2Markup(text, context);
   text = renderEnergyToken(text, card && card.energyIcon);
   text = highlightPrefixedKeywords(text);
   text = highlightBaseKeywords(text);
   text = renderLegacyBlueMarkers(text);
   text = renderBracketColorSyntax(text);
+  text = renderNumericMarkers(text);
   text = finalizeZhHtmlSpacing(text);
   state.lang = prevLang;
   return text;
@@ -812,34 +823,29 @@ function buildRelicElement(relic, langOverride = null) {
   }
 }
 
-function buildCardMiniElement(card, langOverride = null) {
+function buildCardMiniElement(card, langOverride = null, upgraded = false) {
   const lang = langOverride || state.lang;
-  const name = ((card.name || {})[lang] || card.id || "").trim();
-  const desc = renderCardPreviewDescription(card, lang);
-  const type = escapeHtml(localizeCardType(card.type || ""));
-  const rarity = escapeHtml(localizeRarity(card.rarity));
-  const color = escapeHtml(localizeColor(card));
-
-  const el = document.createElement("article");
-  el.className = "card mini-cloned-card";
-  el.innerHTML = `
-    ${card.img ? `<img src="${card.img}" alt="${escapeHtml(name)}" loading="lazy">` : `<div class="placeholder"></div>`}
-    <div class="card-body">
-      <div class="card-title">
-        <div class="card-title-main">
-          <h3>${escapeHtml(name)}</h3>
-          <div class="card-id">${escapeHtml(card.id || "")}</div>
-        </div>
-      </div>
-      <div class="card-meta">
-        ${type ? `<span class="tag">${type}</span>` : ""}
-        ${rarity ? `<span class="tag">${rarity}</span>` : ""}
-        ${color ? `<span class="tag">${color}</span>` : ""}
-      </div>
-      <div class="card-desc">${desc}</div>
-    </div>
-  `;
-  return el;
+  const cost = upgraded ? card.upgradeCost ?? card.cost : card.cost;
+  const previousLanguage = state.lang;
+  state.lang = lang;
+  try {
+    const preview = gameCardFace.create(card, {
+      lang,
+      preview: true,
+      suppressAnimation: true,
+      upgraded: upgraded && card.canUpgrade !== false,
+      cost: gameCardFace.formatCost(cost, card),
+      costChanged: upgraded && cost !== card.cost,
+      costLabel: lang === "zh" ? "费用" : "Cost",
+      costIcons: state.cardsData?.costIcons,
+      type: gameCardFace.typeLabel(card, localizeCardType(card.type), lang),
+      descriptionHtml: renderCardPreviewDescription(card, lang, upgraded),
+    });
+    gameCardFace.fit(preview);
+    return preview;
+  } finally {
+    state.lang = previousLanguage;
+  }
 }
 
 function getKeywordTooltip() {
@@ -979,7 +985,7 @@ function showRelicAttachmentTooltip(relic, anchorRect, language) {
   if (cardTips.length) {
     const previews = document.createElement("div");
     previews.className = "card-attached-previews";
-    cardTips.forEach((entry) => previews.appendChild(buildCardMiniElement(entry.card, language)));
+    cardTips.forEach((entry) => previews.appendChild(buildCardMiniElement(entry.card, language, entry.upgraded)));
     tip.appendChild(previews);
   }
 
