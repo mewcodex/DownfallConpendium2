@@ -2307,7 +2307,7 @@ async function init() {
     initialParams.set("lang", "zh");
     initialParams.delete("translator_mode");
   }
-  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=20261202-card-portrait" : "data/cards.json?v=20261128-slimeboss");
+  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=20261205-6fdd6f5b" : "data/cards.json?v=20261128-slimeboss");
   if (!response.ok) {
     elements.summary.textContent = "Missing data/cards.json. Run the pipeline first.";
     return;

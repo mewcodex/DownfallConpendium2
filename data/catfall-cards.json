@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:59:35.642200Z",
+  "generatedAt": "2026-12-06T03:38:54.345343Z",
   "modVersion": "catfall2 1.0 + Downfall 0.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -29181,8 +29181,8 @@
         "zh": "第二意图"
       },
       "description": {
-        "en": "Gain {Block:diff()} [gold]Block[/gold].\nGain {CounterPower:diff()} [gold]Counter[/gold].\nIf [gold]Counter[/gold] is used this turn, the [gold]Riposte Strike[/gold] gains [gold]Replay[/gold] 1.",
-        "zh": "获得{Block:diff()}点[gold]格挡[/gold]。\n获得{CounterPower:diff()}点[gold]反击[/gold]。\n如果本回合触发了[gold]反击[/gold]，[gold]还击打击[/gold]获得[gold]重放[/gold]1。"
+        "en": "Gain {Block:diff()} [gold]Block[/gold].\nGain [gold]Counter[/gold] equal to the [gold]Block[/gold] gained.",
+        "zh": "获得{Block:diff()}点[gold]格挡[/gold]。\n获得等量点[gold]反击[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -29258,20 +29258,6 @@
           },
           "dynamicValues": {},
           "sourceValueKey": "ParryingPower",
-          "icon": null
-        },
-        {
-          "id": "HERMIT-STRIKE",
-          "name": {
-            "en": "Strike",
-            "zh": "打击"
-          },
-          "description": {
-            "en": "Cards containing “Strike”.",
-            "zh": "名称中含有“打击”的牌。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": null,
           "icon": null
         }
       ],
@@ -39332,8 +39318,8 @@
         "zh": "野火"
       },
       "description": {
-        "en": "Deal {ExtraDamage:diff()} damage for each unique debuff on the enemy.",
-        "zh": "敌人每有一种独特负面效果，额外造成{ExtraDamage:diff()}点伤害。"
+        "en": "Deal {Damage:diff()} damage for each unique debuff on the enemy.",
+        "zh": "目标每有一种负面效果，\n造成{Damage:diff()}点伤害。"
       },
       "upgradeDescription": {
         "en": "",
@@ -39357,7 +39343,7 @@
       "isFinisher": false,
       "img": "assets/catfall/cards/collector-wildfire.webp",
       "stats": {
-        "damage": null,
+        "damage": 4,
         "block": null,
         "magic": null,
         "secondMagic": null,
@@ -39366,16 +39352,18 @@
         "selfDamage": null
       },
       "upgradeStats": {
-        "damage": null,
+        "damage": 6,
         "block": null
       },
       "dynamicValues": {
         "CalculatedDamage": 0,
-        "ExtraDamage": 0
+        "ExtraDamage": 0,
+        "Damage": 4
       },
       "upgradeDynamicValues": {
         "CalculatedDamage": 4,
-        "ExtraDamage": 2
+        "ExtraDamage": 2,
+        "Damage": 6
       },
       "energyIcon": "assets/catfall/energy-icons/collector-text.webp",
       "deprecated": false,
