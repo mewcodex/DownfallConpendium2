@@ -84,6 +84,10 @@ const gameCardFace = (() => {
         return `[${style}]${entry.label?.[lang] || ""}[/${style}]`;
       })
       .join(lang === "zh" ? "" : " ");
+    const hits = (upgraded ? card.upgradeDynamicValues?.HitCount : null) ?? card.dynamicValues?.HitCount;
+    if (Number.isFinite(hits)) {
+      description = renderSts2ConditionalBlocks(description || "", "{HitCount:choose(2):", hits === 2);
+    }
     const intro = upgraded && card.upgradeDescriptionIntro?.[lang];
     const gems = (upgraded ? card.upgradeDynamicValues : card.dynamicValues)?.GemSlots;
     const sockets = typeof gems === "number" && gems > 0

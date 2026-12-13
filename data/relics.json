@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T05:52:46.959723Z",
-  "modVersion": "0.1.28",
+  "generatedAt": "2026-12-13T22:28:49.721775Z",
+  "modVersion": "0.1.29",
   "translationVersion": "bundled",
   "translationSource": "bundled",
   "baseKeywords": [
@@ -824,8 +824,8 @@
   },
   "slimeBossSource": {
     "branch": "Slimeboss",
-    "archive": "Downfall-1c73f97f67caf6d496696fc81020d8f0778bffd1.zip",
-    "revision": "1c73f97f67caf6d496696fc81020d8f0778bffd1",
+    "archive": "Downfall-de68b6eb80b12fe0529556984bba068b472c67bc.zip",
+    "revision": "de68b6eb80b12fe0529556984bba068b472c67bc",
     "translationOverrides": "slimeboss/zhs.json"
   },
   "relicCount": 103,

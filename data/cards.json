@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T05:52:46.959723Z",
-  "modVersion": "0.1.28",
+  "generatedAt": "2026-12-13T22:28:49.721775Z",
+  "modVersion": "0.1.29",
   "translationVersion": "bundled",
   "translationSource": "bundled",
   "baseKeywords": [
@@ -824,8 +824,8 @@
   },
   "slimeBossSource": {
     "branch": "Slimeboss",
-    "archive": "Downfall-1c73f97f67caf6d496696fc81020d8f0778bffd1.zip",
-    "revision": "1c73f97f67caf6d496696fc81020d8f0778bffd1",
+    "archive": "Downfall-de68b6eb80b12fe0529556984bba068b472c67bc.zip",
+    "revision": "de68b6eb80b12fe0529556984bba068b472c67bc",
     "translationOverrides": "slimeboss/zhs.json"
   },
   "costIcons": {
@@ -2103,7 +2103,7 @@
         "zh": "错误齐射"
       },
       "description": {
-        "en": "Add {Cards:diff()} [gold]Errors[/gold] to your [gold]Hand[/gold].\nDiscard each Status in your [gold]Hand[/gold], then draw that many cards, dealing {Damage:diff()} damage for each.",
+        "en": "Add {Cards:diff()} [gold]Errors[/gold] to your [gold]Hand[/gold].\nDiscard each Status in your [gold]Hand[/gold], then draw that many cards, dealing {Damage:diff()} damage for each.{InCombat:cond:\n(Hits {Hits:diff()} {Hits:pplural:time|times})|}",
         "zh": "向你的[gold]手牌[/gold]中添加{Cards:diff()}张[gold]错误[/gold]。\n丢弃你[gold]手牌[/gold]中的所有状态牌，然后抽等量的牌。\n每丢弃一张，造成{Damage:diff()}点伤害。"
       },
       "upgradeDescription": {
@@ -2513,8 +2513,8 @@
         "zh": "清理"
       },
       "description": {
-        "en": "[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.\nDeal {Damage:diff()} damage.\nIf a Status or [gold]Curse[/gold] was [gold]Exhausted[/gold], deal {Damage:diff()} damage again.",
-        "zh": "[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.\nDeal {Damage:diff()} damage.\nIf a Status or [gold]Curse[/gold] was [gold]Exhausted[/gold], deal {Damage:diff()} damage again."
+        "en": "[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.\nDeal {Damage:diff()} damage.\nIf a Status or [gold]Curse[/gold] was [gold]Exhausted[/gold], hits {HitCount:choose(2):twice|{HitCount:diff()} times}.",
+        "zh": "[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.\nDeal {Damage:diff()} damage.\nIf a Status or [gold]Curse[/gold] was [gold]Exhausted[/gold], hits {HitCount:choose(2):twice|{HitCount:diff()} times}."
       },
       "upgradeDescription": {
         "en": "",
@@ -2552,11 +2552,15 @@
       },
       "dynamicValues": {
         "Damage": 5,
-        "Cards": 1
+        "Cards": 1,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
         "Damage": 7,
-        "Cards": 1
+        "Cards": 1,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/automaton.png",
       "deprecated": false,
@@ -20298,7 +20302,7 @@
         "zh": "偷袭"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\nIf the enemy is a Boss, deal damage two more times. If not, [gold]Stun[/gold] it.",
+        "en": "Deal {Damage:diff()} damage.\nIf the enemy is a Boss, hits {HitCount:diff()} times. If not, [gold]Stun[/gold] it.",
         "zh": "造成{Damage:diff()}点伤害。\n如果目标是Boss，额外攻击两次。否则，将其[gold]击晕[/gold]。"
       },
       "upgradeDescription": {
@@ -20336,10 +20340,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 5
+        "Damage": 5,
+        "HitCount": 3,
+        "Repeat": 3
       },
       "upgradeDynamicValues": {
-        "Damage": 5
+        "Damage": 5,
+        "HitCount": 3,
+        "Repeat": 3
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -22502,7 +22510,7 @@
         "zh": "刃扇"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Berserker Combo[/gold]:\nDeals damage twice instead.",
+        "en": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Berserker Combo[/gold]:\nHits {HitCount:choose(2):twice|{HitCount:diff()} times} instead.",
         "zh": "对所有敌人造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n改为造成两次伤害。"
       },
       "upgradeDescription": {
@@ -22540,10 +22548,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4
+        "Damage": 4,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -24866,8 +24878,8 @@
         "zh": "精准戳刺"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\n[gold]Berserker Combo[/gold]: \nDeal {Damage:diff()} damage.\n[gold]Defensive Combo[/gold]: \nGain {Block:diff()} [gold]Block[/gold].",
-        "zh": "造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n造成{Damage:diff()}点伤害。\n[gold]防守连段[/gold]：\n获得{Block:diff()}点[gold]格挡[/gold]。"
+        "en": "Deal {Damage:diff()} damage.\n[gold]Berserker Combo[/gold]: \nHits {HitCount:choose(2):twice|{HitCount:diff()} times}.\n[gold]Defensive Combo[/gold]: \nGain {Block:diff()} [gold]Block[/gold].",
+        "zh": "造成{Damage:diff()}点伤害。\n[gold]战狂连段[/gold]：\n攻击{HitCount:choose(2):两次|{HitCount:diff()}次}。\n[gold]防守连段[/gold]：\n获得{Block:diff()}点[gold]格挡[/gold]。"
       },
       "upgradeDescription": {
         "en": "",
@@ -24905,11 +24917,15 @@
       },
       "dynamicValues": {
         "Damage": 5,
-        "Block": 5
+        "Block": 5,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
         "Damage": 7,
-        "Block": 7
+        "Block": 7,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -25575,7 +25591,7 @@
         "zh": "升龙打击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\nIf the last card played this combat was a [gold]Finisher[/gold], deal {Damage:diff()} damage again. ",
+        "en": "Deal {Damage:diff()} damage.\nIf the last card played this combat was a [gold]Finisher[/gold], hits {HitCount:choose(2):twice|{HitCount:diff()} times}.",
         "zh": "造成{Damage:diff()}点伤害。\n如果上一张打出的牌是[gold]终结技[/gold]，再造成{Damage:diff()}点伤害。"
       },
       "upgradeDescription": {
@@ -25613,10 +25629,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 7
+        "Damage": 7,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 10
+        "Damage": 10,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/champ.png",
       "deprecated": false,
@@ -31149,7 +31169,7 @@
         "zh": "守护者旋风"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage to ALL enemies twice.\nIf you have {Threshold:diff()} or more [gold]Block[/gold], deal damage 2 more times.",
+        "en": "Deal {Damage:diff()} damage to ALL enemies twice.\nIf you have {Threshold:diff()} or more [gold]Block[/gold], deal damage {HitsExtra:diff()} more times.{InCombat:cond:\n(Hits {Hits:diff()} {Hits:pplural:time|times})|}",
         "zh": "对所有敌人造成{Damage:diff()}点伤害两次。\n如果你有至少{Threshold:diff()}点[gold]格挡[/gold]，重复一次。"
       },
       "upgradeDescription": {
@@ -51697,8 +51717,8 @@
         "zh": "焰返"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\nIf the current Ghostflame is [gold]Ignited[/gold], [gold]Extinguish[/gold] it and deal damage {Repeat:diff()} more {Repeat:plural:time|times}.",
-        "zh": "造成{Damage:diff()}点伤害。\n如果当前[gold]鬼火[/gold]已[gold]点燃[/gold]，[gold]熄灭[/gold]它并额外攻击{Repeat:diff()}次。"
+        "en": "Deal {Damage:diff()} damage.\nIf the current Ghostflame is [gold]Ignited[/gold], hits {HitCount:diff()} times and [gold]Extinguishes[/gold] it.",
+        "zh": "造成{Damage:diff()}点伤害。\n如果当前[gold]鬼火[/gold]已[gold]点燃[/gold]，攻击{HitCount:diff()}次并[gold]熄灭[/gold]它。"
       },
       "upgradeDescription": {
         "en": "",
@@ -51736,11 +51756,13 @@
       },
       "dynamicValues": {
         "Damage": 5,
-        "Repeat": 2
+        "HitCount": 3,
+        "Repeat": 3
       },
       "upgradeDynamicValues": {
         "Damage": 6,
-        "Repeat": 2
+        "HitCount": 3,
+        "Repeat": 3
       },
       "energyIcon": "assets/energy-icons/hexaghost.png",
       "deprecated": false,
@@ -64488,16 +64510,10 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 7,
-        "Repeat": 0,
-        "RepeatBase": 0,
-        "RepeatExtra": 1
+        "Damage": 7
       },
       "upgradeDynamicValues": {
-        "Damage": 9,
-        "Repeat": 0,
-        "RepeatBase": 0,
-        "RepeatExtra": 1
+        "Damage": 9
       },
       "energyIcon": "assets/energy-icons/snecko.png",
       "deprecated": false,
@@ -65722,16 +65738,10 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 6,
-        "UniqueStrikesPlayed": 0,
-        "UniqueStrikesPlayedBase": 0,
-        "UniqueStrikesPlayedExtra": 1
+        "Damage": 6
       },
       "upgradeDynamicValues": {
-        "Damage": 9,
-        "UniqueStrikesPlayed": 0,
-        "UniqueStrikesPlayedBase": 0,
-        "UniqueStrikesPlayedExtra": 1
+        "Damage": 9
       },
       "energyIcon": "assets/energy-icons/snecko.png",
       "deprecated": false,
@@ -66233,16 +66243,10 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 4,
-        "Repeat": 0,
-        "RepeatBase": 0,
-        "RepeatExtra": 1
+        "Damage": 4
       },
       "upgradeDynamicValues": {
-        "Damage": 6,
-        "Repeat": 0,
-        "RepeatBase": 0,
-        "RepeatExtra": 1
+        "Damage": 6
       },
       "energyIcon": "assets/energy-icons/snecko.png",
       "deprecated": false,
@@ -67107,8 +67111,8 @@
         "zh": "美杜莎"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\nIf the enemy is debuffed, hits twice.",
-        "zh": "造成{Damage:diff()}点伤害。\n如果敌人身上有负面状态，攻击两次。"
+        "en": "Deal {Damage:diff()} damage.\nIf the enemy is debuffed, hits {HitCount:choose(2):twice|{HitCount:diff()} times}.",
+        "zh": "造成{Damage:diff()}点伤害。\n如果敌人身上有负面状态，攻击{HitCount:choose(2):两次|{HitCount:diff()}次}。"
       },
       "upgradeDescription": {
         "en": "",
@@ -67145,10 +67149,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 6
+        "Damage": 6,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 8
+        "Damage": 8,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/snecko.png",
       "deprecated": false,
@@ -67857,7 +67865,7 @@
         "zh": "异界斩击"
       },
       "description": {
-        "en": "Deal {Damage:diff()} damage.\nIf you played an [gold]Offclass[/gold] card this turn, deal {Damage:diff()} damage again.{InCombat:cond:|\n[gold]Gift[/gold]: Common.}",
+        "en": "Deal {Damage:diff()} damage.\nIf you played an [gold]Offclass[/gold] card this turn, hits {HitCount:choose(2):twice|{HitCount:diff()} times}.{InCombat:cond:|\n[gold]Gift[/gold]: Common.}",
         "zh": "造成{Damage:diff()}点伤害。\n如果你本回合此前打出过[gold]异色[/gold]牌，再造成{Damage:diff()}点伤害。{InCombat:cond:|\n[gold]赠礼[/gold]：普通牌。}"
       },
       "upgradeDescription": {
@@ -67895,10 +67903,14 @@
         "block": null
       },
       "dynamicValues": {
-        "Damage": 7
+        "Damage": 7,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "upgradeDynamicValues": {
-        "Damage": 9
+        "Damage": 9,
+        "HitCount": 2,
+        "Repeat": 2
       },
       "energyIcon": "assets/energy-icons/snecko.png",
       "deprecated": false,
