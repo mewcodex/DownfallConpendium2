@@ -1256,6 +1256,16 @@ article.card[data-card-id] .card-portrait {
   object-position: center;
 }
 
+.card-visual .monster-overlay {
+  position: absolute;
+  inset: 12% auto auto 16%;
+  width: 68%;
+  height: 41%;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+}
+
 article.card[data-card-id] .card-portrait-border {
   inset: 11.14% auto auto 4.17%;
   width: 91.67%;

@@ -2093,6 +2093,7 @@ function renderCards() {
     .filter((card) => matchesFilter(card.type, state.filters.type))
     .filter((card) => matchesFilter(card.rarity, state.filters.rarity))
     .filter((card) => matchesFilter(card.color, state.filters.color)
+      || (state.catfall && state.filters.color === "COLLECTOR" && card.color === "COLLECTIBLE")
       || (!state.catfall && state.data.slimeBossSource && state.filters.color === "SLIMEBOUND"
         && card.id.startsWith("SLIMEBOSS-")))
     .filter((card) => matchesCost(card.cost))
@@ -2307,7 +2308,7 @@ async function init() {
     initialParams.set("lang", "zh");
     initialParams.delete("translator_mode");
   }
-  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=cat-f8225e9d" : "data/cards.json?v=20261213-029-e170fd99");
+  const response = await fetch(state.catfall ? "data/catfall-cards.json?v=cat-collectibles-1" : "data/cards.json?v=20261213-029-e170fd99");
   if (!response.ok) {
     elements.summary.textContent = "Missing data/cards.json. Run the pipeline first.";
     return;

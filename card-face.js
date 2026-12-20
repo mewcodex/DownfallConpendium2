@@ -137,6 +137,7 @@ const gameCardFace = (() => {
     element.innerHTML = `
       <div class="card-visual card-visual-${shape}${ancient ? " card-visual-ancient" : ""}">
         <img class="card-portrait" src="${escape(portrait)}" alt="" loading="lazy">
+        ${card.monsterOverlay ? `<img class="monster-overlay" src="${escape(card.monsterOverlay)}" alt="" loading="lazy">` : ""}
         <span class="card-frame" aria-hidden="true"></span>
         <span class="card-portrait-border" aria-hidden="true"></span>
         ${ancient ? `<span class="card-ancient-text-bg" aria-hidden="true"></span>
