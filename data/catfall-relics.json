@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:04:48.184917Z",
+  "generatedAt": "2026-12-27T02:50:00.148658Z",
   "modVersion": "catfall2 1.0 + Downfall 10.1.15",
   "translationVersion": "bundled",
   "translationSource": "bundled",
@@ -783,10 +783,10 @@
         "zh": "瓶装代码"
       },
       "description": {
-        "en": "Upon pickup, [gold]Enchant[/gold] a card with [gold]Encode[/gold] with [purple]Hardcoded[/purple].",
-        "zh": "拾起时，为一张带有[gold]编码[/gold]的牌[gold]附魔[/gold][purple]硬编码[/purple]。"
+        "en": "Upon pickup, choose a card with Encode . Start each combat with this card Encoded .",
+        "zh": "拾起时，选择[gold]牌组[/gold]中的[blue]1[/blue]张[gold]编码[/gold]牌。战斗开始时，它直接进入[gold]队列[/gold]。"
       },
-      "rarity": "RARE",
+      "rarity": "SHOP",
       "color": "AUTOMATON",
       "colorName": {
         "en": "The Automaton",
@@ -805,22 +805,8 @@
             "zh": "编码"
           },
           "description": {
-            "en": "Place this card into your [gold]Sequence[/gold].\nWhen it holds [blue]3[/blue] cards, their effects above this keyword are merged into a Function that costs [blue]1[/blue].",
+            "en": "Encode a card.\nWhen 3 cards are Encoded, their effects (other than Encode) are merged into a Function that costs [blue]1[/blue]",
             "zh": "将此牌置入[gold]编码序列[/gold]。\n当[gold]编码序列[/gold]中拥有[blue]3[/blue]张牌时，这些牌的在[gold]编码[/gold]上方的效果将被合并为一个耗能为[blue]1[/blue]的[gold]方法[/gold]，并加入你的[gold]手牌[/gold]。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": null,
-          "icon": null
-        },
-        {
-          "id": "AWAKENED-CHANT",
-          "name": {
-            "en": "Chant",
-            "zh": "吟唱"
-          },
-          "description": {
-            "en": "Cards with Chant effects become more powerful for the rest of combat if the last played card in combat was a Power card.",
-            "zh": "带有该关键词的牌被打出时，如果打出的上一张牌是能力牌，则会在本场战斗中激活吟唱效果。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -838,8 +824,8 @@
         "zh": "铜制核心"
       },
       "description": {
-        "en": "Start each combat with an [gold]Encoded[/gold] [gold]Strike[/gold] and [gold]Defend[/gold].",
-        "zh": "在每场战斗开始时，[gold]编码[/gold]一张[gold]打击[/gold]和[gold]防御[/gold]。"
+        "en": "The first time you create a Function each combat, gain {energyPrefix:energyIcons(1)} .",
+        "zh": "每场战斗[gold]编译[/gold]首张[gold]方法[/gold]时，获得{energyPrefix:energyIcons(1)}。"
       },
       "rarity": "STARTER",
       "color": "AUTOMATON",
@@ -860,7 +846,7 @@
             "zh": "编码"
           },
           "description": {
-            "en": "Place this card into your [gold]Sequence[/gold].\nWhen it holds [blue]3[/blue] cards, their effects above this keyword are merged into a Function that costs [blue]1[/blue].",
+            "en": "Encode a card.\nWhen 3 cards are Encoded, their effects (other than Encode) are merged into a Function that costs [blue]1[/blue]",
             "zh": "将此牌置入[gold]编码序列[/gold]。\n当[gold]编码序列[/gold]中拥有[blue]3[/blue]张牌时，这些牌的在[gold]编码[/gold]上方的效果将被合并为一个耗能为[blue]1[/blue]的[gold]方法[/gold]，并加入你的[gold]手牌[/gold]。"
           },
           "dynamicValues": {},
@@ -868,28 +854,14 @@
           "icon": null
         },
         {
-          "id": "HERMIT-DEFEND",
+          "id": "AUTOMATON-COMPILE",
           "name": {
-            "en": "Defend",
-            "zh": "防御"
+            "en": "Compile",
+            "zh": "编译"
           },
           "description": {
-            "en": "Cards containing “Defend”.",
-            "zh": "名称中含有“防御”的牌。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": null,
-          "icon": null
-        },
-        {
-          "id": "HERMIT-STRIKE",
-          "name": {
-            "en": "Strike",
-            "zh": "打击"
-          },
-          "description": {
-            "en": "Cards containing “Strike”.",
-            "zh": "名称中含有“打击”的牌。"
+            "en": "An effect that triggers when this card is merged into a Function.\nCan be negative effect, which is referred to as an 'Error'.",
+            "zh": "此牌被合并为[gold]方法[/gold]时额外触发的效果。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -907,8 +879,8 @@
         "zh": "电缆线轴"
       },
       "description": {
-        "en": "[gold]Upgrade[/gold] the first [blue]{Cards:diff()}[/blue] unupgraded [gold]Encode[/gold] cards you draw each combat.",
-        "zh": "每场战斗中，[gold]升级[/gold]你抽到的{Cards:cond:>1?前|第}[blue]{Cards:diff()}[/blue]张未升级的[gold]编码[/gold]牌。"
+        "en": "Encode a copy of the first Encodable card you play each combat.",
+        "zh": "每场战斗首张[gold]编码[/gold]牌[gold]编码[/gold][blue]2[/blue]次。"
       },
       "rarity": "UNCOMMON",
       "color": "AUTOMATON",
@@ -931,7 +903,7 @@
             "zh": "编码"
           },
           "description": {
-            "en": "Place this card into your [gold]Sequence[/gold].\nWhen it holds [blue]3[/blue] cards, their effects above this keyword are merged into a Function that costs [blue]1[/blue].",
+            "en": "Encode a card.\nWhen 3 cards are Encoded, their effects (other than Encode) are merged into a Function that costs [blue]1[/blue]",
             "zh": "将此牌置入[gold]编码序列[/gold]。\n当[gold]编码序列[/gold]中拥有[blue]3[/blue]张牌时，这些牌的在[gold]编码[/gold]上方的效果将被合并为一个耗能为[blue]1[/blue]的[gold]方法[/gold]，并加入你的[gold]手牌[/gold]。"
           },
           "dynamicValues": {},
@@ -950,10 +922,10 @@
         "zh": "甜圈垫片"
       },
       "description": {
-        "en": "At the start of combat, gain {Energy:energyIcons()} and add a [gold]Void[/gold] to your [gold]Draw Pile[/gold].",
-        "zh": "在每场战斗开始时，获得{Energy:energyIcons()}并将一张[gold]虚空[/gold]加入你的[gold]抽牌堆[/gold]。"
+        "en": "At the start of combat, gain {energyPrefix:energyIcons(1)} {energyPrefix:energyIcons(1)} and add 1 Void into your draw pile.",
+        "zh": "战斗开始时，额外获得{energyPrefix:energyIcons(1)}{energyPrefix:energyIcons(1)}并将[blue]1[/blue]张[gold]虚空[/gold]加入[gold]抽牌堆[/gold]。"
       },
-      "rarity": "SPECIAL",
+      "rarity": "BOSS",
       "color": "AUTOMATON",
       "colorName": {
         "en": "The Automaton",
@@ -963,7 +935,9 @@
       "img": "assets/catfall/relics/automaton-donus_washers.webp",
       "imageResource": "",
       "deprecated": false,
-      "dynamicValues": {},
+      "dynamicValues": {
+        "Energy": 2
+      },
       "attachedTips": [],
       "attachedCardTips": [],
       "catfall": true
@@ -976,10 +950,10 @@
         "zh": "电磁线圈"
       },
       "description": {
-        "en": "Functions are now made up of [blue]4[/blue] cards.",
-        "zh": "[gold]方法[/gold]现在由[blue]4[/blue]张牌组成。"
+        "en": "Functions are now made up of 4 cards.",
+        "zh": "[gold]方法[/gold]现在由[blue]4[/blue]张[gold]牌组[/gold]成。"
       },
-      "rarity": "BOSS",
+      "rarity": "RARE",
       "color": "AUTOMATON",
       "colorName": {
         "en": "The Automaton",
@@ -999,11 +973,11 @@
       "codeName": "FrostPrimer",
       "name": {
         "en": "Frost Primer",
-        "zh": "寒霜底漆"
+        "zh": "冷凝漆"
       },
       "description": {
-        "en": "Enchant all Functions you create with [purple]Steady[/purple].",
-        "zh": "你的所有[gold]方法[/gold]附魔[purple]稳定[/purple]。"
+        "en": "All Functions you create gain Retain .",
+        "zh": "[gold]编译[/gold]的[gold]方法[/gold]都附带[gold]保留[/gold]。"
       },
       "rarity": "RARE",
       "color": "AUTOMATON",
@@ -1018,14 +992,14 @@
       "dynamicValues": {},
       "attachedTips": [
         {
-          "id": "AWAKENED-CHANT",
+          "id": "AUTOMATON-COMPILE",
           "name": {
-            "en": "Chant",
-            "zh": "吟唱"
+            "en": "Compile",
+            "zh": "编译"
           },
           "description": {
-            "en": "Cards with Chant effects become more powerful for the rest of combat if the last played card in combat was a Power card.",
-            "zh": "带有该关键词的牌被打出时，如果打出的上一张牌是能力牌，则会在本场战斗中激活吟唱效果。"
+            "en": "An effect that triggers when this card is merged into a Function.\nCan be negative effect, which is referred to as an 'Error'.",
+            "zh": "此牌被合并为[gold]方法[/gold]时额外触发的效果。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -1043,8 +1017,8 @@
         "zh": "备用电池"
       },
       "description": {
-        "en": "Gain {Energy:energyIcons()} and add a [gold]Slimed[/gold] to your [gold]Discard Pile[/gold] at the start of your turn.",
-        "zh": "在你的回合开始时，获得{Energy:energyIcons()}并将一张[gold]黏液[/gold]加入你的[gold]弃牌堆[/gold]。"
+        "en": "Gain {energyPrefix:energyIcons(1)} and add a Slimed into your discard pile at the start of your turn.",
+        "zh": "回合开始时，获得{energyPrefix:energyIcons(1)}并将[blue]1[/blue]张[gold]黏液[/gold]加入[gold]弃牌堆[/gold]。"
       },
       "rarity": "SPECIAL",
       "color": "AUTOMATON",
@@ -1056,7 +1030,9 @@
       "img": "assets/catfall/relics/automaton-makeshift_battery.webp",
       "imageResource": "",
       "deprecated": false,
-      "dynamicValues": {},
+      "dynamicValues": {
+        "Energy": 1
+      },
       "attachedTips": [
         {
           "id": "SLIMEBOSS-GOOP_POWER",
@@ -1084,8 +1060,8 @@
         "zh": "铁锤"
       },
       "description": {
-        "en": "Whenever you [gold]Stash[/gold] a card, [gold]Upgrade[/gold] it for the remainder of combat.",
-        "zh": "每当你[gold]暂存[/gold]一张牌时，将其[gold]升级[/gold]。"
+        "en": "At the start of each combat, add 2 copies of Fine Tuning+ to your hand.",
+        "zh": "战斗开始时，将[blue]2[/blue]张性能调整+加入[gold]手牌[/gold]。"
       },
       "rarity": "RARE",
       "color": "AUTOMATON",
@@ -1102,11 +1078,11 @@
         {
           "id": "AUTOMATON-STASH",
           "name": {
-            "en": "Stash",
+            "en": "暂存",
             "zh": "暂存"
           },
           "description": {
-            "en": "Place a card inside of your [gold]Stash Pile[/gold], up to a maximum of [blue]5[/blue]. You draw the oldest card from it at the start of each turn.",
+            "en": "将一张牌放入[gold]暂存区[/gold]（最多[blue]5[/blue]张）。\n在每个回合开始时，你会从[gold]暂存区[/gold]顶部抽一张牌。",
             "zh": "将一张牌放入[gold]暂存区[/gold]（最多[blue]5[/blue]张）。\n在每个回合开始时，你会从[gold]暂存区[/gold]顶部抽一张牌。"
           },
           "dynamicValues": {},
@@ -1114,7 +1090,13 @@
           "icon": null
         }
       ],
-      "attachedCardTips": [],
+      "attachedCardTips": [
+        {
+          "id": "AUTOMATON-FINE_TUNING",
+          "upgraded": false,
+          "upgradeWithParent": false
+        }
+      ],
       "catfall": true
     },
     {
@@ -1125,8 +1107,8 @@
         "zh": "铂金核心"
       },
       "description": {
-        "en": "Start each combat with an [gold]Encoded[/gold] [gold]Strike[/gold] and [gold]Defend[/gold].\nAt the start of your turn, add a random card with [gold]Encode[/gold] to your [gold]Hand[/gold].",
-        "zh": "在每场战斗开始时，[gold]编码[/gold]一张[gold]打击[/gold]和一张[gold]防御[/gold]。\n在你的回合开始时，将一张随机[gold]编码[/gold]牌加入你的[gold]手牌[/gold]。"
+        "en": "The first 3 Functions you create each combat cost 0 until played.",
+        "zh": "你在每场战斗中创建的前[blue]3[/blue]个[gold]方法[/gold]在打出前耗能为[blue]0[/blue]。"
       },
       "rarity": "STARTER",
       "color": "AUTOMATON",
@@ -1147,36 +1129,8 @@
             "zh": "编码"
           },
           "description": {
-            "en": "Place this card into your [gold]Sequence[/gold].\nWhen it holds [blue]3[/blue] cards, their effects above this keyword are merged into a Function that costs [blue]1[/blue].",
+            "en": "Encode a card.\nWhen 3 cards are Encoded, their effects (other than Encode) are merged into a Function that costs [blue]1[/blue]",
             "zh": "将此牌置入[gold]编码序列[/gold]。\n当[gold]编码序列[/gold]中拥有[blue]3[/blue]张牌时，这些牌的在[gold]编码[/gold]上方的效果将被合并为一个耗能为[blue]1[/blue]的[gold]方法[/gold]，并加入你的[gold]手牌[/gold]。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": null,
-          "icon": null
-        },
-        {
-          "id": "HERMIT-DEFEND",
-          "name": {
-            "en": "Defend",
-            "zh": "防御"
-          },
-          "description": {
-            "en": "Cards containing “Defend”.",
-            "zh": "名称中含有“防御”的牌。"
-          },
-          "dynamicValues": {},
-          "sourceValueKey": null,
-          "icon": null
-        },
-        {
-          "id": "HERMIT-STRIKE",
-          "name": {
-            "en": "Strike",
-            "zh": "打击"
-          },
-          "description": {
-            "en": "Cards containing “Strike”.",
-            "zh": "名称中含有“打击”的牌。"
           },
           "dynamicValues": {},
           "sourceValueKey": null,
@@ -1194,10 +1148,10 @@
         "zh": "护目镜"
       },
       "description": {
-        "en": "If you end your turn with no [gold]Encoded[/gold] cards, gain [blue]{Block:diff()}[/blue] [gold]Block[/gold].",
-        "zh": "在你的回合结束时，若[gold]编码[/gold]队列中没有牌，获得[blue]{Block:diff()}[/blue]点[gold]格挡[/gold]。"
+        "en": "If you end your turn with no Encoded cards, gain 4 Block .",
+        "zh": "回合结束时若[gold]队列[/gold]为空，获得[blue]4[/blue]点[gold]格挡[/gold]。"
       },
-      "rarity": "UNCOMMON",
+      "rarity": "COMMON",
       "color": "AUTOMATON",
       "colorName": {
         "en": "The Automaton",
@@ -1218,7 +1172,7 @@
             "zh": "编码"
           },
           "description": {
-            "en": "Place this card into your [gold]Sequence[/gold].\nWhen it holds [blue]3[/blue] cards, their effects above this keyword are merged into a Function that costs [blue]1[/blue].",
+            "en": "Encode a card.\nWhen 3 cards are Encoded, their effects (other than Encode) are merged into a Function that costs [blue]1[/blue]",
             "zh": "将此牌置入[gold]编码序列[/gold]。\n当[gold]编码序列[/gold]中拥有[blue]3[/blue]张牌时，这些牌的在[gold]编码[/gold]上方的效果将被合并为一个耗能为[blue]1[/blue]的[gold]方法[/gold]，并加入你的[gold]手牌[/gold]。"
           },
           "dynamicValues": {},
@@ -1237,8 +1191,8 @@
         "zh": "银色子弹"
       },
       "description": {
-        "en": "Whenever you create a Status, deal [blue]{Damage:diff()}[/blue] damage to ALL enemies. ",
-        "zh": "每当你生成一张状态牌时，对所有敌人造成[blue]{Damage:diff()}[/blue]点伤害。"
+        "en": "At the start of each combat, add a copy of Piercing Shot to your hand. It costs 0 .",
+        "zh": "战斗开始时，将[blue]1[/blue]张穿透射击加入[gold]手牌[/gold]，其耗能为[blue]0[/blue]。"
       },
       "rarity": "COMMON",
       "color": "AUTOMATON",
@@ -4409,7 +4363,22 @@
       "imageResource": "",
       "deprecated": false,
       "dynamicValues": {},
-      "attachedTips": [],
+      "attachedTips": [
+        {
+          "id": "AUTOMATON-STATUS",
+          "name": {
+            "en": "Status",
+            "zh": "Status"
+          },
+          "description": {
+            "en": "Status cards are removed at the end of combat.",
+            "zh": "Statuscardsareremovedattheendofcombat."
+          },
+          "dynamicValues": {},
+          "sourceValueKey": null,
+          "icon": null
+        }
+      ],
       "attachedCardTips": [],
       "catfall": true
     },
@@ -4706,7 +4675,7 @@
       "id": "SEA_GLASS.AUTOMATON-AUTOMATON",
       "codeName": "Automaton",
       "name": {
-        "en": "Codon Glass",
+        "en": "编码玻璃",
         "zh": "编码玻璃"
       },
       "description": {
